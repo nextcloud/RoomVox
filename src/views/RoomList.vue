@@ -108,6 +108,7 @@
                                     </th>
                                     <th @click="toggleSort('roomNumber')">
                                         <span class="th-sortable">
+                                            <!-- TRANSLATORS Column heading in the room list: the room number, abbreviated -->
                                             {{ t('roomvox', 'Room nr.') }}
                                             <ChevronUp v-if="sortBy === 'roomNumber' && sortDir === 'asc'" :size="14" />
                                             <ChevronDown v-else-if="sortBy === 'roomNumber' && sortDir === 'desc'" :size="14" />
@@ -245,6 +246,7 @@
                                     </th>
                                     <th @click="toggleSort('roomNumber')">
                                         <span class="th-sortable">
+                                            <!-- TRANSLATORS Column heading in the room list: the room number, abbreviated -->
                                             {{ t('roomvox', 'Room nr.') }}
                                             <ChevronUp v-if="sortBy === 'roomNumber' && sortDir === 'asc'" :size="14" />
                                             <ChevronDown v-else-if="sortBy === 'roomNumber' && sortDir === 'desc'" :size="14" />

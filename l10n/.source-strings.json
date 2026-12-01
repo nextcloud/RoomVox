@@ -1,6 +1,6 @@
 {
     "count": 551,
-    "sha256": "9476fa21ebadad064a74ada9a3d26734d4c59707d650326aecda576a49edb9dc",
+    "sha256": "f15d5f007dcb8d47b247642ecd692d4d2b6efb123c3b381a4f270fdd1485bae2",
     "strings": [
         "(saved — enter new value to change)",
         "%n account on this server",
@@ -63,7 +63,7 @@
         "Booking created successfully",
         "Booking declined",
         "Booking declined: %1$s — %2$s",
-        "Booking declined: %1$s — %2$s (exceeds the %n-day booking horizon)",
+        "Booking declined: %1$s — %2$s (more than %n day ahead)",
         "Booking declined: %s — outside availability hours",
         "Booking details",
         "Booking not found",

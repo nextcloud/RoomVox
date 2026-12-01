@@ -400,6 +400,7 @@ export default {
 				if (valRes.data.success && valRes.data.validation?.valid) {
 					// Report usage to bind instance to license
 					await axios.post(generateUrl('/apps/roomvox/api/license/update-usage'))
+					// TRANSLATORS Notification after the subscription key was saved and checked: the subscription is now active
 					showSuccess(t('roomvox', 'Subscription activated!'))
 				} else {
 					showError(t('roomvox', 'Subscription key saved but validation failed.'))

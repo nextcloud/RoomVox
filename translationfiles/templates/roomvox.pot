@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Nextcloud 3.14159\n"
 "Report-Msgid-Bugs-To: translations\\@example.com\n"
-"POT-Creation-Date: 2026-12-01 09:51+0100\n"
+"POT-Creation-Date: 2026-12-01 13:20+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -179,8 +179,8 @@ msgid "Failed to update booking: %s"
 msgstr ""
 
 #: lib/Controller/BookingApiController.php:329
-#: specialVueFakeDummyForL10nScript.js:2146
-#: specialVueFakeDummyForL10nScript.js:2565
+#: specialVueFakeDummyForL10nScript.js:2147
+#: specialVueFakeDummyForL10nScript.js:2566
 msgid "Failed to process response"
 msgstr ""
 
@@ -208,14 +208,14 @@ msgstr ""
 #. TRANSLATORS src/views/BookingOverview.vue:144
 #: lib/Controller/PersonalApiController.php:140
 #: lib/Service/MailService.php:750
-#: specialVueFakeDummyForL10nScript.js:1589
-#: specialVueFakeDummyForL10nScript.js:2269
+#: specialVueFakeDummyForL10nScript.js:1590
+#: specialVueFakeDummyForL10nScript.js:2270
 #: src/composables/useCalendarEvents.js:63
 msgid "Unnamed event"
 msgstr ""
 
 #: lib/Controller/RoomApiController.php:247
-#: specialVueFakeDummyForL10nScript.js:2866
+#: specialVueFakeDummyForL10nScript.js:2867
 msgid "Room name is required"
 msgstr ""
 
@@ -269,7 +269,7 @@ msgid "Room group not found"
 msgstr ""
 
 #: lib/Controller/RoomGroupApiController.php:80
-#: specialVueFakeDummyForL10nScript.js:3295
+#: specialVueFakeDummyForL10nScript.js:3296
 msgid "Group name is required"
 msgstr ""
 
@@ -326,7 +326,7 @@ msgstr ""
 #. TRANSLATORS Button and switch label: agree to send usage statistics
 #. TRANSLATORS src/components/SupportSettings.vue:92
 #: lib/Notification/Notifier.php:88
-#: specialVueFakeDummyForL10nScript.js:1249
+#: specialVueFakeDummyForL10nScript.js:1250
 msgid "Share usage statistics"
 msgstr ""
 
@@ -407,9 +407,8 @@ msgstr ""
 
 #. TRANSLATORS Mail subject; %1$s is the room name, %2$s the booking title, %n the number of days ahead the room can be booked
 #: lib/Service/MailService.php:204
-msgid "Booking declined: %1$s — %2$s (exceeds the %n-day booking horizon)"
-msgid_plural ""
-"Booking declined: %1$s — %2$s (exceeds the %n-day booking horizon)"
+msgid "Booking declined: %1$s — %2$s (more than %n day ahead)"
+msgid_plural "Booking declined: %1$s — %2$s (more than %n days ahead)"
 msgstr[0] ""
 msgstr[1] ""
 
@@ -488,7 +487,7 @@ msgstr ""
 #. TRANSLATORS Name of the booking function, used as mail sender name and as the title of the personal settings section
 #. TRANSLATORS src/views/PersonalSettings.vue:4
 #: lib/Service/MailService.php:595
-#: specialVueFakeDummyForL10nScript.js:2601
+#: specialVueFakeDummyForL10nScript.js:2602
 msgid "Room booking"
 msgstr ""
 
@@ -605,43 +604,43 @@ msgstr ""
 
 #. TRANSLATORS Abbreviation of Sunday; keep it short
 #: lib/Service/MailService.php:846
-#: specialVueFakeDummyForL10nScript.js:2673
+#: specialVueFakeDummyForL10nScript.js:2674
 msgid "Sun"
 msgstr ""
 
 #. TRANSLATORS Abbreviation of Monday; keep it short
 #: lib/Service/MailService.php:848
-#: specialVueFakeDummyForL10nScript.js:2667
+#: specialVueFakeDummyForL10nScript.js:2668
 msgid "Mon"
 msgstr ""
 
 #. TRANSLATORS Abbreviation of Tuesday; keep it short
 #: lib/Service/MailService.php:850
-#: specialVueFakeDummyForL10nScript.js:2668
+#: specialVueFakeDummyForL10nScript.js:2669
 msgid "Tue"
 msgstr ""
 
 #. TRANSLATORS Abbreviation of Wednesday; keep it short
 #: lib/Service/MailService.php:852
-#: specialVueFakeDummyForL10nScript.js:2669
+#: specialVueFakeDummyForL10nScript.js:2670
 msgid "Wed"
 msgstr ""
 
 #. TRANSLATORS Abbreviation of Thursday; keep it short
 #: lib/Service/MailService.php:854
-#: specialVueFakeDummyForL10nScript.js:2670
+#: specialVueFakeDummyForL10nScript.js:2671
 msgid "Thu"
 msgstr ""
 
 #. TRANSLATORS Abbreviation of Friday; keep it short
 #: lib/Service/MailService.php:856
-#: specialVueFakeDummyForL10nScript.js:2671
+#: specialVueFakeDummyForL10nScript.js:2672
 msgid "Fri"
 msgstr ""
 
 #. TRANSLATORS Abbreviation of Saturday; keep it short
 #: lib/Service/MailService.php:858
-#: specialVueFakeDummyForL10nScript.js:2672
+#: specialVueFakeDummyForL10nScript.js:2673
 msgid "Sat"
 msgstr ""
 
@@ -978,13 +977,13 @@ msgstr ""
 #. TRANSLATORS src/views/RoomList.vue:4
 #: specialVueFakeDummyForL10nScript.js:307
 #: specialVueFakeDummyForL10nScript.js:808
-#: specialVueFakeDummyForL10nScript.js:3491
+#: specialVueFakeDummyForL10nScript.js:3492
 msgid "Rooms"
 msgstr ""
 
 #. TRANSLATORS Tab and heading
 #: specialVueFakeDummyForL10nScript.js:309
-#: specialVueFakeDummyForL10nScript.js:2507
+#: specialVueFakeDummyForL10nScript.js:2508
 msgid "Bookings"
 msgstr ""
 
@@ -1024,7 +1023,7 @@ msgid "Room groups"
 msgstr ""
 
 #: specialVueFakeDummyForL10nScript.js:354
-#: specialVueFakeDummyForL10nScript.js:2577
+#: specialVueFakeDummyForL10nScript.js:2578
 msgid "Failed to load rooms"
 msgstr ""
 
@@ -1229,9 +1228,9 @@ msgstr ""
 #. TRANSLATORS src/views/RoomList.vue:104
 #: specialVueFakeDummyForL10nScript.js:752
 #: specialVueFakeDummyForL10nScript.js:804
-#: specialVueFakeDummyForL10nScript.js:2607
-#: specialVueFakeDummyForL10nScript.js:3513
-#: specialVueFakeDummyForL10nScript.js:3545
+#: specialVueFakeDummyForL10nScript.js:2608
+#: specialVueFakeDummyForL10nScript.js:3514
+#: specialVueFakeDummyForL10nScript.js:3546
 msgid "Name"
 msgstr ""
 
@@ -1243,19 +1242,19 @@ msgstr ""
 #. TRANSLATORS Column header and field label: number of seats (src/App.vue:181)
 #. TRANSLATORS src/views/PersonalSettings.vue:29
 #. TRANSLATORS src/views/RoomEditor.vue:44
-#. TRANSLATORS src/views/RoomList.vue:133
+#. TRANSLATORS src/views/RoomList.vue:134
 #: specialVueFakeDummyForL10nScript.js:756
-#: specialVueFakeDummyForL10nScript.js:2611
-#: specialVueFakeDummyForL10nScript.js:3087
-#: specialVueFakeDummyForL10nScript.js:3521
-#: specialVueFakeDummyForL10nScript.js:3553
+#: specialVueFakeDummyForL10nScript.js:2612
+#: specialVueFakeDummyForL10nScript.js:3088
+#: specialVueFakeDummyForL10nScript.js:3522
+#: specialVueFakeDummyForL10nScript.js:3554
 msgid "Capacity"
 msgstr ""
 
 #. TRANSLATORS Column header and field label (src/App.vue:183)
 #. TRANSLATORS src/views/RoomEditor.vue:76
 #: specialVueFakeDummyForL10nScript.js:758
-#: specialVueFakeDummyForL10nScript.js:3099
+#: specialVueFakeDummyForL10nScript.js:3100
 msgid "Building"
 msgstr ""
 
@@ -1264,7 +1263,7 @@ msgstr ""
 #. TRANSLATORS src/views/RoomEditor.vue:130
 #: specialVueFakeDummyForL10nScript.js:760
 #: specialVueFakeDummyForL10nScript.js:894
-#: specialVueFakeDummyForL10nScript.js:3123
+#: specialVueFakeDummyForL10nScript.js:3124
 msgid "Facilities"
 msgstr ""
 
@@ -1310,9 +1309,9 @@ msgstr ""
 #. TRANSLATORS src/views/RoomEditor.vue:8
 #. TRANSLATORS src/views/RoomGroupEditor.vue:8
 #: specialVueFakeDummyForL10nScript.js:776
-#: specialVueFakeDummyForL10nScript.js:2440
-#: specialVueFakeDummyForL10nScript.js:3071
-#: specialVueFakeDummyForL10nScript.js:3302
+#: specialVueFakeDummyForL10nScript.js:2441
+#: specialVueFakeDummyForL10nScript.js:3072
+#: specialVueFakeDummyForL10nScript.js:3303
 msgid "Back"
 msgstr ""
 
@@ -1400,8 +1399,8 @@ msgstr ""
 #. TRANSLATORS Shown when an API token is valid for every room, and as the room filter that shows every room
 #. TRANSLATORS src/views/BookingOverview.vue:25
 #: specialVueFakeDummyForL10nScript.js:814
-#: specialVueFakeDummyForL10nScript.js:2026
-#: specialVueFakeDummyForL10nScript.js:2249
+#: specialVueFakeDummyForL10nScript.js:2027
+#: specialVueFakeDummyForL10nScript.js:2250
 msgid "All rooms"
 msgstr ""
 
@@ -1411,8 +1410,8 @@ msgstr ""
 #: specialVueFakeDummyForL10nScript.js:816
 #: specialVueFakeDummyForL10nScript.js:888
 #: specialVueFakeDummyForL10nScript.js:900
-#: specialVueFakeDummyForL10nScript.js:3257
-#: specialVueFakeDummyForL10nScript.js:3334
+#: specialVueFakeDummyForL10nScript.js:3258
+#: specialVueFakeDummyForL10nScript.js:3335
 msgid "Delete"
 msgstr ""
 
@@ -1429,14 +1428,14 @@ msgstr ""
 #. TRANSLATORS Button text after copying to the clipboard (src/App.vue:400)
 #. TRANSLATORS Button text after copying to the clipboard (src/views/RoomEditor.vue:396)
 #: specialVueFakeDummyForL10nScript.js:822
-#: specialVueFakeDummyForL10nScript.js:3205
+#: specialVueFakeDummyForL10nScript.js:3206
 msgid "Copied"
 msgstr ""
 
 #. TRANSLATORS Button: copy to the clipboard (verb) (src/App.vue:402)
 #. TRANSLATORS Button: copy to the clipboard (verb) (src/views/RoomEditor.vue:398)
 #: specialVueFakeDummyForL10nScript.js:824
-#: specialVueFakeDummyForL10nScript.js:3207
+#: specialVueFakeDummyForL10nScript.js:3208
 msgid "Copy"
 msgstr ""
 
@@ -1484,8 +1483,8 @@ msgstr ""
 #. TRANSLATORS Section heading for general settings (src/views/RoomEditor.vue:22)
 #. TRANSLATORS src/views/RoomGroupEditor.vue:21
 #: specialVueFakeDummyForL10nScript.js:844
-#: specialVueFakeDummyForL10nScript.js:3077
-#: specialVueFakeDummyForL10nScript.js:3308
+#: specialVueFakeDummyForL10nScript.js:3078
+#: specialVueFakeDummyForL10nScript.js:3309
 msgid "General"
 msgstr ""
 
@@ -1523,11 +1522,11 @@ msgstr ""
 #. TRANSLATORS src/components/SupportSettings.vue:48
 #. TRANSLATORS src/views/RoomEditor.vue:59
 #: specialVueFakeDummyForL10nScript.js:860
-#: specialVueFakeDummyForL10nScript.js:1233
-#: specialVueFakeDummyForL10nScript.js:3093
-#: specialVueFakeDummyForL10nScript.js:3167
-#: specialVueFakeDummyForL10nScript.js:3177
-#: specialVueFakeDummyForL10nScript.js:3219
+#: specialVueFakeDummyForL10nScript.js:1234
+#: specialVueFakeDummyForL10nScript.js:3094
+#: specialVueFakeDummyForL10nScript.js:3168
+#: specialVueFakeDummyForL10nScript.js:3178
+#: specialVueFakeDummyForL10nScript.js:3220
 msgid "e.g. {example}"
 msgstr ""
 
@@ -1690,76 +1689,77 @@ msgid "Please enter a subscription key"
 msgstr ""
 
 #: specialVueFakeDummyForL10nScript.js:1116
-#: specialVueFakeDummyForL10nScript.js:1133
+#: specialVueFakeDummyForL10nScript.js:1134
 msgid "Failed to save subscription key"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:1125
+#. TRANSLATORS Notification after the subscription key was saved and checked: the subscription is now active
+#: specialVueFakeDummyForL10nScript.js:1126
 msgid "Subscription activated!"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:1127
+#: specialVueFakeDummyForL10nScript.js:1128
 msgid "Subscription key saved but validation failed."
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:1149
+#: specialVueFakeDummyForL10nScript.js:1150
 msgid "Subscription key removed."
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:1151
+#: specialVueFakeDummyForL10nScript.js:1152
 msgid "Failed to remove subscription key"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:1169
+#: specialVueFakeDummyForL10nScript.js:1170
 msgid "Could not save the setting. Please try again."
 msgstr ""
 
 #. TRANSLATORS Confirmation message
-#: specialVueFakeDummyForL10nScript.js:1186
+#: specialVueFakeDummyForL10nScript.js:1187
 msgid "Report sent"
 msgstr ""
 
 #. TRANSLATORS Message after "Send report now" when a report was sent shortly before
-#: specialVueFakeDummyForL10nScript.js:1191
+#: specialVueFakeDummyForL10nScript.js:1192
 msgid "Already sent recently"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:1194
+#: specialVueFakeDummyForL10nScript.js:1195
 msgid "Usage statistics are switched off, so no report was sent."
 msgstr ""
 
 #. TRANSLATORS {message} is a technical message, often in English
-#: specialVueFakeDummyForL10nScript.js:1200
+#: specialVueFakeDummyForL10nScript.js:1201
 msgid "The statistics server returned an error: {message}"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:1201
+#: specialVueFakeDummyForL10nScript.js:1202
 msgid "Failed to send report"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:1206
+#: specialVueFakeDummyForL10nScript.js:1207
 msgid "Could not reach the statistics server. Please try again later."
 msgstr ""
 
 #. TRANSLATORS Section heading (src/components/SupportSettings.vue:7)
-#: specialVueFakeDummyForL10nScript.js:1221
+#: specialVueFakeDummyForL10nScript.js:1222
 msgid "About RoomVox"
 msgstr ""
 
 #. TRANSLATORS src/components/SupportSettings.vue:8
-#: specialVueFakeDummyForL10nScript.js:1223
+#: specialVueFakeDummyForL10nScript.js:1224
 msgid ""
 "RoomVox is free and open source (AGPL-3.0). You can use all features without "
 "a subscription — no limits, no restrictions, no catch."
 msgstr ""
 
 #. TRANSLATORS Section heading (src/components/SupportSettings.vue:11)
-#: specialVueFakeDummyForL10nScript.js:1225
+#: specialVueFakeDummyForL10nScript.js:1226
 msgid "Subscription"
 msgstr ""
 
 #. TRANSLATORS src/components/SupportSettings.vue:12
-#: specialVueFakeDummyForL10nScript.js:1227
+#: specialVueFakeDummyForL10nScript.js:1228
 msgid ""
 "If RoomVox is valuable to your organization, consider subscribing. Your "
 "subscription funds active development, guaranteed Nextcloud compatibility, "
@@ -1767,49 +1767,49 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS src/components/SupportSettings.vue:14
-#: specialVueFakeDummyForL10nScript.js:1229
+#: specialVueFakeDummyForL10nScript.js:1230
 msgid "What a subscription includes"
 msgstr ""
 
 #. TRANSLATORS Field label (src/components/SupportSettings.vue:47)
-#: specialVueFakeDummyForL10nScript.js:1231
+#: specialVueFakeDummyForL10nScript.js:1232
 msgid "Subscription key"
 msgstr ""
 
 #. TRANSLATORS Button text while saving (src/components/SupportSettings.vue:58)
 #. TRANSLATORS Button text while saving (src/views/PermissionEditor.vue:85)
-#: specialVueFakeDummyForL10nScript.js:1235
-#: specialVueFakeDummyForL10nScript.js:2454
+#: specialVueFakeDummyForL10nScript.js:1236
+#: specialVueFakeDummyForL10nScript.js:2455
 msgid "Saving …"
 msgstr ""
 
 #. TRANSLATORS Button: save the subscription key and activate it (src/components/SupportSettings.vue:60)
-#: specialVueFakeDummyForL10nScript.js:1237
+#: specialVueFakeDummyForL10nScript.js:1238
 msgid "Save & activate"
 msgstr ""
 
 #. TRANSLATORS Button (src/components/SupportSettings.vue:67)
-#: specialVueFakeDummyForL10nScript.js:1239
+#: specialVueFakeDummyForL10nScript.js:1240
 msgid "Remove subscription key"
 msgstr ""
 
 #. TRANSLATORS src/components/SupportSettings.vue:73
-#: specialVueFakeDummyForL10nScript.js:1241
+#: specialVueFakeDummyForL10nScript.js:1242
 msgid "Subscription active — thank you for supporting RoomVox!"
 msgstr ""
 
 #. TRANSLATORS src/components/SupportSettings.vue:76
-#: specialVueFakeDummyForL10nScript.js:1243
+#: specialVueFakeDummyForL10nScript.js:1244
 msgid "Subscription key is invalid or expired."
 msgstr ""
 
 #. TRANSLATORS Section heading (src/components/SupportSettings.vue:84)
-#: specialVueFakeDummyForL10nScript.js:1245
+#: specialVueFakeDummyForL10nScript.js:1246
 msgid "Usage statistics"
 msgstr ""
 
 #. TRANSLATORS {server} is a host name, licenses.voxcloud.nl; VoxCloud is a company name (src/components/SupportSettings.vue:86)
-#: specialVueFakeDummyForL10nScript.js:1247
+#: specialVueFakeDummyForL10nScript.js:1248
 msgid ""
 "With your permission, RoomVox sends usage statistics about this installation "
 "to {server}, run by VoxCloud, once a day. No personal data, content or names "
@@ -1817,37 +1817,37 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS src/components/SupportSettings.vue:115
-#: specialVueFakeDummyForL10nScript.js:1251
+#: specialVueFakeDummyForL10nScript.js:1252
 msgid "Not sent until you agree to it"
 msgstr ""
 
 #. TRANSLATORS src/components/SupportSettings.vue:128
-#: specialVueFakeDummyForL10nScript.js:1253
+#: specialVueFakeDummyForL10nScript.js:1254
 msgid "Agree to the added fields"
 msgstr ""
 
 #. TRANSLATORS Button text while the report is sent (src/components/SupportSettings.vue:138)
-#: specialVueFakeDummyForL10nScript.js:1255
+#: specialVueFakeDummyForL10nScript.js:1256
 msgid "Sending …"
 msgstr ""
 
 #. TRANSLATORS Button (src/components/SupportSettings.vue:140)
-#: specialVueFakeDummyForL10nScript.js:1257
+#: specialVueFakeDummyForL10nScript.js:1258
 msgid "Send report now"
 msgstr ""
 
 #. TRANSLATORS {date} is a formatted date and time (src/components/SupportSettings.vue:144)
-#: specialVueFakeDummyForL10nScript.js:1259
+#: specialVueFakeDummyForL10nScript.js:1260
 msgid "Last report: {date}"
 msgstr ""
 
 #. TRANSLATORS src/components/SupportSettings.vue:147
-#: specialVueFakeDummyForL10nScript.js:1261
+#: specialVueFakeDummyForL10nScript.js:1262
 msgid "No report sent yet"
 msgstr ""
 
 #. TRANSLATORS {server} is a host name, licenses.voxcloud.nl (src/components/SupportSettings.vue:159)
-#: specialVueFakeDummyForL10nScript.js:1263
+#: specialVueFakeDummyForL10nScript.js:1264
 msgid ""
 "Separate from this switch: while a subscription key is entered, RoomVox also "
 "reports the key, the installation identifier and the number of rooms, room "
@@ -1857,240 +1857,240 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS Section heading (src/components/SupportSettings.vue:164)
-#: specialVueFakeDummyForL10nScript.js:1265
+#: specialVueFakeDummyForL10nScript.js:1266
 msgid "Help"
 msgstr ""
 
 #. TRANSLATORS src/components/SupportSettings.vue:166
-#: specialVueFakeDummyForL10nScript.js:1267
+#: specialVueFakeDummyForL10nScript.js:1268
 msgid "Questions or feedback?"
 msgstr ""
 
 #. TRANSLATORS Link button (src/components/SupportSettings.vue:177)
-#: specialVueFakeDummyForL10nScript.js:1269
+#: specialVueFakeDummyForL10nScript.js:1270
 msgid "Documentation"
 msgstr ""
 
 #. TRANSLATORS Link button (src/components/SupportSettings.vue:186)
-#: specialVueFakeDummyForL10nScript.js:1271
+#: specialVueFakeDummyForL10nScript.js:1272
 msgid "Report an issue"
 msgstr ""
 
 #. TRANSLATORS Link button; Vox apps are the RoomVox family of apps (product names) (src/components/SupportSettings.vue:195)
-#: specialVueFakeDummyForL10nScript.js:1273
+#: specialVueFakeDummyForL10nScript.js:1274
 msgid "Other Vox apps"
 msgstr ""
 
 #. TRANSLATORS Support tab; %n is the number of Nextcloud accounts on this server (src/components/SupportSettings.vue:35)
-#: specialVueFakeDummyForL10nScript.js:1275
+#: specialVueFakeDummyForL10nScript.js:1276
 msgid "%n account on this server"
 msgid_plural "%n accounts on this server"
 msgstr[0] ""
 msgstr[1] ""
 
 #. TRANSLATORS Link that opens the list of usage statistics fields; %n is the number of fields (src/components/SupportSettings.vue:108)
-#: specialVueFakeDummyForL10nScript.js:1277
+#: specialVueFakeDummyForL10nScript.js:1278
 msgid "What is sent, and what it is used for (%n field)"
 msgid_plural "What is sent, and what it is used for (%n fields)"
 msgstr[0] ""
 msgstr[1] ""
 
 #. TRANSLATORS Error in the booking dialog
-#: specialVueFakeDummyForL10nScript.js:1376
+#: specialVueFakeDummyForL10nScript.js:1377
 msgid "Invalid date/time selection"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:1382
+#: specialVueFakeDummyForL10nScript.js:1383
 msgid "End time must be after start time"
 msgstr ""
 
 #. TRANSLATORS Confirmation message
-#: specialVueFakeDummyForL10nScript.js:1394
+#: specialVueFakeDummyForL10nScript.js:1395
 msgid "Booking created successfully"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:1397
+#: specialVueFakeDummyForL10nScript.js:1398
 msgid "Failed to create booking"
 msgstr ""
 
 #. TRANSLATORS src/components/calendar/CreateBookingModal.vue:2
 #. TRANSLATORS Dialog title and button (verb) (src/components/calendar/CreateBookingModal.vue:95)
-#: specialVueFakeDummyForL10nScript.js:1406
-#: specialVueFakeDummyForL10nScript.js:1436
+#: specialVueFakeDummyForL10nScript.js:1407
+#: specialVueFakeDummyForL10nScript.js:1437
 msgid "Create booking"
 msgstr ""
 
 #. TRANSLATORS Heading of the booking dialog (src/components/calendar/CreateBookingModal.vue:5)
-#: specialVueFakeDummyForL10nScript.js:1408
+#: specialVueFakeDummyForL10nScript.js:1409
 msgid "New booking"
 msgstr ""
 
 #. TRANSLATORS Field label: title of the booking (src/components/calendar/CreateBookingModal.vue:10)
-#: specialVueFakeDummyForL10nScript.js:1410
+#: specialVueFakeDummyForL10nScript.js:1411
 msgid "Title"
 msgstr ""
 
 #. TRANSLATORS Placeholder in the booking title field (src/components/calendar/CreateBookingModal.vue:15)
-#: specialVueFakeDummyForL10nScript.js:1412
+#: specialVueFakeDummyForL10nScript.js:1413
 msgid "Meeting name"
 msgstr ""
 
 #. TRANSLATORS Field label and column header (src/components/calendar/CreateBookingModal.vue:21)
 #. TRANSLATORS src/views/BookingOverview.vue:115
 #. TRANSLATORS src/views/PersonalSettings.vue:73
-#: specialVueFakeDummyForL10nScript.js:1414
-#: specialVueFakeDummyForL10nScript.js:2257
-#: specialVueFakeDummyForL10nScript.js:2623
+#: specialVueFakeDummyForL10nScript.js:1415
+#: specialVueFakeDummyForL10nScript.js:2258
+#: specialVueFakeDummyForL10nScript.js:2624
 msgid "Room"
 msgstr ""
 
 #. TRANSLATORS Placeholder of the room picker (src/components/calendar/CreateBookingModal.vue:26)
-#: specialVueFakeDummyForL10nScript.js:1416
+#: specialVueFakeDummyForL10nScript.js:1417
 msgid "Select a room"
 msgstr ""
 
 #. TRANSLATORS Field label (src/components/calendar/CreateBookingModal.vue:34)
-#: specialVueFakeDummyForL10nScript.js:1418
+#: specialVueFakeDummyForL10nScript.js:1419
 msgid "Date"
 msgstr ""
 
 #. TRANSLATORS Placeholder of the date picker (src/components/calendar/CreateBookingModal.vue:40)
-#: specialVueFakeDummyForL10nScript.js:1420
+#: specialVueFakeDummyForL10nScript.js:1421
 msgid "Select date"
 msgstr ""
 
 #. TRANSLATORS Field label and placeholder (src/components/calendar/CreateBookingModal.vue:47)
 #. TRANSLATORS src/components/calendar/CreateBookingModal.vue:53
-#: specialVueFakeDummyForL10nScript.js:1422
-#: specialVueFakeDummyForL10nScript.js:1424
+#: specialVueFakeDummyForL10nScript.js:1423
+#: specialVueFakeDummyForL10nScript.js:1425
 msgid "Start time"
 msgstr ""
 
 #. TRANSLATORS Field label and placeholder (src/components/calendar/CreateBookingModal.vue:57)
 #. TRANSLATORS src/components/calendar/CreateBookingModal.vue:63
-#: specialVueFakeDummyForL10nScript.js:1426
-#: specialVueFakeDummyForL10nScript.js:1428
+#: specialVueFakeDummyForL10nScript.js:1427
+#: specialVueFakeDummyForL10nScript.js:1429
 msgid "End time"
 msgstr ""
 
 #. TRANSLATORS Field label (src/components/calendar/CreateBookingModal.vue:69)
 #. TRANSLATORS src/views/RoomEditor.vue:109
 #. TRANSLATORS src/views/RoomGroupEditor.vue:34
-#: specialVueFakeDummyForL10nScript.js:1430
-#: specialVueFakeDummyForL10nScript.js:3115
-#: specialVueFakeDummyForL10nScript.js:3314
+#: specialVueFakeDummyForL10nScript.js:1431
+#: specialVueFakeDummyForL10nScript.js:3116
+#: specialVueFakeDummyForL10nScript.js:3315
 msgid "Description"
 msgstr ""
 
 #. TRANSLATORS Placeholder in a description field (src/components/calendar/CreateBookingModal.vue:74)
 #. TRANSLATORS src/views/RoomGroupEditor.vue:36
-#: specialVueFakeDummyForL10nScript.js:1432
-#: specialVueFakeDummyForL10nScript.js:3316
+#: specialVueFakeDummyForL10nScript.js:1433
+#: specialVueFakeDummyForL10nScript.js:3317
 msgid "Optional description"
 msgstr ""
 
 #. TRANSLATORS Button: close the dialog without saving (not: cancel a booking) (src/components/calendar/CreateBookingModal.vue:85)
 #. TRANSLATORS src/views/RoomEditor.vue:512
 #. TRANSLATORS src/views/RoomGroupEditor.vue:50
-#: specialVueFakeDummyForL10nScript.js:1434
-#: specialVueFakeDummyForL10nScript.js:3245
-#: specialVueFakeDummyForL10nScript.js:3255
-#: specialVueFakeDummyForL10nScript.js:3322
-#: specialVueFakeDummyForL10nScript.js:3332
+#: specialVueFakeDummyForL10nScript.js:1435
+#: specialVueFakeDummyForL10nScript.js:3246
+#: specialVueFakeDummyForL10nScript.js:3256
+#: specialVueFakeDummyForL10nScript.js:3323
+#: specialVueFakeDummyForL10nScript.js:3333
 msgid "Cancel"
 msgstr ""
 
 #. TRANSLATORS Booking status
-#: specialVueFakeDummyForL10nScript.js:1485
-#: specialVueFakeDummyForL10nScript.js:1997
-#: specialVueFakeDummyForL10nScript.js:2199
+#: specialVueFakeDummyForL10nScript.js:1486
+#: specialVueFakeDummyForL10nScript.js:1998
+#: specialVueFakeDummyForL10nScript.js:2200
 msgid "Accepted"
 msgstr ""
 
 #. TRANSLATORS Booking status: waiting for approval
 #. TRANSLATORS src/views/BookingOverview.vue:11
-#: specialVueFakeDummyForL10nScript.js:1487
-#: specialVueFakeDummyForL10nScript.js:1996
-#: specialVueFakeDummyForL10nScript.js:2201
-#: specialVueFakeDummyForL10nScript.js:2245
+#: specialVueFakeDummyForL10nScript.js:1488
+#: specialVueFakeDummyForL10nScript.js:1997
+#: specialVueFakeDummyForL10nScript.js:2202
+#: specialVueFakeDummyForL10nScript.js:2246
 msgid "Pending"
 msgstr ""
 
 #. TRANSLATORS Booking status
-#: specialVueFakeDummyForL10nScript.js:1489
-#: specialVueFakeDummyForL10nScript.js:1998
-#: specialVueFakeDummyForL10nScript.js:2200
+#: specialVueFakeDummyForL10nScript.js:1490
+#: specialVueFakeDummyForL10nScript.js:1999
+#: specialVueFakeDummyForL10nScript.js:2201
 msgid "Declined"
 msgstr ""
 
 #. TRANSLATORS Booking status when the server reports none
-#: specialVueFakeDummyForL10nScript.js:1491
-#: specialVueFakeDummyForL10nScript.js:2204
+#: specialVueFakeDummyForL10nScript.js:1492
+#: specialVueFakeDummyForL10nScript.js:2205
 msgid "Unknown"
 msgstr ""
 
 #. TRANSLATORS Shown instead of a time for a booking that lasts all day
 #. TRANSLATORS src/views/BookingOverview.vue:150
-#: specialVueFakeDummyForL10nScript.js:1522
-#: specialVueFakeDummyForL10nScript.js:1715
-#: specialVueFakeDummyForL10nScript.js:2271
+#: specialVueFakeDummyForL10nScript.js:1523
+#: specialVueFakeDummyForL10nScript.js:1716
+#: specialVueFakeDummyForL10nScript.js:2272
 msgid "All day"
 msgstr ""
 
 #. TRANSLATORS Confirmation message
-#: specialVueFakeDummyForL10nScript.js:1552
-#: specialVueFakeDummyForL10nScript.js:2143
-#: specialVueFakeDummyForL10nScript.js:2562
+#: specialVueFakeDummyForL10nScript.js:1553
+#: specialVueFakeDummyForL10nScript.js:2144
+#: specialVueFakeDummyForL10nScript.js:2563
 msgid "Booking accepted"
 msgstr ""
 
 #. TRANSLATORS Confirmation message
-#: specialVueFakeDummyForL10nScript.js:1554
-#: specialVueFakeDummyForL10nScript.js:2143
-#: specialVueFakeDummyForL10nScript.js:2562
+#: specialVueFakeDummyForL10nScript.js:1555
+#: specialVueFakeDummyForL10nScript.js:2144
+#: specialVueFakeDummyForL10nScript.js:2563
 msgid "Booking declined"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:1557
+#: specialVueFakeDummyForL10nScript.js:1558
 msgid "Failed to respond to booking"
 msgstr ""
 
 #. TRANSLATORS Confirmation message: one date of a recurring booking was canceled
-#: specialVueFakeDummyForL10nScript.js:1574
-#: specialVueFakeDummyForL10nScript.js:2224
+#: specialVueFakeDummyForL10nScript.js:1575
+#: specialVueFakeDummyForL10nScript.js:2225
 msgid "Occurrence canceled"
 msgstr ""
 
 #. TRANSLATORS Confirmation message
-#: specialVueFakeDummyForL10nScript.js:1576
-#: specialVueFakeDummyForL10nScript.js:2224
+#: specialVueFakeDummyForL10nScript.js:1577
+#: specialVueFakeDummyForL10nScript.js:2225
 msgid "Booking canceled"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:1580
-#: specialVueFakeDummyForL10nScript.js:2228
+#: specialVueFakeDummyForL10nScript.js:1581
+#: specialVueFakeDummyForL10nScript.js:2229
 msgid "Failed to cancel booking"
 msgstr ""
 
 #. TRANSLATORS Dialog title (src/components/calendar/EventDetailsModal.vue:3)
-#: specialVueFakeDummyForL10nScript.js:1587
+#: specialVueFakeDummyForL10nScript.js:1588
 msgid "Booking details"
 msgstr ""
 
 #. TRANSLATORS Button: accept a booking request (verb) (src/components/calendar/EventDetailsModal.vue:48)
-#: specialVueFakeDummyForL10nScript.js:1591
+#: specialVueFakeDummyForL10nScript.js:1592
 msgid "Accept"
 msgstr ""
 
 #. TRANSLATORS Button: decline a booking request (verb) (src/components/calendar/EventDetailsModal.vue:58)
-#: specialVueFakeDummyForL10nScript.js:1593
+#: specialVueFakeDummyForL10nScript.js:1594
 msgid "Decline"
 msgstr ""
 
 #. TRANSLATORS Button and tooltip; Calendar is the Nextcloud Calendar app (src/components/calendar/EventDetailsModal.vue:71)
 #. TRANSLATORS src/views/BookingOverview.vue:184
-#: specialVueFakeDummyForL10nScript.js:1595
-#: specialVueFakeDummyForL10nScript.js:2273
+#: specialVueFakeDummyForL10nScript.js:1596
+#: specialVueFakeDummyForL10nScript.js:2274
 msgid "Open in Calendar"
 msgstr ""
 
@@ -2099,39 +2099,39 @@ msgstr ""
 #. TRANSLATORS Button, dialog title and confirmation: cancel a booking (verb) (src/components/calendar/EventDetailsModal.vue:83)
 #. TRANSLATORS src/views/BookingOverview.vue:191
 #. TRANSLATORS src/views/BookingOverview.vue:239
-#: specialVueFakeDummyForL10nScript.js:1597
-#: specialVueFakeDummyForL10nScript.js:1601
-#: specialVueFakeDummyForL10nScript.js:1615
-#: specialVueFakeDummyForL10nScript.js:2275
-#: specialVueFakeDummyForL10nScript.js:2277
-#: specialVueFakeDummyForL10nScript.js:2291
+#: specialVueFakeDummyForL10nScript.js:1598
+#: specialVueFakeDummyForL10nScript.js:1602
+#: specialVueFakeDummyForL10nScript.js:1616
+#: specialVueFakeDummyForL10nScript.js:2276
+#: specialVueFakeDummyForL10nScript.js:2278
+#: specialVueFakeDummyForL10nScript.js:2292
 msgid "Cancel booking"
 msgstr ""
 
 #. TRANSLATORS Button: close the dialog (src/components/calendar/EventDetailsModal.vue:90)
-#: specialVueFakeDummyForL10nScript.js:1599
+#: specialVueFakeDummyForL10nScript.js:1600
 msgid "Close"
 msgstr ""
 
 #. TRANSLATORS src/components/calendar/EventDetailsModal.vue:101
 #. TRANSLATORS src/views/BookingOverview.vue:218
-#: specialVueFakeDummyForL10nScript.js:1603
-#: specialVueFakeDummyForL10nScript.js:2279
+#: specialVueFakeDummyForL10nScript.js:1604
+#: specialVueFakeDummyForL10nScript.js:2280
 msgid ""
 "This booking is part of a recurring series. What would you like to cancel?"
 msgstr ""
 
 #. TRANSLATORS src/components/calendar/EventDetailsModal.vue:102
 #. TRANSLATORS src/views/BookingOverview.vue:221
-#: specialVueFakeDummyForL10nScript.js:1605
-#: specialVueFakeDummyForL10nScript.js:2281
+#: specialVueFakeDummyForL10nScript.js:1606
+#: specialVueFakeDummyForL10nScript.js:2282
 msgid "The booker will be notified by email."
 msgstr ""
 
 #. TRANSLATORS src/components/calendar/EventDetailsModal.vue:105
 #. TRANSLATORS src/views/BookingOverview.vue:224
-#: specialVueFakeDummyForL10nScript.js:1607
-#: specialVueFakeDummyForL10nScript.js:2283
+#: specialVueFakeDummyForL10nScript.js:1608
+#: specialVueFakeDummyForL10nScript.js:2284
 msgid ""
 "Are you sure you want to cancel this booking? The booker will be notified by "
 "email."
@@ -2139,275 +2139,275 @@ msgstr ""
 
 #. TRANSLATORS Button in the cancel dialog: keep the booking, do not cancel it (src/components/calendar/EventDetailsModal.vue:109)
 #. TRANSLATORS src/views/BookingOverview.vue:229
-#: specialVueFakeDummyForL10nScript.js:1609
-#: specialVueFakeDummyForL10nScript.js:2285
+#: specialVueFakeDummyForL10nScript.js:1610
+#: specialVueFakeDummyForL10nScript.js:2286
 msgid "Keep"
 msgstr ""
 
 #. TRANSLATORS Choice in the cancel dialog: cancel only this date of a recurring booking (src/components/calendar/EventDetailsModal.vue:113)
 #. TRANSLATORS src/views/BookingOverview.vue:232
-#: specialVueFakeDummyForL10nScript.js:1611
-#: specialVueFakeDummyForL10nScript.js:2287
+#: specialVueFakeDummyForL10nScript.js:1612
+#: specialVueFakeDummyForL10nScript.js:2288
 msgid "This occurrence"
 msgstr ""
 
 #. TRANSLATORS Choice in the cancel dialog: cancel all dates of a recurring booking (src/components/calendar/EventDetailsModal.vue:117)
 #. TRANSLATORS src/views/BookingOverview.vue:235
-#: specialVueFakeDummyForL10nScript.js:1613
-#: specialVueFakeDummyForL10nScript.js:2289
+#: specialVueFakeDummyForL10nScript.js:1614
+#: specialVueFakeDummyForL10nScript.js:2290
 msgid "Entire series"
 msgstr ""
 
 #. TRANSLATORS Calendar button that jumps to today, and booking filter
 #. TRANSLATORS src/components/calendar/ResourceCalendar.vue:16
 #. TRANSLATORS src/views/BookingOverview.vue:7
-#: specialVueFakeDummyForL10nScript.js:1696
-#: specialVueFakeDummyForL10nScript.js:1931
-#: specialVueFakeDummyForL10nScript.js:2173
-#: specialVueFakeDummyForL10nScript.js:2243
-#: specialVueFakeDummyForL10nScript.js:2547
+#: specialVueFakeDummyForL10nScript.js:1697
+#: specialVueFakeDummyForL10nScript.js:1932
+#: specialVueFakeDummyForL10nScript.js:2174
+#: specialVueFakeDummyForL10nScript.js:2244
+#: specialVueFakeDummyForL10nScript.js:2548
 msgid "Today"
 msgstr ""
 
 #. TRANSLATORS Calendar view button: show one day
 #. TRANSLATORS src/components/calendar/ResourceCalendar.vue:23
-#: specialVueFakeDummyForL10nScript.js:1698
-#: specialVueFakeDummyForL10nScript.js:1933
+#: specialVueFakeDummyForL10nScript.js:1699
+#: specialVueFakeDummyForL10nScript.js:1934
 msgid "Day"
 msgstr ""
 
 #. TRANSLATORS Calendar view button: show one week
 #. TRANSLATORS src/components/calendar/ResourceCalendar.vue:28
-#: specialVueFakeDummyForL10nScript.js:1700
-#: specialVueFakeDummyForL10nScript.js:1935
+#: specialVueFakeDummyForL10nScript.js:1701
+#: specialVueFakeDummyForL10nScript.js:1936
 msgid "Week"
 msgstr ""
 
 #. TRANSLATORS Calendar view button: show one month
 #. TRANSLATORS src/components/calendar/ResourceCalendar.vue:33
-#: specialVueFakeDummyForL10nScript.js:1702
-#: specialVueFakeDummyForL10nScript.js:1937
+#: specialVueFakeDummyForL10nScript.js:1703
+#: specialVueFakeDummyForL10nScript.js:1938
 msgid "Month"
 msgstr ""
 
 #. TRANSLATORS Confirmation message after dragging a booking to another time
-#: specialVueFakeDummyForL10nScript.js:1796
+#: specialVueFakeDummyForL10nScript.js:1797
 msgid "Booking rescheduled"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:1799
+#: specialVueFakeDummyForL10nScript.js:1800
 msgid "Failed to reschedule booking"
 msgstr ""
 
 #. TRANSLATORS Confirmation message
-#: specialVueFakeDummyForL10nScript.js:1819
+#: specialVueFakeDummyForL10nScript.js:1820
 msgid "Booking updated"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:1822
+#: specialVueFakeDummyForL10nScript.js:1823
 msgid "Failed to update booking"
 msgstr ""
 
 #. TRANSLATORS Booking filter: all statuses or all dates
-#: specialVueFakeDummyForL10nScript.js:1995
-#: specialVueFakeDummyForL10nScript.js:2008
+#: specialVueFakeDummyForL10nScript.js:1996
+#: specialVueFakeDummyForL10nScript.js:2009
 msgid "All"
 msgstr ""
 
 #. TRANSLATORS Booking filter
-#: specialVueFakeDummyForL10nScript.js:2003
+#: specialVueFakeDummyForL10nScript.js:2004
 msgid "Upcoming"
 msgstr ""
 
 #. TRANSLATORS Booking filter
 #. TRANSLATORS src/views/BookingOverview.vue:15
-#: specialVueFakeDummyForL10nScript.js:2005
-#: specialVueFakeDummyForL10nScript.js:2247
+#: specialVueFakeDummyForL10nScript.js:2006
+#: specialVueFakeDummyForL10nScript.js:2248
 msgid "This week"
 msgstr ""
 
 #. TRANSLATORS Booking filter
-#: specialVueFakeDummyForL10nScript.js:2007
+#: specialVueFakeDummyForL10nScript.js:2008
 msgid "This month"
 msgstr ""
 
 #. TRANSLATORS Booking filter
-#: specialVueFakeDummyForL10nScript.js:2010
+#: specialVueFakeDummyForL10nScript.js:2011
 msgid "Past"
 msgstr ""
 
 #. TRANSLATORS Empty state
-#: specialVueFakeDummyForL10nScript.js:2056
+#: specialVueFakeDummyForL10nScript.js:2057
 msgid "No pending bookings"
 msgstr ""
 
 #. TRANSLATORS Empty state
-#: specialVueFakeDummyForL10nScript.js:2058
+#: specialVueFakeDummyForL10nScript.js:2059
 msgid "No accepted bookings"
 msgstr ""
 
 #. TRANSLATORS Empty state
-#: specialVueFakeDummyForL10nScript.js:2060
+#: specialVueFakeDummyForL10nScript.js:2061
 msgid "No declined bookings"
 msgstr ""
 
 #. TRANSLATORS Empty state
-#: specialVueFakeDummyForL10nScript.js:2062
+#: specialVueFakeDummyForL10nScript.js:2063
 msgid "No bookings"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:2066
+#: specialVueFakeDummyForL10nScript.js:2067
 msgid "All booking requests have been processed"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:2067
+#: specialVueFakeDummyForL10nScript.js:2068
 msgid "No events found for the selected filters"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:2132
+#: specialVueFakeDummyForL10nScript.js:2133
 msgid "Failed to load bookings"
 msgstr ""
 
 #. TRANSLATORS Relative date shown instead of a date
-#: specialVueFakeDummyForL10nScript.js:2177
-#: specialVueFakeDummyForL10nScript.js:2548
+#: specialVueFakeDummyForL10nScript.js:2178
+#: specialVueFakeDummyForL10nScript.js:2549
 msgid "Tomorrow"
 msgstr ""
 
 #. TRANSLATORS Booking status: the request has not been answered yet
-#: specialVueFakeDummyForL10nScript.js:2203
+#: specialVueFakeDummyForL10nScript.js:2204
 msgid "Needs action"
 msgstr ""
 
 #. TRANSLATORS Tooltip of an icon button; also read by screen readers (src/views/BookingOverview.vue:66)
-#: specialVueFakeDummyForL10nScript.js:2251
+#: specialVueFakeDummyForL10nScript.js:2252
 msgid "List view"
 msgstr ""
 
 #. TRANSLATORS Tooltip of an icon button; also read by screen readers (src/views/BookingOverview.vue:73)
-#: specialVueFakeDummyForL10nScript.js:2253
+#: specialVueFakeDummyForL10nScript.js:2254
 msgid "Calendar view"
 msgstr ""
 
 #. TRANSLATORS Column header: the booking title (src/views/BookingOverview.vue:111)
 #. TRANSLATORS src/views/PersonalSettings.vue:74
-#: specialVueFakeDummyForL10nScript.js:2255
-#: specialVueFakeDummyForL10nScript.js:2625
+#: specialVueFakeDummyForL10nScript.js:2256
+#: specialVueFakeDummyForL10nScript.js:2626
 msgid "Event"
 msgstr ""
 
 #. TRANSLATORS Column header and heading (src/views/BookingOverview.vue:120)
 #. TRANSLATORS src/views/PersonalSettings.vue:30
 #. TRANSLATORS src/views/RoomEditor.vue:73
-#: specialVueFakeDummyForL10nScript.js:2259
-#: specialVueFakeDummyForL10nScript.js:2613
-#: specialVueFakeDummyForL10nScript.js:3097
+#: specialVueFakeDummyForL10nScript.js:2260
+#: specialVueFakeDummyForL10nScript.js:2614
+#: specialVueFakeDummyForL10nScript.js:3098
 msgid "Location"
 msgstr ""
 
 #. TRANSLATORS Column header: date and time of the booking (src/views/BookingOverview.vue:125)
 #. TRANSLATORS src/views/PersonalSettings.vue:75
-#: specialVueFakeDummyForL10nScript.js:2261
-#: specialVueFakeDummyForL10nScript.js:2627
+#: specialVueFakeDummyForL10nScript.js:2262
+#: specialVueFakeDummyForL10nScript.js:2628
 msgid "When"
 msgstr ""
 
 #. TRANSLATORS Column header: the person who booked (src/views/BookingOverview.vue:130)
-#: specialVueFakeDummyForL10nScript.js:2263
+#: specialVueFakeDummyForL10nScript.js:2264
 msgid "Organizer"
 msgstr ""
 
 #. TRANSLATORS Column header (src/views/BookingOverview.vue:135)
-#. TRANSLATORS src/views/RoomList.vue:140
-#: specialVueFakeDummyForL10nScript.js:2265
-#: specialVueFakeDummyForL10nScript.js:3525
-#: specialVueFakeDummyForL10nScript.js:3557
+#. TRANSLATORS src/views/RoomList.vue:141
+#: specialVueFakeDummyForL10nScript.js:2266
+#: specialVueFakeDummyForL10nScript.js:3526
+#: specialVueFakeDummyForL10nScript.js:3558
 msgid "Status"
 msgstr ""
 
 #. TRANSLATORS Column header above the action buttons (src/views/BookingOverview.vue:139)
-#. TRANSLATORS src/views/RoomList.vue:141
-#: specialVueFakeDummyForL10nScript.js:2267
-#: specialVueFakeDummyForL10nScript.js:3527
-#: specialVueFakeDummyForL10nScript.js:3559
+#. TRANSLATORS src/views/RoomList.vue:142
+#: specialVueFakeDummyForL10nScript.js:2268
+#: specialVueFakeDummyForL10nScript.js:3528
+#: specialVueFakeDummyForL10nScript.js:3560
 msgid "Actions"
 msgstr ""
 
 #. TRANSLATORS Role heading: groups that can see the room
-#: specialVueFakeDummyForL10nScript.js:2325
+#: specialVueFakeDummyForL10nScript.js:2326
 msgid "Viewers"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:2326
+#: specialVueFakeDummyForL10nScript.js:2327
 msgid "Groups that can see the room in their calendar, but cannot book."
 msgstr ""
 
 #. TRANSLATORS Empty state of the Viewers role
-#: specialVueFakeDummyForL10nScript.js:2328
+#: specialVueFakeDummyForL10nScript.js:2329
 msgid "No viewers configured"
 msgstr ""
 
 #. TRANSLATORS Role heading: groups that can book the room
-#: specialVueFakeDummyForL10nScript.js:2333
+#: specialVueFakeDummyForL10nScript.js:2334
 msgid "Bookers"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:2334
+#: specialVueFakeDummyForL10nScript.js:2335
 msgid ""
 "Groups that can see and book the room. Bookings follow the auto-accept or "
 "approval workflow."
 msgstr ""
 
 #. TRANSLATORS Empty state of the Bookers role
-#: specialVueFakeDummyForL10nScript.js:2336
+#: specialVueFakeDummyForL10nScript.js:2337
 msgid "No bookers configured"
 msgstr ""
 
 #. TRANSLATORS Role heading: groups that manage the room
-#: specialVueFakeDummyForL10nScript.js:2341
+#: specialVueFakeDummyForL10nScript.js:2342
 msgid "Managers"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:2342
+#: specialVueFakeDummyForL10nScript.js:2343
 msgid ""
 "Groups that can see, book, and manage the room. Members receive approval "
 "requests and can accept/decline bookings."
 msgstr ""
 
 #. TRANSLATORS Empty state of the Managers role
-#: specialVueFakeDummyForL10nScript.js:2344
+#: specialVueFakeDummyForL10nScript.js:2345
 msgid "No managers configured"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:2381
+#: specialVueFakeDummyForL10nScript.js:2382
 msgid "Failed to load permissions"
 msgstr ""
 
 #. TRANSLATORS Confirmation message
 #. TRANSLATORS src/views/PermissionEditor.vue:93
-#: specialVueFakeDummyForL10nScript.js:2428
-#: specialVueFakeDummyForL10nScript.js:2458
+#: specialVueFakeDummyForL10nScript.js:2429
+#: specialVueFakeDummyForL10nScript.js:2459
 msgid "Permissions saved"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:2431
+#: specialVueFakeDummyForL10nScript.js:2432
 msgid "Failed to save permissions"
 msgstr ""
 
 #. TRANSLATORS Heading; {name} is the name of a room or room group (src/views/PermissionEditor.vue:11)
-#: specialVueFakeDummyForL10nScript.js:2442
+#: specialVueFakeDummyForL10nScript.js:2443
 msgid "Permissions: {name}"
 msgstr ""
 
 #. TRANSLATORS src/views/PermissionEditor.vue:15
-#: specialVueFakeDummyForL10nScript.js:2444
+#: specialVueFakeDummyForL10nScript.js:2445
 msgid ""
 "These permissions apply to all rooms in this group. Individual rooms can "
 "have additional permissions on top of these."
 msgstr ""
 
 #. TRANSLATORS src/views/PermissionEditor.vue:19
-#: specialVueFakeDummyForL10nScript.js:2446
+#: specialVueFakeDummyForL10nScript.js:2447
 msgid ""
 "This room inherits permissions from its group (shown as \"inherited\" "
 "below). You can add room-specific permissions that will be merged with the "
@@ -2415,429 +2415,429 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS Label above the permissions that come from the room group (src/views/PermissionEditor.vue:34)
-#: specialVueFakeDummyForL10nScript.js:2448
+#: specialVueFakeDummyForL10nScript.js:2449
 msgid "Inherited from group"
 msgstr ""
 
 #. TRANSLATORS Badge next to a permission that comes from the room group; keep it short (src/views/PermissionEditor.vue:41)
-#: specialVueFakeDummyForL10nScript.js:2450
+#: specialVueFakeDummyForL10nScript.js:2451
 msgid "inherited"
 msgstr ""
 
 #. TRANSLATORS Placeholder of the search field for Nextcloud groups (src/views/PermissionEditor.vue:67)
-#: specialVueFakeDummyForL10nScript.js:2452
+#: specialVueFakeDummyForL10nScript.js:2453
 msgid "Search groups …"
 msgstr ""
 
 #. TRANSLATORS Button (src/views/PermissionEditor.vue:87)
-#: specialVueFakeDummyForL10nScript.js:2456
+#: specialVueFakeDummyForL10nScript.js:2457
 msgid "Save permissions"
 msgstr ""
 
 #. TRANSLATORS Tab label; keep it short
-#: specialVueFakeDummyForL10nScript.js:2497
+#: specialVueFakeDummyForL10nScript.js:2498
 msgid "My rooms"
 msgstr ""
 
 #. TRANSLATORS Tab label; {count} is the number of open booking requests
-#: specialVueFakeDummyForL10nScript.js:2502
+#: specialVueFakeDummyForL10nScript.js:2503
 msgid "Approvals ({count})"
 msgstr ""
 
 #. TRANSLATORS Tab label; keep it short
-#: specialVueFakeDummyForL10nScript.js:2504
+#: specialVueFakeDummyForL10nScript.js:2505
 msgid "Approvals"
 msgstr ""
 
 #. TRANSLATORS Role label: the user is a Nextcloud administrator (a person); keep it short
-#: specialVueFakeDummyForL10nScript.js:2513
+#: specialVueFakeDummyForL10nScript.js:2514
 msgid "Administrator"
 msgstr ""
 
 #. TRANSLATORS Role badge: the user manages the room; keep it short
-#: specialVueFakeDummyForL10nScript.js:2515
+#: specialVueFakeDummyForL10nScript.js:2516
 msgid "Manager"
 msgstr ""
 
 #. TRANSLATORS Role badge: the user can book the room; keep it short
-#: specialVueFakeDummyForL10nScript.js:2517
+#: specialVueFakeDummyForL10nScript.js:2518
 msgid "Booker"
 msgstr ""
 
 #. TRANSLATORS Role badge: the user can only see the room; keep it short
-#: specialVueFakeDummyForL10nScript.js:2519
+#: specialVueFakeDummyForL10nScript.js:2520
 msgid "Viewer"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:2589
+#: specialVueFakeDummyForL10nScript.js:2590
 msgid "Failed to load approvals"
 msgstr ""
 
 #. TRANSLATORS Empty state heading (src/views/PersonalSettings.vue:16)
-#: specialVueFakeDummyForL10nScript.js:2603
+#: specialVueFakeDummyForL10nScript.js:2604
 msgid "No rooms"
 msgstr ""
 
 #. TRANSLATORS src/views/PersonalSettings.vue:17
-#: specialVueFakeDummyForL10nScript.js:2605
+#: specialVueFakeDummyForL10nScript.js:2606
 msgid ""
 "You do not have access to any rooms yet. Ask your administrator to grant you "
 "access."
 msgstr ""
 
 #. TRANSLATORS Column header: room type (src/views/PersonalSettings.vue:28)
-#. TRANSLATORS src/views/RoomList.vue:118
-#: specialVueFakeDummyForL10nScript.js:2609
-#: specialVueFakeDummyForL10nScript.js:3517
-#: specialVueFakeDummyForL10nScript.js:3549
+#. TRANSLATORS src/views/RoomList.vue:119
+#: specialVueFakeDummyForL10nScript.js:2610
+#: specialVueFakeDummyForL10nScript.js:3518
+#: specialVueFakeDummyForL10nScript.js:3550
 msgid "Type"
 msgstr ""
 
 #. TRANSLATORS Column header and field label: who to ask about the room (src/views/PersonalSettings.vue:32)
-#: specialVueFakeDummyForL10nScript.js:2615
+#: specialVueFakeDummyForL10nScript.js:2616
 msgid "Responsible contact"
 msgstr ""
 
 #. TRANSLATORS Column header: the user's role for the room (src/views/PersonalSettings.vue:34)
-#: specialVueFakeDummyForL10nScript.js:2617
+#: specialVueFakeDummyForL10nScript.js:2618
 msgid "Role"
 msgstr ""
 
 #. TRANSLATORS Empty state heading (src/views/PersonalSettings.vue:63)
-#: specialVueFakeDummyForL10nScript.js:2619
+#: specialVueFakeDummyForL10nScript.js:2620
 msgid "No pending approvals"
 msgstr ""
 
 #. TRANSLATORS src/views/PersonalSettings.vue:64
-#: specialVueFakeDummyForL10nScript.js:2621
+#: specialVueFakeDummyForL10nScript.js:2622
 msgid "All booking requests have been processed."
 msgstr ""
 
 #. TRANSLATORS Column header: the person who requested the booking (src/views/PersonalSettings.vue:77)
-#: specialVueFakeDummyForL10nScript.js:2629
+#: specialVueFakeDummyForL10nScript.js:2630
 msgid "Requested by"
 msgstr ""
 
 #. TRANSLATORS Option in the room group picker: the room belongs to no group
-#: specialVueFakeDummyForL10nScript.js:2679
-#: specialVueFakeDummyForL10nScript.js:3480
+#: specialVueFakeDummyForL10nScript.js:2680
+#: specialVueFakeDummyForL10nScript.js:3481
 msgid "No group"
 msgstr ""
 
 #. TRANSLATORS Result of checking an Exchange room address
-#: specialVueFakeDummyForL10nScript.js:2764
+#: specialVueFakeDummyForL10nScript.js:2765
 msgid "Resource found"
 msgstr ""
 
 #. TRANSLATORS Result of checking an Exchange room address
-#: specialVueFakeDummyForL10nScript.js:2767
+#: specialVueFakeDummyForL10nScript.js:2768
 msgid "Resource not found"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:2781
+#: specialVueFakeDummyForL10nScript.js:2782
 msgid "Failed to queue sync"
 msgstr ""
 
 #. TRANSLATORS Error; the feed is the room's calendar feed link
-#: specialVueFakeDummyForL10nScript.js:2799
+#: specialVueFakeDummyForL10nScript.js:2800
 msgid "Failed to update feed"
 msgstr ""
 
 #. TRANSLATORS Error; the feed is the room's calendar feed link
-#: specialVueFakeDummyForL10nScript.js:2814
+#: specialVueFakeDummyForL10nScript.js:2815
 msgid "Failed to regenerate feed"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:2827
+#: specialVueFakeDummyForL10nScript.js:2828
 msgid "Could not copy to clipboard"
 msgstr ""
 
 #. TRANSLATORS Error under the email field
-#: specialVueFakeDummyForL10nScript.js:2872
+#: specialVueFakeDummyForL10nScript.js:2873
 msgid "Invalid email address"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:2877
+#: specialVueFakeDummyForL10nScript.js:2878
 msgid "Capacity cannot be negative"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:2883
+#: specialVueFakeDummyForL10nScript.js:2884
 msgid "Port must be between 1 and 65535"
 msgstr ""
 
 #. TRANSLATORS Heading (src/views/RoomEditor.vue:13)
 #. TRANSLATORS src/views/RoomList.vue:25
-#: specialVueFakeDummyForL10nScript.js:3073
-#: specialVueFakeDummyForL10nScript.js:3497
-#: specialVueFakeDummyForL10nScript.js:3503
+#: specialVueFakeDummyForL10nScript.js:3074
+#: specialVueFakeDummyForL10nScript.js:3498
+#: specialVueFakeDummyForL10nScript.js:3504
 msgid "New room"
 msgstr ""
 
 #. TRANSLATORS Heading (src/views/RoomEditor.vue:15)
-#: specialVueFakeDummyForL10nScript.js:3075
+#: specialVueFakeDummyForL10nScript.js:3076
 msgid "Edit room"
 msgstr ""
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:26)
-#: specialVueFakeDummyForL10nScript.js:3079
+#: specialVueFakeDummyForL10nScript.js:3080
 msgid "Room name"
 msgstr ""
 
 #. TRANSLATORS src/views/RoomEditor.vue:29
-#: specialVueFakeDummyForL10nScript.js:3081
+#: specialVueFakeDummyForL10nScript.js:3082
 msgid "e.g. Meeting Room 1"
 msgstr ""
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:37)
-#: specialVueFakeDummyForL10nScript.js:3083
+#: specialVueFakeDummyForL10nScript.js:3084
 msgid "Room number"
 msgstr ""
 
 #. TRANSLATORS Placeholder: example room number; keep the format, translate floor and room (src/views/RoomEditor.vue:41)
-#: specialVueFakeDummyForL10nScript.js:3085
+#: specialVueFakeDummyForL10nScript.js:3086
 msgid "e.g. 2.17 (floor.room)"
 msgstr ""
 
 #. TRANSLATORS Placeholder of the capacity field (src/views/RoomEditor.vue:51)
-#: specialVueFakeDummyForL10nScript.js:3089
+#: specialVueFakeDummyForL10nScript.js:3090
 msgid "Number of seats"
 msgstr ""
 
 #. TRANSLATORS Field label: the floor of the building (src/views/RoomEditor.vue:56)
-#: specialVueFakeDummyForL10nScript.js:3091
+#: specialVueFakeDummyForL10nScript.js:3092
 msgid "Floor"
 msgstr ""
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:63)
-#: specialVueFakeDummyForL10nScript.js:3095
+#: specialVueFakeDummyForL10nScript.js:3096
 msgid "Room type"
 msgstr ""
 
 #. TRANSLATORS Placeholder: example building name; may be replaced by a local example (src/views/RoomEditor.vue:80)
-#: specialVueFakeDummyForL10nScript.js:3101
+#: specialVueFakeDummyForL10nScript.js:3102
 msgid "e.g. Building A"
 msgstr ""
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:84)
-#: specialVueFakeDummyForL10nScript.js:3103
+#: specialVueFakeDummyForL10nScript.js:3104
 msgid "Street and number"
 msgstr ""
 
 #. TRANSLATORS Placeholder: example street address; may be replaced by a local example (src/views/RoomEditor.vue:88)
-#: specialVueFakeDummyForL10nScript.js:3105
+#: specialVueFakeDummyForL10nScript.js:3106
 msgid "e.g. Heidelberglaan 8"
 msgstr ""
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:92)
-#: specialVueFakeDummyForL10nScript.js:3107
+#: specialVueFakeDummyForL10nScript.js:3108
 msgid "Postal code"
 msgstr ""
 
 #. TRANSLATORS Placeholder: example postal code; may be replaced by a local example (src/views/RoomEditor.vue:96)
-#: specialVueFakeDummyForL10nScript.js:3109
+#: specialVueFakeDummyForL10nScript.js:3110
 msgid "e.g. 3584 CS"
 msgstr ""
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:100)
-#: specialVueFakeDummyForL10nScript.js:3111
+#: specialVueFakeDummyForL10nScript.js:3112
 msgid "City"
 msgstr ""
 
 #. TRANSLATORS Placeholder: example city; may be replaced by a local example (src/views/RoomEditor.vue:104)
-#: specialVueFakeDummyForL10nScript.js:3113
+#: specialVueFakeDummyForL10nScript.js:3114
 msgid "e.g. Utrecht"
 msgstr ""
 
 #. TRANSLATORS Placeholder (src/views/RoomEditor.vue:113)
-#: specialVueFakeDummyForL10nScript.js:3117
+#: specialVueFakeDummyForL10nScript.js:3118
 msgid "Optional room description"
 msgstr ""
 
 #. TRANSLATORS src/views/RoomEditor.vue:118
-#: specialVueFakeDummyForL10nScript.js:3119
+#: specialVueFakeDummyForL10nScript.js:3120
 msgid "Responsible contact (visible to viewers)"
 msgstr ""
 
 #. TRANSLATORS Placeholder of the responsible contact field; {email} is an example email address (src/views/RoomEditor.vue:122)
-#: specialVueFakeDummyForL10nScript.js:3121
+#: specialVueFakeDummyForL10nScript.js:3122
 msgid "e.g. {email} or 'Ask building manager'"
 msgstr ""
 
 #. TRANSLATORS src/views/RoomEditor.vue:144
-#: specialVueFakeDummyForL10nScript.js:3125
+#: specialVueFakeDummyForL10nScript.js:3126
 msgid "Auto-accept bookings (no manual approval required)"
 msgstr ""
 
 #. TRANSLATORS src/views/RoomEditor.vue:150
-#: specialVueFakeDummyForL10nScript.js:3127
+#: specialVueFakeDummyForL10nScript.js:3128
 msgid "Room is active and bookable"
 msgstr ""
 
 #. TRANSLATORS Toggle button (src/views/RoomEditor.vue:158)
-#: specialVueFakeDummyForL10nScript.js:3129
+#: specialVueFakeDummyForL10nScript.js:3130
 msgid "Hide email settings"
 msgstr ""
 
 #. TRANSLATORS Toggle button that shows the email address field (src/views/RoomEditor.vue:160)
-#: specialVueFakeDummyForL10nScript.js:3131
+#: specialVueFakeDummyForL10nScript.js:3132
 msgid "Custom email address"
 msgstr ""
 
 #. TRANSLATORS CalDAV is a calendar protocol; keep the name (src/views/RoomEditor.vue:165)
-#: specialVueFakeDummyForL10nScript.js:3133
+#: specialVueFakeDummyForL10nScript.js:3134
 msgid ""
 "A unique email is auto-generated for CalDAV scheduling. Only change this if "
 "you need a specific address."
 msgstr ""
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:168)
-#: specialVueFakeDummyForL10nScript.js:3135
+#: specialVueFakeDummyForL10nScript.js:3136
 msgid "Email address"
 msgstr ""
 
 #. TRANSLATORS src/views/RoomEditor.vue:171
-#: specialVueFakeDummyForL10nScript.js:3137
+#: specialVueFakeDummyForL10nScript.js:3138
 msgid "Leave empty for auto-generated address"
 msgstr ""
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:181)
-#: specialVueFakeDummyForL10nScript.js:3139
+#: specialVueFakeDummyForL10nScript.js:3140
 msgid "Room group"
 msgstr ""
 
 #. TRANSLATORS Section heading: when the room can be booked (src/views/RoomEditor.vue:193)
-#: specialVueFakeDummyForL10nScript.js:3141
+#: specialVueFakeDummyForL10nScript.js:3142
 msgid "Availability"
 msgstr ""
 
 #. TRANSLATORS src/views/RoomEditor.vue:195
-#: specialVueFakeDummyForL10nScript.js:3143
+#: specialVueFakeDummyForL10nScript.js:3144
 msgid ""
 "Restrict when this room can be booked. Bookings outside these hours will be "
 "automatically declined."
 msgstr ""
 
 #. TRANSLATORS Switch label (src/views/RoomEditor.vue:203)
-#: specialVueFakeDummyForL10nScript.js:3145
+#: specialVueFakeDummyForL10nScript.js:3146
 msgid "Restrict booking hours"
 msgstr ""
 
 #. TRANSLATORS Heading of an availability rule; {number} is its position, 1, 2, 3 (src/views/RoomEditor.vue:213)
-#: specialVueFakeDummyForL10nScript.js:3147
+#: specialVueFakeDummyForL10nScript.js:3148
 msgid "Rule {number}"
 msgstr ""
 
 #. TRANSLATORS Field label: weekdays a rule applies to (src/views/RoomEditor.vue:225)
-#: specialVueFakeDummyForL10nScript.js:3149
+#: specialVueFakeDummyForL10nScript.js:3150
 msgid "Days"
 msgstr ""
 
 #. TRANSLATORS Field label: start time of an availability rule (src/views/RoomEditor.vue:240)
-#: specialVueFakeDummyForL10nScript.js:3151
+#: specialVueFakeDummyForL10nScript.js:3152
 msgid "From"
 msgstr ""
 
 #. TRANSLATORS Field label: end time of an availability rule (src/views/RoomEditor.vue:245)
-#: specialVueFakeDummyForL10nScript.js:3153
+#: specialVueFakeDummyForL10nScript.js:3154
 msgid "To"
 msgstr ""
 
 #. TRANSLATORS Button that adds an availability rule (src/views/RoomEditor.vue:254)
-#: specialVueFakeDummyForL10nScript.js:3155
+#: specialVueFakeDummyForL10nScript.js:3156
 msgid "+ Add rule"
 msgstr ""
 
 #. TRANSLATORS Label before buttons with ready-made availability rules (src/views/RoomEditor.vue:260)
-#: specialVueFakeDummyForL10nScript.js:3157
+#: specialVueFakeDummyForL10nScript.js:3158
 msgid "Presets:"
 msgstr ""
 
 #. TRANSLATORS Preset button: Monday to Friday, 08:00 to 18:00 (src/views/RoomEditor.vue:263)
-#: specialVueFakeDummyForL10nScript.js:3159
+#: specialVueFakeDummyForL10nScript.js:3160
 msgid "Weekdays 08-18"
 msgstr ""
 
 #. TRANSLATORS Preset button: Monday to Friday, 09:00 to 17:00 (src/views/RoomEditor.vue:267)
-#: specialVueFakeDummyForL10nScript.js:3161
+#: specialVueFakeDummyForL10nScript.js:3162
 msgid "Weekdays 09-17"
 msgstr ""
 
 #. TRANSLATORS Field label: how many days ahead the room can be booked (src/views/RoomEditor.vue:274)
-#: specialVueFakeDummyForL10nScript.js:3163
+#: specialVueFakeDummyForL10nScript.js:3164
 msgid "Maximum booking horizon"
 msgstr ""
 
 #. TRANSLATORS src/views/RoomEditor.vue:276
-#: specialVueFakeDummyForL10nScript.js:3165
+#: specialVueFakeDummyForL10nScript.js:3166
 msgid ""
 "Limit how far in advance bookings can be made. Recurring events that extend "
 "beyond this limit will be declined. Set to 0 for no limit."
 msgstr ""
 
 #. TRANSLATORS Unit after the number field of the booking horizon (src/views/RoomEditor.vue:285)
-#: specialVueFakeDummyForL10nScript.js:3169
+#: specialVueFakeDummyForL10nScript.js:3170
 msgid "days"
 msgstr ""
 
 #. TRANSLATORS Section heading; SMTP is the protocol for sending mail (src/views/RoomEditor.vue:292)
-#: specialVueFakeDummyForL10nScript.js:3171
+#: specialVueFakeDummyForL10nScript.js:3172
 msgid "SMTP configuration"
 msgstr ""
 
 #. TRANSLATORS SMTP is the protocol for sending mail; keep the abbreviation (src/views/RoomEditor.vue:295)
-#: specialVueFakeDummyForL10nScript.js:3173
+#: specialVueFakeDummyForL10nScript.js:3174
 msgid ""
 "Optional: configure a dedicated SMTP server for this room. If empty, the "
 "global Nextcloud mail configuration is used."
 msgstr ""
 
 #. TRANSLATORS Field label: the name of the mail server (src/views/RoomEditor.vue:300)
-#: specialVueFakeDummyForL10nScript.js:3175
+#: specialVueFakeDummyForL10nScript.js:3176
 msgid "SMTP host"
 msgstr ""
 
 #. TRANSLATORS Field label: the port number of the mail server (src/views/RoomEditor.vue:307)
-#: specialVueFakeDummyForL10nScript.js:3179
+#: specialVueFakeDummyForL10nScript.js:3180
 msgid "SMTP port"
 msgstr ""
 
 #. TRANSLATORS Field label: login name for the mail server (src/views/RoomEditor.vue:318)
-#: specialVueFakeDummyForL10nScript.js:3181
+#: specialVueFakeDummyForL10nScript.js:3182
 msgid "Username"
 msgstr ""
 
 #. TRANSLATORS Placeholder of the mail server login name field (src/views/RoomEditor.vue:322)
-#: specialVueFakeDummyForL10nScript.js:3183
+#: specialVueFakeDummyForL10nScript.js:3184
 msgid "SMTP username"
 msgstr ""
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:326)
-#: specialVueFakeDummyForL10nScript.js:3185
+#: specialVueFakeDummyForL10nScript.js:3186
 msgid "Password"
 msgstr ""
 
 #. TRANSLATORS src/views/RoomEditor.vue:329
-#: specialVueFakeDummyForL10nScript.js:3187
+#: specialVueFakeDummyForL10nScript.js:3188
 msgid "Leave empty to keep current"
 msgstr ""
 
 #. TRANSLATORS Field label: connection encryption, followed by the options None, TLS and SSL (src/views/RoomEditor.vue:334)
-#: specialVueFakeDummyForL10nScript.js:3189
+#: specialVueFakeDummyForL10nScript.js:3190
 msgid "Encryption"
 msgstr ""
 
 #. TRANSLATORS Encryption option: no encryption (src/views/RoomEditor.vue:356)
-#: specialVueFakeDummyForL10nScript.js:3191
+#: specialVueFakeDummyForL10nScript.js:3192
 msgid "None"
 msgstr ""
 
 #. TRANSLATORS Section heading. A feed is a link that calendar apps subscribe to (src/views/RoomEditor.vue:364)
-#: specialVueFakeDummyForL10nScript.js:3193
+#: specialVueFakeDummyForL10nScript.js:3194
 msgid "External calendar feed"
 msgstr ""
 
 #. TRANSLATORS iCal is a calendar file format; keep the name. The app names are product names (src/views/RoomEditor.vue:367)
-#: specialVueFakeDummyForL10nScript.js:3195
+#: specialVueFakeDummyForL10nScript.js:3196
 msgid ""
 "Publish this room's bookings as an iCal feed that external calendar apps "
 "(Nextcloud Calendar, Outlook, Apple Calendar) and signage displays can "
@@ -2845,12 +2845,12 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS Switch label (src/views/RoomEditor.vue:376)
-#: specialVueFakeDummyForL10nScript.js:3197
+#: specialVueFakeDummyForL10nScript.js:3198
 msgid "Enable external feed"
 msgstr ""
 
 #. TRANSLATORS src/views/RoomEditor.vue:381
-#: specialVueFakeDummyForL10nScript.js:3199
+#: specialVueFakeDummyForL10nScript.js:3200
 msgid ""
 "Anyone with this URL can see the titles and organizers of all bookings for "
 "this room. Only share it with people or systems you trust. If a URL leaks, "
@@ -2859,266 +2859,266 @@ msgstr ""
 
 #. TRANSLATORS Field label: the link to the calendar feed (src/views/RoomEditor.vue:386)
 #. TRANSLATORS src/views/RoomEditor.vue:391
-#: specialVueFakeDummyForL10nScript.js:3201
-#: specialVueFakeDummyForL10nScript.js:3203
+#: specialVueFakeDummyForL10nScript.js:3202
+#: specialVueFakeDummyForL10nScript.js:3204
 msgid "Feed URL"
 msgstr ""
 
 #. TRANSLATORS Button: create a new feed link, the old one stops working (src/views/RoomEditor.vue:406)
-#: specialVueFakeDummyForL10nScript.js:3209
+#: specialVueFakeDummyForL10nScript.js:3210
 msgid "Regenerate URL"
 msgstr ""
 
 #. TRANSLATORS src/views/RoomEditor.vue:409
-#: specialVueFakeDummyForL10nScript.js:3211
+#: specialVueFakeDummyForL10nScript.js:3212
 msgid ""
 "Regenerating creates a new URL and immediately breaks any existing "
 "subscriptions."
 msgstr ""
 
 #. TRANSLATORS Section heading; Exchange is Microsoft Exchange (src/views/RoomEditor.vue:420)
-#: specialVueFakeDummyForL10nScript.js:3213
+#: specialVueFakeDummyForL10nScript.js:3214
 msgid "Exchange calendar sync"
 msgstr ""
 
 #. TRANSLATORS Microsoft 365 Exchange is a product name (src/views/RoomEditor.vue:423)
-#: specialVueFakeDummyForL10nScript.js:3215
+#: specialVueFakeDummyForL10nScript.js:3216
 msgid ""
 "Map this room to a Microsoft 365 Exchange room resource. Bookings will be "
 "synced bidirectionally."
 msgstr ""
 
 #. TRANSLATORS Field label: email address of the room mailbox in Microsoft Exchange (src/views/RoomEditor.vue:429)
-#: specialVueFakeDummyForL10nScript.js:3217
+#: specialVueFakeDummyForL10nScript.js:3218
 msgid "Exchange resource email"
 msgstr ""
 
 #. TRANSLATORS Button text while the address is checked (src/views/RoomEditor.vue:446)
-#: specialVueFakeDummyForL10nScript.js:3221
+#: specialVueFakeDummyForL10nScript.js:3222
 msgid "Validating …"
 msgstr ""
 
 #. TRANSLATORS Button: check the address (verb) (src/views/RoomEditor.vue:448)
-#: specialVueFakeDummyForL10nScript.js:3223
+#: specialVueFakeDummyForL10nScript.js:3224
 msgid "Validate"
 msgstr ""
 
 #. TRANSLATORS src/views/RoomEditor.vue:461
-#: specialVueFakeDummyForL10nScript.js:3225
+#: specialVueFakeDummyForL10nScript.js:3226
 msgid "Enable sync for this room"
 msgstr ""
 
 #. TRANSLATORS Status; Exchange is Microsoft Exchange (src/views/RoomEditor.vue:471)
-#: specialVueFakeDummyForL10nScript.js:3227
+#: specialVueFakeDummyForL10nScript.js:3228
 msgid "Exchange sync queued …"
 msgstr ""
 
 #. TRANSLATORS Status; Exchange is Microsoft Exchange (src/views/RoomEditor.vue:473)
-#: specialVueFakeDummyForL10nScript.js:3229
+#: specialVueFakeDummyForL10nScript.js:3230
 msgid "Syncing Exchange calendar …"
 msgstr ""
 
 #. TRANSLATORS Label followed by an error message (src/views/RoomEditor.vue:478)
-#: specialVueFakeDummyForL10nScript.js:3231
+#: specialVueFakeDummyForL10nScript.js:3232
 msgid "Initial sync failed:"
 msgstr ""
 
 #. TRANSLATORS Button (src/views/RoomEditor.vue:481)
-#: specialVueFakeDummyForL10nScript.js:3233
+#: specialVueFakeDummyForL10nScript.js:3234
 msgid "Retry"
 msgstr ""
 
 #. TRANSLATORS Status; Exchange is Microsoft Exchange (src/views/RoomEditor.vue:487)
-#: specialVueFakeDummyForL10nScript.js:3235
+#: specialVueFakeDummyForL10nScript.js:3236
 msgid "Exchange calendar synced successfully"
 msgstr ""
 
 #. TRANSLATORS Label followed by a date and time (src/views/RoomEditor.vue:492)
-#: specialVueFakeDummyForL10nScript.js:3237
+#: specialVueFakeDummyForL10nScript.js:3238
 msgid "Last synced:"
 msgstr ""
 
 #. TRANSLATORS Label followed by an error message (src/views/RoomEditor.vue:497)
-#: specialVueFakeDummyForL10nScript.js:3239
+#: specialVueFakeDummyForL10nScript.js:3240
 msgid "Last error:"
 msgstr ""
 
 #. TRANSLATORS Button (src/views/RoomEditor.vue:507)
-#: specialVueFakeDummyForL10nScript.js:3241
+#: specialVueFakeDummyForL10nScript.js:3242
 msgid "Create room"
 msgstr ""
 
 #. TRANSLATORS Button (src/views/RoomEditor.vue:509)
 #. TRANSLATORS Button (src/views/RoomGroupEditor.vue:47)
-#: specialVueFakeDummyForL10nScript.js:3243
-#: specialVueFakeDummyForL10nScript.js:3320
+#: specialVueFakeDummyForL10nScript.js:3244
+#: specialVueFakeDummyForL10nScript.js:3321
 msgid "Save changes"
 msgstr ""
 
 #. TRANSLATORS Button (src/views/RoomEditor.vue:519)
 #. TRANSLATORS src/views/RoomGroupEditor.vue:56
-#: specialVueFakeDummyForL10nScript.js:3247
-#: specialVueFakeDummyForL10nScript.js:3324
+#: specialVueFakeDummyForL10nScript.js:3248
+#: specialVueFakeDummyForL10nScript.js:3325
 msgid "Manage permissions"
 msgstr ""
 
 #. TRANSLATORS Button and dialog title (src/views/RoomEditor.vue:526)
 #. TRANSLATORS src/views/RoomEditor.vue:533
-#: specialVueFakeDummyForL10nScript.js:3249
-#: specialVueFakeDummyForL10nScript.js:3251
+#: specialVueFakeDummyForL10nScript.js:3250
+#: specialVueFakeDummyForL10nScript.js:3252
 msgid "Delete room"
 msgstr ""
 
 #. TRANSLATORS src/views/RoomEditor.vue:535
-#: specialVueFakeDummyForL10nScript.js:3253
+#: specialVueFakeDummyForL10nScript.js:3254
 msgid ""
 "Are you sure you want to delete this room? This action cannot be undone."
 msgstr ""
 
 #. TRANSLATORS Heading (src/views/RoomGroupEditor.vue:13)
-#: specialVueFakeDummyForL10nScript.js:3304
+#: specialVueFakeDummyForL10nScript.js:3305
 msgid "New room group"
 msgstr ""
 
 #. TRANSLATORS Heading (src/views/RoomGroupEditor.vue:15)
-#: specialVueFakeDummyForL10nScript.js:3306
+#: specialVueFakeDummyForL10nScript.js:3307
 msgid "Edit room group"
 msgstr ""
 
 #. TRANSLATORS Field label: name of the room group (src/views/RoomGroupEditor.vue:25)
-#: specialVueFakeDummyForL10nScript.js:3310
+#: specialVueFakeDummyForL10nScript.js:3311
 msgid "Group name"
 msgstr ""
 
 #. TRANSLATORS Placeholder: example room group name; may be replaced by a local example (src/views/RoomGroupEditor.vue:28)
-#: specialVueFakeDummyForL10nScript.js:3312
+#: specialVueFakeDummyForL10nScript.js:3313
 msgid "e.g. Floor 3"
 msgstr ""
 
 #. TRANSLATORS Button: create a room group (src/views/RoomGroupEditor.vue:45)
-#: specialVueFakeDummyForL10nScript.js:3318
+#: specialVueFakeDummyForL10nScript.js:3319
 msgid "Create group"
 msgstr ""
 
 #. TRANSLATORS Button: delete a room group (src/views/RoomGroupEditor.vue:63)
-#: specialVueFakeDummyForL10nScript.js:3326
+#: specialVueFakeDummyForL10nScript.js:3327
 msgid "Delete group"
 msgstr ""
 
 #. TRANSLATORS Dialog title (src/views/RoomGroupEditor.vue:71)
-#: specialVueFakeDummyForL10nScript.js:3328
+#: specialVueFakeDummyForL10nScript.js:3329
 msgid "Delete room group"
 msgstr ""
 
 #. TRANSLATORS src/views/RoomGroupEditor.vue:73
-#: specialVueFakeDummyForL10nScript.js:3330
+#: specialVueFakeDummyForL10nScript.js:3331
 msgid ""
 "Are you sure you want to delete this room group? Rooms in this group will "
 "become ungrouped. This only works if no rooms are assigned."
 msgstr ""
 
 #. TRANSLATORS Placeholder of the room search field (src/views/RoomList.vue:9)
-#: specialVueFakeDummyForL10nScript.js:3493
+#: specialVueFakeDummyForL10nScript.js:3494
 msgid "Search rooms …"
 msgstr ""
 
 #. TRANSLATORS Button: create a room group (src/views/RoomList.vue:19)
-#: specialVueFakeDummyForL10nScript.js:3495
+#: specialVueFakeDummyForL10nScript.js:3496
 msgid "New group"
 msgstr ""
 
 #. TRANSLATORS Empty state heading (src/views/RoomList.vue:33)
-#: specialVueFakeDummyForL10nScript.js:3499
+#: specialVueFakeDummyForL10nScript.js:3500
 msgid "No rooms configured"
 msgstr ""
 
 #. TRANSLATORS src/views/RoomList.vue:34
-#: specialVueFakeDummyForL10nScript.js:3501
+#: specialVueFakeDummyForL10nScript.js:3502
 msgid "Create your first room to get started"
 msgstr ""
 
 #. TRANSLATORS Empty state heading after a search (src/views/RoomList.vue:52)
-#: specialVueFakeDummyForL10nScript.js:3505
+#: specialVueFakeDummyForL10nScript.js:3506
 msgid "No matching rooms"
 msgstr ""
 
 #. TRANSLATORS src/views/RoomList.vue:53
-#: specialVueFakeDummyForL10nScript.js:3507
+#: specialVueFakeDummyForL10nScript.js:3508
 msgid "Try a different search query"
 msgstr ""
 
 #. TRANSLATORS Accessible name of the actions menu button; {name} is a room group name; read by screen readers (src/views/RoomList.vue:74)
-#: specialVueFakeDummyForL10nScript.js:3509
+#: specialVueFakeDummyForL10nScript.js:3510
 msgid "Actions for group {name}"
 msgstr ""
 
 #. TRANSLATORS Menu item (src/views/RoomList.vue:80)
-#: specialVueFakeDummyForL10nScript.js:3511
+#: specialVueFakeDummyForL10nScript.js:3512
 msgid "Edit group"
 msgstr ""
 
-#. TRANSLATORS src/views/RoomList.vue:111
-#: specialVueFakeDummyForL10nScript.js:3515
-#: specialVueFakeDummyForL10nScript.js:3547
+#. TRANSLATORS Column heading in the room list: the room number, abbreviated (src/views/RoomList.vue:112)
+#: specialVueFakeDummyForL10nScript.js:3516
+#: specialVueFakeDummyForL10nScript.js:3548
 msgid "Room nr."
 msgstr ""
 
-#. TRANSLATORS Column header (src/views/RoomList.vue:126)
-#: specialVueFakeDummyForL10nScript.js:3519
-#: specialVueFakeDummyForL10nScript.js:3551
+#. TRANSLATORS Column header (src/views/RoomList.vue:127)
+#: specialVueFakeDummyForL10nScript.js:3520
+#: specialVueFakeDummyForL10nScript.js:3552
 msgid "Address"
 msgstr ""
 
-#. TRANSLATORS Column header: bookings are accepted without approval (src/views/RoomList.vue:139)
-#: specialVueFakeDummyForL10nScript.js:3523
-#: specialVueFakeDummyForL10nScript.js:3555
+#. TRANSLATORS Column header: bookings are accepted without approval (src/views/RoomList.vue:140)
+#: specialVueFakeDummyForL10nScript.js:3524
+#: specialVueFakeDummyForL10nScript.js:3556
 msgid "Auto-accept"
 msgstr ""
 
-#. TRANSLATORS Value in the Auto-accept column (src/views/RoomList.vue:163)
-#: specialVueFakeDummyForL10nScript.js:3529
-#: specialVueFakeDummyForL10nScript.js:3561
+#. TRANSLATORS Value in the Auto-accept column (src/views/RoomList.vue:164)
+#: specialVueFakeDummyForL10nScript.js:3530
+#: specialVueFakeDummyForL10nScript.js:3562
 msgid "Yes"
 msgstr ""
 
-#. TRANSLATORS Value in the Auto-accept column (src/views/RoomList.vue:165)
-#: specialVueFakeDummyForL10nScript.js:3531
-#: specialVueFakeDummyForL10nScript.js:3563
+#. TRANSLATORS Value in the Auto-accept column (src/views/RoomList.vue:166)
+#: specialVueFakeDummyForL10nScript.js:3532
+#: specialVueFakeDummyForL10nScript.js:3564
 msgid "No"
 msgstr ""
 
-#. TRANSLATORS Room status badge (src/views/RoomList.vue:173)
-#: specialVueFakeDummyForL10nScript.js:3533
-#: specialVueFakeDummyForL10nScript.js:3565
+#. TRANSLATORS Room status badge (src/views/RoomList.vue:174)
+#: specialVueFakeDummyForL10nScript.js:3534
+#: specialVueFakeDummyForL10nScript.js:3566
 msgid "Active"
 msgstr ""
 
-#. TRANSLATORS Room status badge (src/views/RoomList.vue:175)
-#: specialVueFakeDummyForL10nScript.js:3535
-#: specialVueFakeDummyForL10nScript.js:3567
+#. TRANSLATORS Room status badge (src/views/RoomList.vue:176)
+#: specialVueFakeDummyForL10nScript.js:3536
+#: specialVueFakeDummyForL10nScript.js:3568
 msgid "Inactive"
 msgstr ""
 
-#. TRANSLATORS Accessible name of the actions menu button; {name} is a room name; read by screen readers (src/views/RoomList.vue:181)
-#. TRANSLATORS src/views/RoomList.vue:315
-#: specialVueFakeDummyForL10nScript.js:3537
-#: specialVueFakeDummyForL10nScript.js:3569
+#. TRANSLATORS Accessible name of the actions menu button; {name} is a room name; read by screen readers (src/views/RoomList.vue:182)
+#. TRANSLATORS src/views/RoomList.vue:317
+#: specialVueFakeDummyForL10nScript.js:3538
+#: specialVueFakeDummyForL10nScript.js:3570
 msgid "Actions for room {name}"
 msgstr ""
 
-#. TRANSLATORS Menu item (verb) (src/views/RoomList.vue:187)
-#: specialVueFakeDummyForL10nScript.js:3539
-#: specialVueFakeDummyForL10nScript.js:3571
+#. TRANSLATORS Menu item (verb) (src/views/RoomList.vue:188)
+#: specialVueFakeDummyForL10nScript.js:3540
+#: specialVueFakeDummyForL10nScript.js:3572
 msgid "Edit"
 msgstr ""
 
-#. TRANSLATORS src/views/RoomList.vue:208
-#: specialVueFakeDummyForL10nScript.js:3541
+#. TRANSLATORS src/views/RoomList.vue:209
+#: specialVueFakeDummyForL10nScript.js:3542
 msgid "No rooms in this group"
 msgstr ""
 
-#. TRANSLATORS Heading above rooms that belong to no room group (src/views/RoomList.vue:219)
-#: specialVueFakeDummyForL10nScript.js:3543
+#. TRANSLATORS Heading above rooms that belong to no room group (src/views/RoomList.vue:220)
+#: specialVueFakeDummyForL10nScript.js:3544
 msgid "Ungrouped rooms"
 msgstr ""
 
