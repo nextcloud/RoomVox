@@ -10,8 +10,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-01 15:37+0000\n"
-"Last-Translator: \"AI first translation (Claude)\" <bot-voxcloud-ai@bots.noreply.weblate.org>\n"
+"PO-Revision-Date: 2026-12-01 19:33+0000\n"
+"Last-Translator: Rik Dekker <user-5@users.noreply.weblate.voxcloud.nl>\n"
 "Language-Team: Dutch <https://weblate.voxcloud.nl/projects/voxcloud/roomvox/nl/>\n"
 "X-Generator: Weblate 2026.11.2\n"
 
@@ -1766,7 +1766,7 @@ msgstr "Beheerder"
 
 #. TRANSLATORS Role badge: the user manages the room; keep it short
 msgid "Manager"
-msgstr "Beheerder"
+msgstr "Manager"
 
 #. TRANSLATORS Role badge: the user can book the room; keep it short
 msgid "Booker"

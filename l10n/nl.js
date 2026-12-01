@@ -426,7 +426,7 @@ OC.L10N.register(
     "Approvals ({count})" : "Goedkeuringen ({count})",
     "Approvals" : "Goedkeuringen",
     "Administrator" : "Beheerder",
-    "Manager" : "Beheerder",
+    "Manager" : "Manager",
     "Booker" : "Boeker",
     "Viewer" : "Bekijker",
     "Failed to load approvals" : "Goedkeuringen laden mislukt",
