@@ -61,7 +61,6 @@ OC.L10N.register(
     "Booking confirmed: %1$s — %2$s" : "Booking bekræftet: %1$s — %2$s",
     "Booking declined: %1$s — %2$s" : "Booking afvist: %1$s — %2$s",
     "Booking not permitted: %1$s — %2$s" : "Booking ikke tilladt: %1$s — %2$s",
-    "_Booking declined: %1$s — %2$s (exceeds the %n-day booking horizon)_::_Booking declined: %1$s — %2$s (exceeds the %n-day booking horizon)_" : ["Booking afvist: %1$s — %2$s (mere end %n dag frem)","Booking afvist: %1$s — %2$s (mere end %n dage frem)"],
     "Booking declined: %s — outside availability hours" : "Booking afvist: %s — uden for bookingtiderne",
     "Booking temporarily unavailable: %s" : "Booking midlertidigt ikke mulig: %s",
     "Booking conflict: %1$s — %2$s" : "Bookingkonflikt: %1$s — %2$s",

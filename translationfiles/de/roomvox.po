@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: roomvox\n"
 "Report-Msgid-Bugs-To: translations\\@example.com\n"
-"POT-Creation-Date: 2026-12-01 09:51+0100\n"
+"POT-Creation-Date: 2026-12-01 13:20+0100\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -246,8 +246,8 @@ msgid "Booking not permitted: %1$s — %2$s"
 msgstr ""
 
 #. TRANSLATORS Mail subject; %1$s is the room name, %2$s the booking title, %n the number of days ahead the room can be booked
-msgid "Booking declined: %1$s — %2$s (exceeds the %n-day booking horizon)"
-msgid_plural "Booking declined: %1$s — %2$s (exceeds the %n-day booking horizon)"
+msgid "Booking declined: %1$s — %2$s (more than %n day ahead)"
+msgid_plural "Booking declined: %1$s — %2$s (more than %n days ahead)"
 msgstr[0] ""
 msgstr[1] ""
 
@@ -859,7 +859,7 @@ msgstr "E-Mail"
 #. TRANSLATORS Column header and field label: number of seats (src/App.vue:181)
 #. TRANSLATORS src/views/PersonalSettings.vue:29
 #. TRANSLATORS src/views/RoomEditor.vue:44
-#. TRANSLATORS src/views/RoomList.vue:133
+#. TRANSLATORS src/views/RoomList.vue:134
 msgid "Capacity"
 msgstr "Kapazität"
 
@@ -1192,6 +1192,7 @@ msgstr "Bitte gib einen Abonnementschlüssel ein"
 msgid "Failed to save subscription key"
 msgstr "Speichern des Abonnementschlüssels fehlgeschlagen"
 
+#. TRANSLATORS Notification after the subscription key was saved and checked: the subscription is now active
 msgid "Subscription activated!"
 msgstr "Abonnement aktiviert!"
 
@@ -1638,12 +1639,12 @@ msgid "Organizer"
 msgstr "Organisator"
 
 #. TRANSLATORS Column header (src/views/BookingOverview.vue:135)
-#. TRANSLATORS src/views/RoomList.vue:140
+#. TRANSLATORS src/views/RoomList.vue:141
 msgid "Status"
 msgstr "Status"
 
 #. TRANSLATORS Column header above the action buttons (src/views/BookingOverview.vue:139)
-#. TRANSLATORS src/views/RoomList.vue:141
+#. TRANSLATORS src/views/RoomList.vue:142
 msgid "Actions"
 msgstr "Aktionen"
 
@@ -1759,7 +1760,7 @@ msgid "You do not have access to any rooms yet. Ask your administrator to grant 
 msgstr "Du hast noch keinen Zugang zu Räumen. Bitte einen Administrator, dir Zugang zu gewähren."
 
 #. TRANSLATORS Column header: room type (src/views/PersonalSettings.vue:28)
-#. TRANSLATORS src/views/RoomList.vue:118
+#. TRANSLATORS src/views/RoomList.vue:119
 msgid "Type"
 msgstr "Typ"
 
@@ -2192,48 +2193,48 @@ msgstr ""
 msgid "Edit group"
 msgstr "Gruppe bearbeiten"
 
-#. TRANSLATORS src/views/RoomList.vue:111
+#. TRANSLATORS Column heading in the room list: the room number, abbreviated (src/views/RoomList.vue:112)
 msgid "Room nr."
 msgstr "Raum Nr."
 
-#. TRANSLATORS Column header (src/views/RoomList.vue:126)
+#. TRANSLATORS Column header (src/views/RoomList.vue:127)
 msgid "Address"
 msgstr "Adresse"
 
-#. TRANSLATORS Column header: bookings are accepted without approval (src/views/RoomList.vue:139)
+#. TRANSLATORS Column header: bookings are accepted without approval (src/views/RoomList.vue:140)
 msgid "Auto-accept"
 msgstr "Auto-Akzeptieren"
 
-#. TRANSLATORS Value in the Auto-accept column (src/views/RoomList.vue:163)
+#. TRANSLATORS Value in the Auto-accept column (src/views/RoomList.vue:164)
 msgid "Yes"
 msgstr "Ja"
 
-#. TRANSLATORS Value in the Auto-accept column (src/views/RoomList.vue:165)
+#. TRANSLATORS Value in the Auto-accept column (src/views/RoomList.vue:166)
 msgid "No"
 msgstr "Nein"
 
-#. TRANSLATORS Room status badge (src/views/RoomList.vue:173)
+#. TRANSLATORS Room status badge (src/views/RoomList.vue:174)
 msgid "Active"
 msgstr "Aktiv"
 
-#. TRANSLATORS Room status badge (src/views/RoomList.vue:175)
+#. TRANSLATORS Room status badge (src/views/RoomList.vue:176)
 msgid "Inactive"
 msgstr "Inaktiv"
 
-#. TRANSLATORS Accessible name of the actions menu button; {name} is a room name; read by screen readers (src/views/RoomList.vue:181)
-#. TRANSLATORS src/views/RoomList.vue:315
+#. TRANSLATORS Accessible name of the actions menu button; {name} is a room name; read by screen readers (src/views/RoomList.vue:182)
+#. TRANSLATORS src/views/RoomList.vue:317
 msgid "Actions for room {name}"
 msgstr ""
 
-#. TRANSLATORS Menu item (verb) (src/views/RoomList.vue:187)
+#. TRANSLATORS Menu item (verb) (src/views/RoomList.vue:188)
 msgid "Edit"
 msgstr "Bearbeiten"
 
-#. TRANSLATORS src/views/RoomList.vue:208
+#. TRANSLATORS src/views/RoomList.vue:209
 msgid "No rooms in this group"
 msgstr "Keine Räume in dieser Gruppe"
 
-#. TRANSLATORS Heading above rooms that belong to no room group (src/views/RoomList.vue:219)
+#. TRANSLATORS Heading above rooms that belong to no room group (src/views/RoomList.vue:220)
 msgid "Ungrouped rooms"
 msgstr "Nicht gruppierte Räume"
 

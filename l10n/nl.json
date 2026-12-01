@@ -7,7 +7,6 @@
     "Booking confirmed: %1$s — %2$s" : "Boeking bevestigd: %1$s — %2$s",
     "Booking declined: %1$s — %2$s" : "Boeking afgewezen: %1$s — %2$s",
     "Booking not permitted: %1$s — %2$s" : "Boeking niet toegestaan: %1$s — %2$s",
-    "_Booking declined: %1$s — %2$s (exceeds the %n-day booking horizon)_::_Booking declined: %1$s — %2$s (exceeds the %n-day booking horizon)_" : ["Boeking afgewezen: %1$s — %2$s (overschrijdt de boekingshorizon van %n dag)","Boeking afgewezen: %1$s — %2$s (overschrijdt de boekingshorizon van %n dagen)"],
     "Booking declined: %s — outside availability hours" : "Boeking afgewezen: %s — buiten de beschikbaarheidstijden",
     "Booking temporarily unavailable: %s" : "Boeking tijdelijk niet beschikbaar: %s",
     "Booking conflict: %1$s — %2$s" : "Boekingsconflict: %1$s — %2$s",
