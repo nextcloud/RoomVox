@@ -17,6 +17,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Source strings are American English throughout**: every translatable string follows American spelling ("canceled", "license", "organization"), as Nextcloud writes its own. 1.6.0 switched the remaining British spellings in the source but left the German, French and Dutch translations under the old spelling, so those lines showed in English; they are attached to the American strings again (10 in Dutch, 1 each in German and French). Identifiers and iCalendar's `CANCELLED` status are unchanged.
 - **The subject of the mail about a booking too far ahead now reads "more than 3 days ahead"** instead of "exceeds the 3-day booking horizon". The old wording was the same for one day and for several, so languages with different plural forms could not translate it correctly. Translators get a note on two short strings as well ("Room nr.", "Subscription activated!").
 
+### Security
+
+- **Three JavaScript dependencies updated**, as proposed for the GitHub repository ([#54](https://github.com/nextcloud/RoomVox/pull/54), [#55](https://github.com/nextcloud/RoomVox/pull/55), [#59](https://github.com/nextcloud/RoomVox/pull/59)): DOMPurify 3.5.0, fast-xml-parser 5.12.1 and fast-uri 3.1.9. That fixes two low advisories in packages that ship in the app's JavaScript (DOMPurify, fast-xml-parser) and a moderate one in a build tool (fast-uri). The other three updates proposed there ([#50](https://github.com/nextcloud/RoomVox/pull/50), [#51](https://github.com/nextcloud/RoomVox/pull/51), [#57](https://github.com/nextcloud/RoomVox/pull/57)) were already in, with newer versions. `npm audit` on the shipped dependencies still reports 6 moderate advisories, in Nextcloud's own `@nextcloud/*` libraries and webdav; fixing those needs major upgrades of those libraries.
+
 ## [1.6.1] - 2026-10-11 - Security fix
 
 ### Security
