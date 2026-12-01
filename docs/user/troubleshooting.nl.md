@@ -91,7 +91,7 @@ RoomVox is beschikbaar in het Engels, Nederlands, Duits en Frans. De taal wordt 
 1. Check je Nextcloud-taal in **Persoonlijke instellingen → Taal**
 2. Ververs hard: `Ctrl+Shift+R` / `Cmd+Shift+R`
 
-Wil je RoomVox in een andere taal, neem dan contact op met je beheerder — vertalingen kunnen via Transifex bijgedragen worden.
+Wil je RoomVox in een andere taal, neem dan contact op met je beheerder. RoomVox verhuist naar de Weblate van VoxCloud; tot die verhuizing komen er geen talen bij en kunnen nieuwe teksten een tijdje in het Engels verschijnen. Zie je een fout in een vertaling? Meld die dan als issue op [GitHub](https://github.com/nextcloud/RoomVox/issues).
 
 ## Zie ook
 

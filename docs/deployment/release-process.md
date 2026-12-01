@@ -158,22 +158,15 @@ curl -s -w "\nHTTP %{http_code}\n" -X POST \
 - Sync all git remotes
 - Make a release announcement if it's a major version
 
-## Translations Workflow
+## Translations
 
-RoomVox is translated into English (source), Dutch, German, and French. Translation files live in `l10n/<lang>.{json,js}`.
+RoomVox ships in English (source), Dutch, German, and French. It is moving to VoxCloud's Weblate, and until it has moved its translations are **frozen**: `l10n/<lang>.js|json` and `translationfiles/<lang>/roomvox.po` do not change, not by hand and not by script. Source strings may change, and so may the POT and the manifests `l10n/.source-*.json` that follow from them.
 
-Before release:
+At a release:
 
-```bash
-# Verify all source strings are in the en bundle
-grep -rE "t\('roomvox'" src/ lib/ | sort -u
-
-# Build l10n/{lang}.js from l10n/{lang}.json
-python3 regenerate_js_translations.py  # if applicable, or via webpack
-
-# Re-run npm build
-npm run build
-```
+- Do not pull translations, do not bring translations over from the GitHub repository, do not edit the translations in `l10n/` or `translationfiles/<lang>/`, and do not run `scripts/json-to-po.js` or `scripts/generate-l10n-js.js`. Translations that Nextcloud's bot may still commit on GitHub stay there; the move picks them up.
+- The source-string guard (`scripts/check-l10n-sync.js`) still runs before every `npm run build` and in CI. When it fails on a new or changed string, run `npm run pot` and commit `translationfiles/templates/roomvox.pot` with the manifests `l10n/.source-strings.json` and `l10n/.source-count.json`. Ignore only the Transifex wording and the `git push github main` in the fix it prints: GitHub only gets a release, through `push-to-github.sh`.
+- New and changed strings ship in English and are translated after the move. Say so in the release notes when a visible part of the interface is affected.
 
 ## Raising the Nextcloud ceiling
 

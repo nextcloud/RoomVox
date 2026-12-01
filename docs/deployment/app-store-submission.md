@@ -88,12 +88,9 @@ npm run build
 ls -lh js/
 ```
 
-### Regenerate Translations (if needed)
+### Translations: Nothing to Regenerate
 
-```bash
-# After editing l10n/*.json files
-npm run build  # rebuild also picks up updated translations
-```
+RoomVox's translations are frozen until it moves to VoxCloud's Weblate. Do not edit or regenerate the translations (`l10n/<lang>.js|json`, `translationfiles/<lang>/`); the tarball ships `l10n/` as it is in the repository. See [Release Process → Translations](release-process.md#translations).
 
 ### Create the Tarball
 

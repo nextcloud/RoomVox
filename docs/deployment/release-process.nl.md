@@ -53,6 +53,16 @@ RoomVox heeft geen runtime-Composer-dependencies, dus de tarball bevat terecht g
 
 **Certificaat en key moeten bij elkaar horen.** Vergelijk voor elke release de MD5 van je lokale public key met die van het certificaat in de App Store. Vraag nooit zomaar een nieuw certificaat aan: een nieuw certificaat trekt het oude in en breekt alles wat er nog op leunt.
 
+## Vertalingen
+
+RoomVox is er in het Engels (de brontaal), Nederlands, Duits en Frans. De app verhuist naar de Weblate van VoxCloud, en tot die verhuizing liggen de vertalingen **vast**: `l10n/<lang>.js|json` en `translationfiles/<lang>/roomvox.po` veranderen niet, niet met de hand en niet met een script. Bronteksten mogen wel veranderen, en daarmee ook de POT en de manifesten `l10n/.source-*.json`.
+
+Bij een release haal je dus geen vertalingen op, neem je geen vertalingen over uit de GitHub-repository, pas je geen vertalingen aan in `l10n/` of `translationfiles/<lang>/` en draai je `scripts/json-to-po.js` en `scripts/generate-l10n-js.js` niet. Vertalingen die de bot van Nextcloud nog op GitHub zet, blijven daar staan; de verhuizing neemt ze mee.
+
+De controle op bronteksten (`scripts/check-l10n-sync.js`) draait nog steeds, vóór elke `npm run build` en in de automatische tests op Forgejo. Faalt die op een nieuwe of gewijzigde tekst, draai dan `npm run pot` en commit `translationfiles/templates/roomvox.pot` samen met de manifesten `l10n/.source-strings.json` en `l10n/.source-count.json`. Van de oplossing die de controle voorstelt, sla je alleen de verwijzing naar Transifex en de `git push github main` over: GitHub krijgt alleen een release, via `push-to-github.sh`.
+
+Nieuwe en gewijzigde teksten gaan in het Engels mee en worden na de verhuizing vertaald. Zeg dat in de toelichting bij de release als het een zichtbaar deel van de app raakt.
+
 ## Het Nextcloud-plafond ophogen
 
 Ondersteuning voor een nieuwe Nextcloud-major volgt steeds dezelfde route: controleer de app tegen een **draaiende** instantie van die major — niet tegen de release notes — door elk `OCP\`-symbool dat de app importeert te resolven en elke class te laden, installeer en enable de app, en lees het log. Leg de audit vast onder `docs/architecture/`, verhoog dan pas `max-version` in `info.xml` plus het versienummer in beide versiebestanden, en smoke-test op de bijbehorende testserver.
