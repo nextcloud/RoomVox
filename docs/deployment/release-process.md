@@ -160,13 +160,14 @@ curl -s -w "\nHTTP %{http_code}\n" -X POST \
 
 ## Translations
 
-RoomVox ships in English (source), Dutch, German, and French. It is moving to VoxCloud's Weblate, and until it has moved its translations are **frozen**: `l10n/<lang>.js|json` and `translationfiles/<lang>/roomvox.po` do not change, not by hand and not by script. Source strings may change, and so may the POT and the manifests `l10n/.source-*.json` that follow from them.
+RoomVox is translated in VoxCloud's Weblate (component `voxcloud/roomvox`). `translationfiles/<lang>/roomvox.po` is the source and Weblate its only writer, through pull requests from the branch `l10n/weblate`; CI builds `l10n/<lang>.js|json` from those files. The full steps are in [RELEASE_CHECKLIST.md § 2](../../RELEASE_CHECKLIST.md).
 
 At a release:
 
-- Do not pull translations, do not bring translations over from the GitHub repository, do not edit the translations in `l10n/` or `translationfiles/<lang>/`, and do not run `scripts/json-to-po.js` or `scripts/generate-l10n-js.js`. Translations that Nextcloud's bot may still commit on GitHub stay there; the move picks them up.
-- The source-string guard (`scripts/check-l10n-sync.js`) still runs before every `npm run build` and in CI. When it fails on a new or changed string, run `npm run pot` and commit `translationfiles/templates/roomvox.pot` with the manifests `l10n/.source-strings.json` and `l10n/.source-count.json`. Ignore only the Transifex wording and the `git push github main` in the fix it prints: GitHub only gets a release, through `push-to-github.sh`.
-- New and changed strings ship in English and are translated after the move. Say so in the release notes when a visible part of the interface is affected.
+- New strings get a first translation by AI, which a person approves on a review page before it goes into Weblate; people review it there afterwards.
+- Merge Weblate's pull request once `l10n sync` and `l10n gate` are green, and build the tarball after that.
+- The source-string guard (`scripts/check-l10n-sync.js`) still runs before every `npm run build` and in CI. When it fails on a new or changed string, run `npm run pot` and commit `translationfiles/templates/roomvox.pot` with the manifests `l10n/.source-strings.json` and `l10n/.source-count.json`.
+- A wrong translation is fixed in Weblate, never in the repository.
 
 ## Raising the Nextcloud ceiling
 

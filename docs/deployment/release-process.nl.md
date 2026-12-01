@@ -55,13 +55,14 @@ RoomVox heeft geen runtime-Composer-dependencies, dus de tarball bevat terecht g
 
 ## Vertalingen
 
-RoomVox is er in het Engels (de brontaal), Nederlands, Duits en Frans. De app verhuist naar de Weblate van VoxCloud, en tot die verhuizing liggen de vertalingen **vast**: `l10n/<lang>.js|json` en `translationfiles/<lang>/roomvox.po` veranderen niet, niet met de hand en niet met een script. Bronteksten mogen wel veranderen, en daarmee ook de POT en de manifesten `l10n/.source-*.json`.
+RoomVox wordt vertaald in de Weblate van VoxCloud (component `voxcloud/roomvox`). `translationfiles/<lang>/roomvox.po` is de bron en Weblate de enige die erin schrijft, via pull requests vanaf de branch `l10n/weblate`; de automatische tests bouwen daaruit `l10n/<lang>.js|json`. De volledige stappen staan in [RELEASE_CHECKLIST.md § 2](../../RELEASE_CHECKLIST.md).
 
-Bij een release haal je dus geen vertalingen op, neem je geen vertalingen over uit de GitHub-repository, pas je geen vertalingen aan in `l10n/` of `translationfiles/<lang>/` en draai je `scripts/json-to-po.js` en `scripts/generate-l10n-js.js` niet. Vertalingen die de bot van Nextcloud nog op GitHub zet, blijven daar staan; de verhuizing neemt ze mee.
+Bij een release:
 
-De controle op bronteksten (`scripts/check-l10n-sync.js`) draait nog steeds, vóór elke `npm run build` en in de automatische tests op Forgejo. Faalt die op een nieuwe of gewijzigde tekst, draai dan `npm run pot` en commit `translationfiles/templates/roomvox.pot` samen met de manifesten `l10n/.source-strings.json` en `l10n/.source-count.json`. Van de oplossing die de controle voorstelt, sla je alleen de verwijzing naar Transifex en de `git push github main` over: GitHub krijgt alleen een release, via `push-to-github.sh`.
-
-Nieuwe en gewijzigde teksten gaan in het Engels mee en worden na de verhuizing vertaald. Zeg dat in de toelichting bij de release als het een zichtbaar deel van de app raakt.
+- Nieuwe teksten krijgen een eerste vertaling door AI. Een mens keurt die goed op een reviewpagina voordat ze in Weblate komt; daar reviewen mensen haar daarna.
+- Merge de pull request van Weblate zodra `l10n sync` en `l10n gate` groen zijn, en bouw daarna pas de tarball.
+- De controle op bronteksten (`scripts/check-l10n-sync.js`) draait vóór elke `npm run build` en in de automatische tests op Forgejo. Faalt die op een nieuwe of gewijzigde tekst, draai dan `npm run pot` en commit `translationfiles/templates/roomvox.pot` samen met de manifesten `l10n/.source-strings.json` en `l10n/.source-count.json`.
+- Een foute vertaling verbeter je in Weblate, nooit in de repository.
 
 ## Het Nextcloud-plafond ophogen
 

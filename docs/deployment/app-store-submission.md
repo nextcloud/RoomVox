@@ -88,9 +88,9 @@ npm run build
 ls -lh js/
 ```
 
-### Translations: Nothing to Regenerate
+### Translations: Merge Weblate's Pull Request First
 
-RoomVox's translations are frozen until it moves to VoxCloud's Weblate. Do not edit or regenerate the translations (`l10n/<lang>.js|json`, `translationfiles/<lang>/`); the tarball ships `l10n/` as it is in the repository. See [Release Process → Translations](release-process.md#translations).
+RoomVox is translated in VoxCloud's Weblate. Translations reach `main` only through Weblate's pull request (branch `l10n/weblate`); never edit or regenerate `l10n/` or `translationfiles/<lang>/` by hand. Merge that pull request before you build, so the tarball ships the latest translations. See [Release Process → Translations](release-process.md#translations).
 
 ### Create the Tarball
 

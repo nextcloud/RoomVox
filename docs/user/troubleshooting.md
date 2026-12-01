@@ -91,7 +91,7 @@ RoomVox is available in English, Dutch, German, and French. The language is dete
 1. Check your Nextcloud language in **Personal Settings → Language**
 2. Hard-refresh: `Ctrl+Shift+R` / `Cmd+Shift+R`
 
-If you'd like RoomVox in another language, contact your administrator. RoomVox is moving to VoxCloud's Weblate; until it has moved, no languages are added, and new texts may appear in English for a while. Found a translation error? Report it as an issue on [GitHub](https://github.com/nextcloud/RoomVox/issues).
+If you'd like RoomVox in another language, contact your administrator. RoomVox is translated in VoxCloud's Weblate; new texts may appear in English until the next release. Found a translation error? Report it as an issue on [GitHub](https://github.com/nextcloud/RoomVox/issues).
 
 ## See Also
 

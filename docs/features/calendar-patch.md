@@ -99,7 +99,7 @@ nc-calendar-patch/src/views/
 
 Strings that are specific to the RoomVox patch — `In-person`, `Online (Talk)`, `Reserved`, `Suggested conference rooms`, room types like `Meeting room`, facility labels like `Projector`, etc. — are not in the upstream Nextcloud Calendar translation bundles. The patch resolves them through the `roomvox` translation namespace via `$t('roomvox', '…')` (or `t('roomvox', '…')` from `@nextcloud/l10n` in JS files), so they pick up translations from RoomVox's own `l10n/{lang}.{json,js}` bundles.
 
-Languages currently shipped: English (source), German, Dutch, French. RoomVox is moving to VoxCloud's Weblate, and until it has moved its translations are frozen: do not add or edit translation files (`l10n/<lang>.{json,js}`, `translationfiles/<lang>/`). New patch strings ship in English until then. After the move, a new language is added in Weblate and ships with the RoomVox app — no calendar-app changes needed.
+RoomVox is translated in VoxCloud's Weblate, and a language added there ships with the RoomVox app — no calendar-app changes needed. The patch's own strings are not in RoomVox's POT yet: `.l10nignore` skips `nc-calendar-patch/`, so for now they show in English in every language.
 
 Strings that already exist upstream (`Accepted`, `Declined`, `Cancel`, `Optional`, `Required`, `Available`, etc.) keep using the `calendar` namespace so they stay in sync with Nextcloud's regular translations.
 

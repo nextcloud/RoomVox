@@ -134,16 +134,17 @@ Full documentation is available in the [docs/](docs/index.md) directory:
 
 ## Translations
 
-RoomVox is moving to VoxCloud's Weblate. Until it has moved, its translations are frozen: `l10n/<lang>.js` and `.json` and `translationfiles/<lang>/` don't change here. New and changed texts in the code are welcome; they are translated after the move.
+RoomVox is translated in VoxCloud's Weblate. New strings are first translated by AI (Claude) and then reviewed by people in Weblate. Translations reach this repository as pull requests and ship with the next release. Translation maintainer: Rik Dekker.
 
-You can already help with a language. We keep your file and use it, under your name, when RoomVox moves:
+To fix or add a translation:
 
-1. Download `translationfiles/<language>/roomvox.po`. For a language that isn't there yet, start from the template `translationfiles/templates/roomvox.pot`.
-2. Edit it in a PO editor such as Poedit or Lokalize. Don't change the `msgid` lines.
+1. Download `translationfiles/<language>/roomvox.po` from this repository. For a language that isn't there yet, start from the template `translationfiles/templates/roomvox.pot`.
+2. Edit it in a PO editor such as Poedit or Lokalize. Don't change the `msgid` lines. You can send back the whole file; we only use what changed.
 3. Mail it to info@voxcloud.nl, or open a pull request. We take the file from the pull request, and you close it afterwards. Its checks may fail; that's expected.
 4. Tell us once how you want to be credited: a name and a noreply address, such as your GitHub one.
+5. If you checked translations without changing them, tell us which. We mark them as reviewed, under your name.
 
-Found a translation error? Open an issue.
+Spotted an error but don't want to edit the file? [Open an issue](https://github.com/nextcloud/RoomVox/issues).
 
 ## License
 
