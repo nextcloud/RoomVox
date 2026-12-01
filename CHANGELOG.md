@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **RoomVox in ten languages.** New: Danish, Italian, Polish, Brazilian Portuguese, Russian and Spanish, and German in the formal form (Sie) next to the informal one (du). German, French and Dutch are complete again. The Danish is by Christian Koerner; the other new texts were first translated by AI (Claude), and people review them in VoxCloud's Weblate.
+
 ### Changed
 
 - **Translations move to VoxCloud's Weblate.** RoomVox was never translated on Nextcloud's Transifex: its resource there never went live. Its German, French and Dutch now live as `translationfiles/<lang>/roomvox.po` in VoxCloud's own Weblate, and `l10n/` is built from them with Nextcloud's own translationtool. Every existing translation is kept (German and French 323, Dutch 428). German now addresses people with "du" and Dutch with "je", as Nextcloud itself does (25 and 26 strings); the formal German ("Sie") is now its own language, German (formal), for those who chose that in Nextcloud. The POT now also holds the app's summary and description from `appinfo/info.xml`. How to send a correction or a new language is in the README's [Translations](README.md#translations) section.

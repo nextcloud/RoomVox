@@ -84,7 +84,7 @@ Outlook toont vrij/bezet alleen uit Exchange of uit een Internet Free/Busy-diens
 
 ### Tour of notificaties verschijnen in de verkeerde taal
 
-RoomVox is beschikbaar in het Engels, Nederlands, Duits en Frans. De taal wordt bepaald door je Nextcloud-taalinstelling.
+RoomVox is beschikbaar in het Engels, Deens, Nederlands, Frans, Duits (je- en u-vorm), Italiaans, Pools, Braziliaans-Portugees, Russisch en Spaans. De taal wordt bepaald door je Nextcloud-taalinstelling.
 
 **Probeer:**
 

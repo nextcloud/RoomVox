@@ -84,7 +84,7 @@ Outlook shows free/busy only from Exchange or from an Internet Free/Busy (IFB) s
 
 ### Tour or notifications appear in the wrong language
 
-RoomVox is available in English, Dutch, German, and French. The language is determined by your Nextcloud language setting.
+RoomVox is available in English, Danish, Dutch, French, German (informal and formal), Italian, Polish, Brazilian Portuguese, Russian, and Spanish. The language is determined by your Nextcloud language setting.
 
 **Try:**
 
