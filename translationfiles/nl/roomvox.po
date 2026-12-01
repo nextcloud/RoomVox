@@ -9,101 +9,105 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-12-01 15:37+0000\n"
+"Last-Translator: \"AI first translation (Claude)\" <bot-voxcloud-ai@bots.noreply.weblate.org>\n"
+"Language-Team: Dutch <https://weblate.voxcloud.nl/projects/voxcloud/roomvox/nl/>\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. TRANSLATORS Error when someone who is not a Nextcloud administrator calls an administration action
 msgid "Administrator privileges required"
-msgstr ""
+msgstr "Beheerdersrechten vereist"
 
 #. TRANSLATORS Error: an API token was created without a name. An API token is a key that external systems use to access RoomVox
 msgid "Token name is required"
-msgstr ""
+msgstr "Tokennaam is verplicht"
 
 #. TRANSLATORS Error when creating an API token; keep the number 255
 msgid "Token name too long (max 255 characters)"
-msgstr ""
+msgstr "Tokennaam te lang (max. 255 tekens)"
 
 msgid "Invalid expiration date format"
-msgstr ""
+msgstr "Ongeldig formaat van de vervaldatum"
 
 #. TRANSLATORS Error: the API token to delete no longer exists
 msgid "Token not found"
-msgstr ""
+msgstr "Token niet gevonden"
 
 #. TRANSLATORS Error: the request has no logged-in user
 msgid "Not authenticated"
-msgstr ""
+msgstr "Niet ingelogd"
 
 #. TRANSLATORS Error: the user may not perform this action
 msgid "Forbidden"
-msgstr ""
+msgstr "Niet toegestaan"
 
 #. TRANSLATORS Error: the room no longer exists
 msgid "Room not found"
-msgstr ""
+msgstr "Ruimte niet gevonden"
 
 #. TRANSLATORS Error: a booking was created without a title
 msgid "Summary is required"
-msgstr ""
+msgstr "Titel is verplicht"
 
 msgid "Start and end times are required"
-msgstr ""
+msgstr "Begin- en eindtijd zijn verplicht"
 
 msgid "Room is not active and cannot be booked"
-msgstr ""
+msgstr "Ruimte is niet actief en kan niet worden geboekt"
 
 msgid "Room has no calendar and cannot be booked"
-msgstr ""
+msgstr "Ruimte heeft geen agenda en kan niet worden geboekt"
 
 msgid "Time slot conflicts with existing booking"
-msgstr ""
+msgstr "Tijdslot overlapt met een bestaande boeking"
 
 #. TRANSLATORS Error; %s is a technical message from the server, often in English
 #, php-format
 msgid "Failed to create booking: %s"
-msgstr ""
+msgstr "Aanmaken van boeking mislukt: %s"
 
 #. TRANSLATORS Error: the booking no longer exists
 msgid "Booking not found"
-msgstr ""
+msgstr "Boeking niet gevonden"
 
 msgid "Target room not found"
-msgstr ""
+msgstr "Doelruimte niet gevonden"
 
 msgid "No permission to move to target room"
-msgstr ""
+msgstr "Geen rechten om naar de doelruimte te verplaatsen"
 
 msgid "Target room is not active and cannot be booked"
-msgstr ""
+msgstr "Doelruimte is niet actief en kan niet worden geboekt"
 
 msgid "Target room has no calendar and cannot be booked"
-msgstr ""
+msgstr "Doelruimte heeft geen agenda en kan niet worden geboekt"
 
 msgid "Time slot conflicts with existing booking in target room"
-msgstr ""
+msgstr "Tijdslot overlapt met een bestaande boeking in de doelruimte"
 
 #. TRANSLATORS Error; %s is a technical message from the server, often in English
 #, php-format
 msgid "Failed to update booking: %s"
-msgstr ""
+msgstr "Bijwerken van boeking mislukt: %s"
 
 msgid "Failed to process response"
 msgstr "Verwerken van reactie mislukt"
 
 msgid "Failed to delete booking"
-msgstr ""
+msgstr "Verwijderen van boeking mislukt"
 
 #. TRANSLATORS Error; Microsoft Exchange is a product name
 msgid "Exchange integration is not enabled"
-msgstr ""
+msgstr "Exchange-integratie is niet ingeschakeld"
 
 #. TRANSLATORS Error: the Exchange room email address field is empty
 msgid "Email is required"
-msgstr ""
+msgstr "E-mailadres is verplicht"
 
 #. TRANSLATORS Error; Exchange sync copies bookings between RoomVox and a Microsoft Exchange room mailbox
 msgid "Room does not have Exchange sync configured"
-msgstr ""
+msgstr "Voor deze ruimte is geen Exchange-synchronisatie ingesteld"
 
 #. TRANSLATORS Shown instead of a booking title when the booking has none
 #. TRANSLATORS src/components/calendar/EventDetailsModal.vue:6
@@ -115,38 +119,38 @@ msgid "Room name is required"
 msgstr "Ruimtenaam is verplicht"
 
 msgid "Email address already in use"
-msgstr ""
+msgstr "E-mailadres is al in gebruik"
 
 #. TRANSLATORS Error; %s is a technical message from the server, often in English
 #, php-format
 msgid "Failed to create room: %s"
-msgstr ""
+msgstr "Aanmaken van ruimte mislukt: %s"
 
 msgid "Failed to update room"
-msgstr ""
+msgstr "Bijwerken van ruimte mislukt"
 
 #. TRANSLATORS Error in the CSV import: no file was received
 msgid "No file uploaded"
-msgstr ""
+msgstr "Geen bestand geüpload"
 
 msgid "File too large (max 5MB)"
-msgstr ""
+msgstr "Bestand te groot (max. 5 MB)"
 
 msgid "Empty or unreadable file"
-msgstr ""
+msgstr "Leeg of onleesbaar bestand"
 
 #. TRANSLATORS Error in the CSV import; %s is a technical message, often in English. CSV is a file format
 #, php-format
 msgid "Failed to parse CSV: %s"
-msgstr ""
+msgstr "Verwerken van CSV mislukt: %s"
 
 #. TRANSLATORS Error in the CSV import; %s is a technical message, often in English
 #, php-format
 msgid "Import failed: %s"
-msgstr ""
+msgstr "Import mislukt: %s"
 
 msgid "Room group not found"
-msgstr ""
+msgstr "Ruimtegroep niet gevonden"
 
 msgid "Group name is required"
 msgstr "Groepsnaam is verplicht"
@@ -154,81 +158,81 @@ msgstr "Groepsnaam is verplicht"
 #. TRANSLATORS Error; %s is a technical message from the server, often in English
 #, php-format
 msgid "Failed to create room group: %s"
-msgstr ""
+msgstr "Aanmaken van ruimtegroep mislukt: %s"
 
 msgid "Failed to update room group"
-msgstr ""
+msgstr "Bijwerken van ruimtegroep mislukt"
 
 msgid "Cannot delete group: rooms are still assigned. Move or unassign rooms first."
-msgstr ""
+msgstr "Kan groep niet verwijderen: er zijn nog ruimtes toegewezen. Verplaats de ruimtes eerst of haal ze uit de groep."
 
 #. TRANSLATORS Product name; do not translate
 msgid "RoomVox"
 msgstr "RoomVox"
 
 msgid "RoomVox would like to send more usage statistics"
-msgstr ""
+msgstr "RoomVox wil graag meer gebruiksstatistieken versturen"
 
 #. TRANSLATORS Notification text; %1$s is a list of usage statistics fields, %2$s a host name (licenses.voxcloud.nl). VoxCloud is a company name
 #, php-format
 msgid "Added since you agreed: %1$s. These figures stay on this server until you agree. Everything you agreed to before is still sent to %2$s, run by VoxCloud. No personal data, content or names are sent."
-msgstr ""
+msgstr "Toegevoegd sinds je akkoord gaf: %1$s. Deze cijfers blijven op deze server tot je akkoord gaat. Alles waarmee je eerder akkoord ging, wordt nog steeds verstuurd naar %2$s, beheerd door VoxCloud. Er worden geen persoonsgegevens, inhoud of namen verstuurd."
 
 #. TRANSLATORS Notification title. VoxCloud is the company that makes RoomVox; keep both names
 msgid "Share RoomVox usage statistics with VoxCloud?"
-msgstr ""
+msgstr "Gebruiksstatistieken van RoomVox delen met VoxCloud?"
 
 #. TRANSLATORS Notification text; %1$s is a host name (licenses.voxcloud.nl), %2$s a list of usage statistics fields. VoxCloud is a company name
 #, php-format
 msgid "Once a day, RoomVox would send these figures about this server to %1$s, run by VoxCloud: %2$s. No personal data, content or names are sent. The RoomVox administration settings say what each figure is used for."
-msgstr ""
+msgstr "Eén keer per dag zou RoomVox deze cijfers over deze server versturen naar %1$s, beheerd door VoxCloud: %2$s. Er worden geen persoonsgegevens, inhoud of namen verstuurd. In de beheerinstellingen van RoomVox staat waarvoor elk cijfer wordt gebruikt."
 
 #. TRANSLATORS Button and switch label: agree to send usage statistics
 #. TRANSLATORS src/components/SupportSettings.vue:92
 msgid "Share usage statistics"
-msgstr ""
+msgstr "Gebruiksstatistieken delen"
 
 #. TRANSLATORS Button in a notification: ask again later
 msgid "Not now"
-msgstr ""
+msgstr "Niet nu"
 
 #. TRANSLATORS Button in a notification: stop asking
 msgid "Never ask again"
-msgstr ""
+msgstr "Nooit meer vragen"
 
 #. TRANSLATORS Error from the Exchange connection test; tenant ID, client ID and client secret are Microsoft Azure terms
 msgid "Exchange integration is not configured: the tenant ID, client ID or client secret is missing"
-msgstr ""
+msgstr "Exchange-integratie is niet ingesteld: tenant-ID, client-ID of clientgeheim ontbreekt"
 
 #. TRANSLATORS Error for a row in the CSV import: the room name column is empty
 msgid "Name is required"
-msgstr ""
+msgstr "Naam is verplicht"
 
 msgid "Capacity must be a number"
-msgstr ""
+msgstr "Capaciteit moet een getal zijn"
 
 #. TRANSLATORS Error for a row in the CSV import
 msgid "Invalid email format"
-msgstr ""
+msgstr "Ongeldig e-mailformaat"
 
 #. TRANSLATORS Error for a row in the CSV import: another row has the same room name
 msgid "Duplicate name in CSV"
-msgstr ""
+msgstr "Dubbele naam in CSV"
 
 #. TRANSLATORS Error for a row in the CSV import; %s is the number of the other row with this email address
 #, php-format
 msgid "Duplicate email in CSV (line %s)"
-msgstr ""
+msgstr "Dubbel e-mailadres in CSV (regel %s)"
 
 #. TRANSLATORS Error for a row in the CSV import; %s is a technical message, often in English
 #, php-format
 msgid "Update failed: %s"
-msgstr ""
+msgstr "Bijwerken mislukt: %s"
 
 #. TRANSLATORS Error for a row in the CSV import; %s is a technical message, often in English
 #, php-format
 msgid "Create failed: %s"
-msgstr ""
+msgstr "Aanmaken mislukt: %s"
 
 #. TRANSLATORS Mail subject; %1$s is the room name, %2$s the booking title
 #, php-format
@@ -248,8 +252,8 @@ msgstr "Boeking niet toegestaan: %1$s — %2$s"
 #. TRANSLATORS Mail subject; %1$s is the room name, %2$s the booking title, %n the number of days ahead the room can be booked
 msgid "Booking declined: %1$s — %2$s (more than %n day ahead)"
 msgid_plural "Booking declined: %1$s — %2$s (more than %n days ahead)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Boeking afgewezen: %1$s — %2$s (meer dan %n dag vooruit)"
+msgstr[1] "Boeking afgewezen: %1$s — %2$s (meer dan %n dagen vooruit)"
 
 #. TRANSLATORS Mail subject; %s is the room name
 #, php-format
@@ -283,7 +287,7 @@ msgstr "Boeking geannuleerd: %1$s — %2$s (één afspraak)"
 
 #. TRANSLATORS Shown in a booking mail in place of a missing start or end time
 msgid "Unknown time"
-msgstr ""
+msgstr "Onbekende tijd"
 
 #. TRANSLATORS Mail subject of the SMTP test mail; %s is the room name
 #, php-format
@@ -310,12 +314,12 @@ msgstr "Als je dit ontvangt, werkt de SMTP-configuratie correct."
 #. TRANSLATORS Name of the booking function, used as mail sender name and as the title of the personal settings section
 #. TRANSLATORS src/views/PersonalSettings.vue:4
 msgid "Room booking"
-msgstr ""
+msgstr "Ruimtereservering"
 
 #. TRANSLATORS Line in a booking mail; %s is a formatted date, or date and time
 #, php-format
 msgid "Date: %s"
-msgstr ""
+msgstr "Datum: %s"
 
 #. TRANSLATORS Line in a booking mail; %1$s is the start (date and time), %2$s the end time or end date
 #, php-format
@@ -378,7 +382,7 @@ msgid "Your booking request could not be processed because it falls outside the 
 msgstr "Je boekingsaanvraag kon niet worden verwerkt omdat deze buiten de beschikbaarheidstijden van de ruimte valt."
 
 msgid "Dates outside the availability hours:"
-msgstr ""
+msgstr "Datums buiten de beschikbaarheidstijden:"
 
 msgid "Please choose a time within the room's availability or contact the room manager."
 msgstr "Kies een tijdstip binnen de beschikbaarheid van de ruimte of neem contact op met de ruimtebeheerder."
@@ -425,16 +429,16 @@ msgstr "De ruimte is al geboekt voor dit tijdslot. Kies een ander tijdstip."
 
 #. TRANSLATORS Heading in a mail above a list of dates on which the room is already booked
 msgid "Conflicting dates:"
-msgstr ""
+msgstr "Datums met een conflict:"
 
 msgid "The room is already booked on these dates, so the whole series was declined. Exclude these dates from the series, or choose a different time, and book again."
-msgstr ""
+msgstr "De ruimte is op deze datums al geboekt, daarom is de hele reeks afgewezen. Sluit deze datums uit van de reeks, of kies een ander tijdstip, en boek opnieuw."
 
 #. TRANSLATORS Last line of a list of dates in a mail; %n is the number of dates not listed
 msgid "and %n more date"
 msgid_plural "and %n more dates"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "en nog %n datum"
+msgstr[1] "en nog %n datums"
 
 msgid "A new booking request requires your approval."
 msgstr "Een nieuwe boekingsaanvraag wacht op je goedkeuring."
@@ -486,97 +490,97 @@ msgid "If you still need this room, please make a new booking or contact the roo
 msgstr "Heb je deze ruimte nog nodig? Maak dan een nieuwe boeking of neem contact op met de ruimtebeheerder."
 
 msgid "Shows how RoomVox features are used, to decide what to develop and maintain."
-msgstr ""
+msgstr "Laat zien hoe functies van RoomVox worden gebruikt, om te bepalen wat er ontwikkeld en onderhouden wordt."
 
 msgid "Used to size a license and to find installations that may need one."
-msgstr ""
+msgstr "Gebruikt om de omvang van een licentie te bepalen en om installaties te vinden die er mogelijk een nodig hebben."
 
 #. TRANSLATORS Label of a usage statistics field: the anonymous ID of this server
 msgid "Installation identifier"
-msgstr ""
+msgstr "Installatie-ID"
 
 #. TRANSLATORS SHA-256 is a hash algorithm; keep the name. VoxCloud is a company name
 msgid "A SHA-256 hash of this server's address, needed to tell installations apart and to join the reports of the VoxCloud apps on one server with its license records. The address itself is not sent."
-msgstr ""
+msgstr "Een SHA-256-hash van het adres van deze server, nodig om installaties van elkaar te onderscheiden en om de rapporten van de VoxCloud-apps op één server te koppelen aan de licentiegegevens van die server. Het adres zelf wordt niet verstuurd."
 
 #. TRANSLATORS Label of a usage statistics field: the version of the list of fields that is sent
 msgid "Field-list version"
-msgstr ""
+msgstr "Versie van de veldenlijst"
 
 msgid "Which version of this list the report follows, so that fields added later are only sent after you agree to them."
-msgstr ""
+msgstr "Welke versie van deze lijst het rapport volgt, zodat later toegevoegde velden pas worden verstuurd nadat je ermee akkoord bent gegaan."
 
 #. TRANSLATORS Label of a usage statistics field; RoomVox is a product name
 msgid "RoomVox version"
-msgstr ""
+msgstr "RoomVox-versie"
 
 msgid "Shows which RoomVox releases are still in use."
-msgstr ""
+msgstr "Laat zien welke RoomVox-versies nog in gebruik zijn."
 
 #. TRANSLATORS Label of a usage statistics field
 msgid "Nextcloud version"
-msgstr ""
+msgstr "Nextcloud-versie"
 
 msgid "Shows which Nextcloud versions RoomVox must keep supporting."
-msgstr ""
+msgstr "Laat zien welke Nextcloud-versies RoomVox moet blijven ondersteunen."
 
 #. TRANSLATORS Label of a usage statistics field; PHP is a programming language
 msgid "PHP version"
-msgstr ""
+msgstr "PHP-versie"
 
 msgid "Shows which PHP versions RoomVox must keep supporting. Only the major and minor version, such as 8.3."
-msgstr ""
+msgstr "Laat zien welke PHP-versies RoomVox moet blijven ondersteunen. Alleen de hoofd- en subversie, zoals 8.3."
 
 msgid "Number of user accounts"
-msgstr ""
+msgstr "Aantal gebruikersaccounts"
 
 msgid "Nextcloud subscription (yes or no)"
-msgstr ""
+msgstr "Nextcloud-abonnement (ja of nee)"
 
 #. TRANSLATORS Nextcloud Enterprise is a product name
 msgid "Shows whether this server has a Nextcloud Enterprise subscription. Such servers are listed as Enterprise customers and are not approached about a license."
-msgstr ""
+msgstr "Laat zien of deze server een Nextcloud Enterprise-abonnement heeft. Zulke servers worden als Enterprise-klant vermeld en niet benaderd over een licentie."
 
 msgid "Accounts active in the last 30 days"
-msgstr ""
+msgstr "Accounts die de afgelopen 30 dagen actief waren"
 
 msgid "Number of disabled accounts"
-msgstr ""
+msgstr "Aantal uitgeschakelde accounts"
 
 #. TRANSLATORS Label of a usage statistics field
 msgid "Country"
-msgstr ""
+msgstr "Land"
 
 msgid "Shown on a world map of installations. Taken from the default phone region, or worked out on this server from the default time zone. The time zone itself is not sent."
-msgstr ""
+msgstr "Getoond op een wereldkaart van installaties. Overgenomen uit de standaard telefoonregio, of op deze server afgeleid uit de standaardtijdzone. De tijdzone zelf wordt niet verstuurd."
 
 #. TRANSLATORS Label of a usage statistics field
 msgid "Number of rooms"
-msgstr ""
+msgstr "Aantal ruimtes"
 
 msgid "Number of room groups"
-msgstr ""
+msgstr "Aantal ruimtegroepen"
 
 msgid "Rooms that accept bookings automatically"
-msgstr ""
+msgstr "Ruimtes die boekingen automatisch accepteren"
 
 msgid "Rooms with their own mail server"
-msgstr ""
+msgstr "Ruimtes met een eigen mailserver"
 
 #. TRANSLATORS Label of a usage statistics field; Microsoft Exchange is a product name
 msgid "Microsoft Exchange sync switched on (yes or no)"
-msgstr ""
+msgstr "Microsoft Exchange-synchronisatie ingeschakeld (ja of nee)"
 
 #. TRANSLATORS Tenant ID, client ID and client secret are Microsoft Azure terms
 msgid "Shows whether the Exchange integration is used. The tenant ID, client ID and client secret are never sent."
-msgstr ""
+msgstr "Laat zien of de Exchange-integratie wordt gebruikt. De tenant-ID, client-ID en het clientgeheim worden nooit verstuurd."
 
 #. TRANSLATORS Label of a usage statistics field
 msgid "Rooms synced with Microsoft Exchange"
-msgstr ""
+msgstr "Ruimtes gesynchroniseerd met Microsoft Exchange"
 
 msgid "CalDAV-native room booking via any calendar app"
-msgstr ""
+msgstr "Ruimtereservering op basis van CalDAV via elke agenda-app"
 
 msgid ""
 "RoomVox makes it easy to book and manage rooms in your organization. Whether it's meeting rooms, lecture halls, studios, or shared spaces — users simply add a room to their calendar event and RoomVox takes care of the rest.\n"
@@ -604,6 +608,30 @@ msgid ""
 "* Mozilla Thunderbird\n"
 "* eM Client"
 msgstr ""
+"RoomVox maakt het eenvoudig om ruimtes in je organisatie te boeken en te beheren. Of het nu gaat om vergaderruimtes, collegezalen, studio's of gedeelde ruimtes — gebruikers voegen gewoon een ruimte toe aan hun agenda-afspraak en RoomVox regelt de rest.\n"
+"\n"
+"Geen apart boekingsportaal nodig. Ruimtes verschijnen direct in de agenda-app die je team al gebruikt.\n"
+"\n"
+"**Voor gebruikers:**\n"
+"* Boek ruimtes direct vanuit je agenda — zonder extra tools\n"
+"* Directe bevestiging of automatische goedkeuringsverzoeken\n"
+"* E-mailmeldingen met agendabijlagen\n"
+"\n"
+"**Voor beheerders:**\n"
+"* Volledig ruimtebeheer met groepen, rechten en beschikbaarheidsregels\n"
+"* Per ruimte automatisch accepteren of goedkeuring door een beheerder\n"
+"* Toegangsbeheer op basis van rollen (Bekijker / Boeker / Beheerder)\n"
+"* CSV-import/-export voor eenvoudige migratie vanuit MS365/Exchange\n"
+"* Openbare REST-API voor schermen, kiosks en narrowcasting\n"
+"* E-mail- en SMTP-configuratie per ruimte\n"
+"* Tweerichtingssynchronisatie met Microsoft Exchange\n"
+"\n"
+"**Compatibele agenda-apps:**\n"
+"* Nextcloud Agenda\n"
+"* Apple Agenda (iOS/macOS)\n"
+"* Microsoft Outlook\n"
+"* Mozilla Thunderbird\n"
+"* eM Client"
 
 #. TRANSLATORS Shown as the detected format when the CSV file is not recognized
 msgid "Unknown format"
@@ -703,7 +731,7 @@ msgstr "Ruimte bijgewerkt"
 
 #. TRANSLATORS Error; {room} is the name of another room
 msgid "Room \"{room}\" already uses this email address"
-msgstr ""
+msgstr "Ruimte \"{room}\" gebruikt dit e-mailadres al"
 
 #. TRANSLATORS Error; {error} is a message from the server
 msgid "Failed to save room: {error}"
@@ -772,7 +800,7 @@ msgstr "Meer informatie"
 
 #. TRANSLATORS Accessible name of the administration settings page (src/App.vue:19)
 msgid "RoomVox administration"
-msgstr ""
+msgstr "RoomVox-beheer"
 
 #. TRANSLATORS Section heading (src/App.vue:78)
 msgid "Export rooms"
@@ -808,7 +836,7 @@ msgstr "Bestand kiezen"
 
 #. TRANSLATORS Accessible name of the hidden file input; read by screen readers only (src/App.vue:119)
 msgid "Choose a CSV file to import"
-msgstr ""
+msgstr "Kies een CSV-bestand om te importeren"
 
 #. TRANSLATORS Heading above the list of CSV formats (src/App.vue:129)
 msgid "Supported formats"
@@ -947,7 +975,7 @@ msgstr "Ruimtestatistieken"
 
 #. TRANSLATORS src/App.vue:326
 msgid "Rooms and room groups in this RoomVox installation."
-msgstr ""
+msgstr "Ruimtes en ruimtegroepen in deze RoomVox-installatie."
 
 #. TRANSLATORS Section heading. An API token is a key that external systems use to access RoomVox (src/App.vue:342)
 msgid "API tokens"
@@ -964,7 +992,7 @@ msgstr "Scope"
 
 #. TRANSLATORS Column header in the API token table (src/App.vue:355)
 msgid "Creation date"
-msgstr ""
+msgstr "Aanmaakdatum"
 
 #. TRANSLATORS Column header in the API token table: when the token was last used (src/App.vue:357)
 msgid "Last used"
@@ -1002,11 +1030,11 @@ msgstr "Kopiëren"
 
 #. TRANSLATORS Field label: name of the new API token (src/App.vue:412)
 msgid "Token name"
-msgstr ""
+msgstr "Tokennaam"
 
 #. TRANSLATORS Example name for an API token used by a display screen; may be replaced by a local example (src/App.vue:414)
 msgid "e.g. Lobby Display"
-msgstr ""
+msgstr "bijv. Scherm in de lobby"
 
 #. TRANSLATORS Button: create an API token (src/App.vue:430)
 msgid "Create token"
@@ -1078,7 +1106,7 @@ msgstr "Client-ID van de app-registratie"
 
 #. TRANSLATORS Field label: the password of the app registration in Microsoft Azure (src/App.vue:497)
 msgid "Client secret"
-msgstr ""
+msgstr "Clientgeheim"
 
 #. TRANSLATORS src/App.vue:498
 msgid "(saved — enter new value to change)"
@@ -1113,7 +1141,7 @@ msgstr "Verbinding testen"
 
 #. TRANSLATORS Section heading (src/App.vue:543)
 msgid "Room types"
-msgstr ""
+msgstr "Ruimtetypes"
 
 #. TRANSLATORS src/App.vue:544
 msgid "Configure the available room types. Types that are in use cannot be deleted."
@@ -1121,11 +1149,11 @@ msgstr "Configureer de beschikbare ruimtetypes. Types die in gebruik zijn kunnen
 
 #. TRANSLATORS Accessible name of the input that renames a room type; read by screen readers (src/App.vue:561)
 msgid "Room type name"
-msgstr ""
+msgstr "Naam van het ruimtetype"
 
 #. TRANSLATORS Field label for adding a room type (src/App.vue:579)
 msgid "New room type"
-msgstr ""
+msgstr "Nieuw ruimtetype"
 
 #. TRANSLATORS Accessible name of an add button (icon only); read by screen readers (src/App.vue:584)
 #. TRANSLATORS src/App.vue:633
@@ -1138,11 +1166,11 @@ msgstr "Configureer de beschikbare faciliteiten voor ruimtes. Faciliteiten die i
 
 #. TRANSLATORS Accessible name of the input that renames a facility; read by screen readers (src/App.vue:611)
 msgid "Facility name"
-msgstr ""
+msgstr "Naam van de faciliteit"
 
 #. TRANSLATORS Field label for adding a facility (src/App.vue:629)
 msgid "New facility"
-msgstr ""
+msgstr "Nieuwe faciliteit"
 
 #. TRANSLATORS Confirmation message (src/App.vue:645)
 msgid "Settings saved"
@@ -1156,7 +1184,7 @@ msgstr[1] "%n ruimtes gevonden"
 
 #. TRANSLATORS {email} is an email address shown as a link
 msgid "Subscriptions are sold through Nextcloud. Contact your Nextcloud account manager or {email}."
-msgstr ""
+msgstr "Abonnementen worden verkocht via Nextcloud. Neem contact op met je Nextcloud-accountmanager of {email}."
 
 #. TRANSLATORS Benefit of a subscription, shown as a short title
 msgid "Guaranteed compatibility"
@@ -1206,28 +1234,28 @@ msgid "Failed to remove subscription key"
 msgstr "Verwijderen van abonnementssleutel mislukt"
 
 msgid "Could not save the setting. Please try again."
-msgstr ""
+msgstr "Opslaan van de instelling mislukt. Probeer het opnieuw."
 
 #. TRANSLATORS Confirmation message
 msgid "Report sent"
-msgstr ""
+msgstr "Rapport verstuurd"
 
 #. TRANSLATORS Message after "Send report now" when a report was sent shortly before
 msgid "Already sent recently"
-msgstr ""
+msgstr "Kort geleden al verstuurd"
 
 msgid "Usage statistics are switched off, so no report was sent."
-msgstr ""
+msgstr "Gebruiksstatistieken staan uit, dus er is geen rapport verstuurd."
 
 #. TRANSLATORS {message} is a technical message, often in English
 msgid "The statistics server returned an error: {message}"
-msgstr ""
+msgstr "De statistiekserver gaf een fout terug: {message}"
 
 msgid "Failed to send report"
 msgstr "Rapport versturen mislukt"
 
 msgid "Could not reach the statistics server. Please try again later."
-msgstr ""
+msgstr "De statistiekserver is niet bereikbaar. Probeer het later opnieuw."
 
 #. TRANSLATORS Section heading (src/components/SupportSettings.vue:7)
 msgid "About RoomVox"
@@ -1239,7 +1267,7 @@ msgstr "RoomVox is gratis en open source (AGPL-3.0). Je kunt alle functies gebru
 
 #. TRANSLATORS Section heading (src/components/SupportSettings.vue:11)
 msgid "Subscription"
-msgstr ""
+msgstr "Abonnement"
 
 #. TRANSLATORS src/components/SupportSettings.vue:12
 msgid "If RoomVox is valuable to your organization, consider subscribing. Your subscription funds active development, guaranteed Nextcloud compatibility, and email support."
@@ -1276,19 +1304,19 @@ msgstr "Abonnementssleutel is ongeldig of verlopen."
 
 #. TRANSLATORS Section heading (src/components/SupportSettings.vue:84)
 msgid "Usage statistics"
-msgstr ""
+msgstr "Gebruiksstatistieken"
 
 #. TRANSLATORS {server} is a host name, licenses.voxcloud.nl; VoxCloud is a company name (src/components/SupportSettings.vue:86)
 msgid "With your permission, RoomVox sends usage statistics about this installation to {server}, run by VoxCloud, once a day. No personal data, content or names are sent. Nothing is sent until you switch this on."
-msgstr ""
+msgstr "Met je toestemming verstuurt RoomVox één keer per dag gebruiksstatistieken over deze installatie naar {server}, beheerd door VoxCloud. Er worden geen persoonsgegevens, inhoud of namen verstuurd. Er wordt niets verstuurd totdat je dit inschakelt."
 
 #. TRANSLATORS src/components/SupportSettings.vue:115
 msgid "Not sent until you agree to it"
-msgstr ""
+msgstr "Wordt pas verstuurd als je ermee akkoord gaat"
 
 #. TRANSLATORS src/components/SupportSettings.vue:128
 msgid "Agree to the added fields"
-msgstr ""
+msgstr "Akkoord gaan met de toegevoegde velden"
 
 #. TRANSLATORS Button text while the report is sent (src/components/SupportSettings.vue:138)
 msgid "Sending …"
@@ -1300,7 +1328,7 @@ msgstr "Rapport nu versturen"
 
 #. TRANSLATORS {date} is a formatted date and time (src/components/SupportSettings.vue:144)
 msgid "Last report: {date}"
-msgstr ""
+msgstr "Laatste rapport: {date}"
 
 #. TRANSLATORS src/components/SupportSettings.vue:147
 msgid "No report sent yet"
@@ -1308,11 +1336,11 @@ msgstr "Nog geen rapport verstuurd"
 
 #. TRANSLATORS {server} is a host name, licenses.voxcloud.nl (src/components/SupportSettings.vue:159)
 msgid "Separate from this switch: while a subscription key is entered, RoomVox also reports the key, the installation identifier and the number of rooms, room groups, accounts and disabled accounts to {server}, so the subscription can be checked and seats counted. That report is part of the subscription and stops when the key is removed."
-msgstr ""
+msgstr "Los van deze schakelaar: zolang er een abonnementssleutel is ingevoerd, stuurt RoomVox ook de sleutel, de installatie-ID en het aantal ruimtes, ruimtegroepen, accounts en uitgeschakelde accounts naar {server}, zodat het abonnement kan worden gecontroleerd en de licentieplaatsen kunnen worden geteld. Dat rapport hoort bij het abonnement en stopt wanneer de sleutel wordt verwijderd."
 
 #. TRANSLATORS Section heading (src/components/SupportSettings.vue:164)
 msgid "Help"
-msgstr ""
+msgstr "Help"
 
 #. TRANSLATORS src/components/SupportSettings.vue:166
 msgid "Questions or feedback?"
@@ -1320,27 +1348,27 @@ msgstr "Vragen of feedback?"
 
 #. TRANSLATORS Link button (src/components/SupportSettings.vue:177)
 msgid "Documentation"
-msgstr ""
+msgstr "Documentatie"
 
 #. TRANSLATORS Link button (src/components/SupportSettings.vue:186)
 msgid "Report an issue"
-msgstr ""
+msgstr "Meld een probleem"
 
 #. TRANSLATORS Link button; Vox apps are the RoomVox family of apps (product names) (src/components/SupportSettings.vue:195)
 msgid "Other Vox apps"
-msgstr ""
+msgstr "Andere Vox-apps"
 
 #. TRANSLATORS Support tab; %n is the number of Nextcloud accounts on this server (src/components/SupportSettings.vue:35)
 msgid "%n account on this server"
 msgid_plural "%n accounts on this server"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n account op deze server"
+msgstr[1] "%n accounts op deze server"
 
 #. TRANSLATORS Link that opens the list of usage statistics fields; %n is the number of fields (src/components/SupportSettings.vue:108)
 msgid "What is sent, and what it is used for (%n field)"
 msgid_plural "What is sent, and what it is used for (%n fields)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Wat er wordt verstuurd en waarvoor het wordt gebruikt (%n veld)"
+msgstr[1] "Wat er wordt verstuurd en waarvoor het wordt gebruikt (%n velden)"
 
 #. TRANSLATORS Error in the booking dialog
 msgid "Invalid date/time selection"
@@ -1354,7 +1382,7 @@ msgid "Booking created successfully"
 msgstr "Boeking succesvol aangemaakt"
 
 msgid "Failed to create booking"
-msgstr ""
+msgstr "Aanmaken van boeking mislukt"
 
 #. TRANSLATORS src/components/calendar/CreateBookingModal.vue:2
 #. TRANSLATORS Dialog title and button (verb) (src/components/calendar/CreateBookingModal.vue:95)
@@ -1726,7 +1754,7 @@ msgstr "Mijn ruimtes"
 
 #. TRANSLATORS Tab label; {count} is the number of open booking requests
 msgid "Approvals ({count})"
-msgstr ""
+msgstr "Goedkeuringen ({count})"
 
 #. TRANSLATORS Tab label; keep it short
 msgid "Approvals"
@@ -2187,7 +2215,7 @@ msgstr "Probeer een andere zoekopdracht"
 
 #. TRANSLATORS Accessible name of the actions menu button; {name} is a room group name; read by screen readers (src/views/RoomList.vue:74)
 msgid "Actions for group {name}"
-msgstr ""
+msgstr "Acties voor groep {name}"
 
 #. TRANSLATORS Menu item (src/views/RoomList.vue:80)
 msgid "Edit group"
@@ -2224,7 +2252,7 @@ msgstr "Inactief"
 #. TRANSLATORS Accessible name of the actions menu button; {name} is a room name; read by screen readers (src/views/RoomList.vue:182)
 #. TRANSLATORS src/views/RoomList.vue:317
 msgid "Actions for room {name}"
-msgstr ""
+msgstr "Acties voor ruimte {name}"
 
 #. TRANSLATORS Menu item (verb) (src/views/RoomList.vue:188)
 msgid "Edit"
@@ -2249,8 +2277,8 @@ msgstr "Nextcloud Enterprise-abonnement gedetecteerd op deze instantie. RoomVox-
 #. TRANSLATORS %n is the number of Nextcloud accounts (always 100 or more); {email} is an email address
 msgid "RoomVox is running for %n account here and keeps working in full without a subscription. If your organization gets value from it, a subscription is much appreciated — it funds the maintenance. Sold through Nextcloud: contact your account manager or {email}."
 msgid_plural "RoomVox is running for %n accounts here and keeps working in full without a subscription. If your organization gets value from it, a subscription is much appreciated — it funds the maintenance. Sold through Nextcloud: contact your account manager or {email}."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "RoomVox draait hier voor %n account en blijft zonder abonnement volledig werken. Heeft je organisatie er baat bij, dan wordt een abonnement zeer gewaardeerd — het financiert het onderhoud. Verkocht via Nextcloud: neem contact op met je accountmanager of {email}."
+msgstr[1] "RoomVox draait hier voor %n accounts en blijft zonder abonnement volledig werken. Heeft je organisatie er baat bij, dan wordt een abonnement zeer gewaardeerd — het financiert het onderhoud. Verkocht via Nextcloud: neem contact op met je accountmanager of {email}."
 
 #~ msgid "Booking declined: %1$s — %2$s (exceeds the %n-day booking horizon)"
 #~ msgid_plural "Booking declined: %1$s — %2$s (exceeds the %n-day booking horizon)"

@@ -8,581 +8,582 @@ msgstr ""
 "Project-Id-Version: Nextcloud 3.14159\n"
 "Report-Msgid-Bugs-To: translations\\@example.com\n"
 "POT-Creation-Date: 2026-12-01 13:20+0100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-01 15:37+0000\n"
+"Last-Translator: \"AI first translation (Claude)\" <bot-voxcloud-ai@bots.noreply.weblate.org>\n"
+"Language-Team: Italian <https://weblate.voxcloud.nl/projects/voxcloud/roomvox/it/>\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. TRANSLATORS Error when someone who is not a Nextcloud administrator calls an administration action
 msgid "Administrator privileges required"
-msgstr ""
+msgstr "Sono richiesti i privilegi di amministratore"
 
 #. TRANSLATORS Error: an API token was created without a name. An API token is a key that external systems use to access RoomVox
 msgid "Token name is required"
-msgstr ""
+msgstr "Il nome del token è obbligatorio"
 
 #. TRANSLATORS Error when creating an API token; keep the number 255
 msgid "Token name too long (max 255 characters)"
-msgstr ""
+msgstr "Nome del token troppo lungo (max 255 caratteri)"
 
 msgid "Invalid expiration date format"
-msgstr ""
+msgstr "Formato della data di scadenza non valido"
 
 #. TRANSLATORS Error: the API token to delete no longer exists
 msgid "Token not found"
-msgstr ""
+msgstr "Token non trovato"
 
 #. TRANSLATORS Error: the request has no logged-in user
 msgid "Not authenticated"
-msgstr ""
+msgstr "Non autenticato"
 
 #. TRANSLATORS Error: the user may not perform this action
 msgid "Forbidden"
-msgstr ""
+msgstr "Accesso negato"
 
 #. TRANSLATORS Error: the room no longer exists
 msgid "Room not found"
-msgstr ""
+msgstr "Sala non trovata"
 
 #. TRANSLATORS Error: a booking was created without a title
 msgid "Summary is required"
-msgstr ""
+msgstr "Il titolo è obbligatorio"
 
 msgid "Start and end times are required"
-msgstr ""
+msgstr "Gli orari di inizio e di fine sono obbligatori"
 
 msgid "Room is not active and cannot be booked"
-msgstr ""
+msgstr "La sala non è attiva e non può essere prenotata"
 
 msgid "Room has no calendar and cannot be booked"
-msgstr ""
+msgstr "La sala non ha un calendario e non può essere prenotata"
 
 msgid "Time slot conflicts with existing booking"
-msgstr ""
+msgstr "La fascia oraria è in conflitto con una prenotazione esistente"
 
 #. TRANSLATORS Error; %s is a technical message from the server, often in English
 #, php-format
 msgid "Failed to create booking: %s"
-msgstr ""
+msgstr "Impossibile creare la prenotazione: %s"
 
 #. TRANSLATORS Error: the booking no longer exists
 msgid "Booking not found"
-msgstr ""
+msgstr "Prenotazione non trovata"
 
 msgid "Target room not found"
-msgstr ""
+msgstr "Sala di destinazione non trovata"
 
 msgid "No permission to move to target room"
-msgstr ""
+msgstr "Nessun permesso per spostare la prenotazione nella sala di destinazione"
 
 msgid "Target room is not active and cannot be booked"
-msgstr ""
+msgstr "La sala di destinazione non è attiva e non può essere prenotata"
 
 msgid "Target room has no calendar and cannot be booked"
-msgstr ""
+msgstr "La sala di destinazione non ha un calendario e non può essere prenotata"
 
 msgid "Time slot conflicts with existing booking in target room"
-msgstr ""
+msgstr "La fascia oraria è in conflitto con una prenotazione esistente nella sala di destinazione"
 
 #. TRANSLATORS Error; %s is a technical message from the server, often in English
 #, php-format
 msgid "Failed to update booking: %s"
-msgstr ""
+msgstr "Impossibile aggiornare la prenotazione: %s"
 
 msgid "Failed to process response"
-msgstr ""
+msgstr "Impossibile elaborare la risposta"
 
 msgid "Failed to delete booking"
-msgstr ""
+msgstr "Impossibile eliminare la prenotazione"
 
 #. TRANSLATORS Error; Microsoft Exchange is a product name
 msgid "Exchange integration is not enabled"
-msgstr ""
+msgstr "L'integrazione con Exchange non è abilitata"
 
 #. TRANSLATORS Error: the Exchange room email address field is empty
 msgid "Email is required"
-msgstr ""
+msgstr "L'indirizzo email è obbligatorio"
 
 #. TRANSLATORS Error; Exchange sync copies bookings between RoomVox and a Microsoft Exchange room mailbox
 msgid "Room does not have Exchange sync configured"
-msgstr ""
+msgstr "Per la sala non è configurata la sincronizzazione con Exchange"
 
 #. TRANSLATORS Shown instead of a booking title when the booking has none
 #. TRANSLATORS src/components/calendar/EventDetailsModal.vue:6
 #. TRANSLATORS src/views/BookingOverview.vue:144
 msgid "Unnamed event"
-msgstr ""
+msgstr "Evento senza nome"
 
 msgid "Room name is required"
-msgstr ""
+msgstr "Il nome della sala è obbligatorio"
 
 msgid "Email address already in use"
-msgstr ""
+msgstr "Indirizzo email già in uso"
 
 #. TRANSLATORS Error; %s is a technical message from the server, often in English
 #, php-format
 msgid "Failed to create room: %s"
-msgstr ""
+msgstr "Impossibile creare la sala: %s"
 
 msgid "Failed to update room"
-msgstr ""
+msgstr "Impossibile aggiornare la sala"
 
 #. TRANSLATORS Error in the CSV import: no file was received
 msgid "No file uploaded"
-msgstr ""
+msgstr "Nessun file caricato"
 
 msgid "File too large (max 5MB)"
-msgstr ""
+msgstr "File troppo grande (max 5MB)"
 
 msgid "Empty or unreadable file"
-msgstr ""
+msgstr "File vuoto o illeggibile"
 
 #. TRANSLATORS Error in the CSV import; %s is a technical message, often in English. CSV is a file format
 #, php-format
 msgid "Failed to parse CSV: %s"
-msgstr ""
+msgstr "Impossibile analizzare il file CSV: %s"
 
 #. TRANSLATORS Error in the CSV import; %s is a technical message, often in English
 #, php-format
 msgid "Import failed: %s"
-msgstr ""
+msgstr "Importazione non riuscita: %s"
 
 msgid "Room group not found"
-msgstr ""
+msgstr "Gruppo di sale non trovato"
 
 msgid "Group name is required"
-msgstr ""
+msgstr "Il nome del gruppo è obbligatorio"
 
 #. TRANSLATORS Error; %s is a technical message from the server, often in English
 #, php-format
 msgid "Failed to create room group: %s"
-msgstr ""
+msgstr "Impossibile creare il gruppo di sale: %s"
 
 msgid "Failed to update room group"
-msgstr ""
+msgstr "Impossibile aggiornare il gruppo di sale"
 
 msgid "Cannot delete group: rooms are still assigned. Move or unassign rooms first."
-msgstr ""
+msgstr "Impossibile eliminare il gruppo: ci sono ancora sale assegnate. Prima sposta le sale o rimuovile dal gruppo."
 
 #. TRANSLATORS Product name; do not translate
 msgid "RoomVox"
-msgstr ""
+msgstr "RoomVox"
 
 msgid "RoomVox would like to send more usage statistics"
-msgstr ""
+msgstr "RoomVox vorrebbe inviare altre statistiche di utilizzo"
 
 #. TRANSLATORS Notification text; %1$s is a list of usage statistics fields, %2$s a host name (licenses.voxcloud.nl). VoxCloud is a company name
 #, php-format
 msgid "Added since you agreed: %1$s. These figures stay on this server until you agree. Everything you agreed to before is still sent to %2$s, run by VoxCloud. No personal data, content or names are sent."
-msgstr ""
+msgstr "Aggiunti da quando hai dato il consenso: %1$s. Questi dati restano su questo server finché non dai il consenso. Tutto ciò a cui hai acconsentito in precedenza continua a essere inviato a %2$s, gestito da VoxCloud. Non vengono inviati dati personali, contenuti né nomi."
 
 #. TRANSLATORS Notification title. VoxCloud is the company that makes RoomVox; keep both names
 msgid "Share RoomVox usage statistics with VoxCloud?"
-msgstr ""
+msgstr "Vuoi condividere le statistiche di utilizzo di RoomVox con VoxCloud?"
 
 #. TRANSLATORS Notification text; %1$s is a host name (licenses.voxcloud.nl), %2$s a list of usage statistics fields. VoxCloud is a company name
 #, php-format
 msgid "Once a day, RoomVox would send these figures about this server to %1$s, run by VoxCloud: %2$s. No personal data, content or names are sent. The RoomVox administration settings say what each figure is used for."
-msgstr ""
+msgstr "Una volta al giorno, RoomVox invierebbe questi dati su questo server a %1$s, gestito da VoxCloud: %2$s. Non vengono inviati dati personali, contenuti né nomi. Le impostazioni di amministrazione di RoomVox indicano a cosa serve ciascun dato."
 
 #. TRANSLATORS Button and switch label: agree to send usage statistics
 #. TRANSLATORS src/components/SupportSettings.vue:92
 msgid "Share usage statistics"
-msgstr ""
+msgstr "Condividi statistiche di utilizzo"
 
 #. TRANSLATORS Button in a notification: ask again later
 msgid "Not now"
-msgstr ""
+msgstr "Non ora"
 
 #. TRANSLATORS Button in a notification: stop asking
 msgid "Never ask again"
-msgstr ""
+msgstr "Non chiedere più"
 
 #. TRANSLATORS Error from the Exchange connection test; tenant ID, client ID and client secret are Microsoft Azure terms
 msgid "Exchange integration is not configured: the tenant ID, client ID or client secret is missing"
-msgstr ""
+msgstr "L'integrazione con Exchange non è configurata: manca l'ID tenant, l'ID client o il segreto client"
 
 #. TRANSLATORS Error for a row in the CSV import: the room name column is empty
 msgid "Name is required"
-msgstr ""
+msgstr "Il nome è obbligatorio"
 
 msgid "Capacity must be a number"
-msgstr ""
+msgstr "La capienza deve essere un numero"
 
 #. TRANSLATORS Error for a row in the CSV import
 msgid "Invalid email format"
-msgstr ""
+msgstr "Formato email non valido"
 
 #. TRANSLATORS Error for a row in the CSV import: another row has the same room name
 msgid "Duplicate name in CSV"
-msgstr ""
+msgstr "Nome duplicato nel CSV"
 
 #. TRANSLATORS Error for a row in the CSV import; %s is the number of the other row with this email address
 #, php-format
 msgid "Duplicate email in CSV (line %s)"
-msgstr ""
+msgstr "Email duplicata nel CSV (riga %s)"
 
 #. TRANSLATORS Error for a row in the CSV import; %s is a technical message, often in English
 #, php-format
 msgid "Update failed: %s"
-msgstr ""
+msgstr "Aggiornamento non riuscito: %s"
 
 #. TRANSLATORS Error for a row in the CSV import; %s is a technical message, often in English
 #, php-format
 msgid "Create failed: %s"
-msgstr ""
+msgstr "Creazione non riuscita: %s"
 
 #. TRANSLATORS Mail subject; %1$s is the room name, %2$s the booking title
 #, php-format
 msgid "Booking confirmed: %1$s — %2$s"
-msgstr ""
+msgstr "Prenotazione confermata: %1$s — %2$s"
 
 #. TRANSLATORS Mail subject; %1$s is the room name, %2$s the booking title
 #, php-format
 msgid "Booking declined: %1$s — %2$s"
-msgstr ""
+msgstr "Prenotazione rifiutata: %1$s — %2$s"
 
 #. TRANSLATORS Mail subject; %1$s is the room name, %2$s the booking title
 #, php-format
 msgid "Booking not permitted: %1$s — %2$s"
-msgstr ""
+msgstr "Prenotazione non consentita: %1$s — %2$s"
 
 #. TRANSLATORS Mail subject; %1$s is the room name, %2$s the booking title, %n the number of days ahead the room can be booked
 msgid "Booking declined: %1$s — %2$s (more than %n day ahead)"
 msgid_plural "Booking declined: %1$s — %2$s (more than %n days ahead)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Prenotazione rifiutata: %1$s — %2$s (più di %n giorno in anticipo)"
+msgstr[1] "Prenotazione rifiutata: %1$s — %2$s (più di %n giorni in anticipo)"
 
 #. TRANSLATORS Mail subject; %s is the room name
 #, php-format
 msgid "Booking declined: %s — outside availability hours"
-msgstr ""
+msgstr "Prenotazione rifiutata: %s — fuori dagli orari di disponibilità"
 
 #. TRANSLATORS Mail subject; %s is the room name
 #, php-format
 msgid "Booking temporarily unavailable: %s"
-msgstr ""
+msgstr "Prenotazione temporaneamente non disponibile: %s"
 
 #. TRANSLATORS Mail subject; %1$s is the room name, %2$s the booking title
 #, php-format
 msgid "Booking conflict: %1$s — %2$s"
-msgstr ""
+msgstr "Conflitto di prenotazione: %1$s — %2$s"
 
 #. TRANSLATORS Mail subject to room managers; %1$s is the room name, %2$s the booking title
 #, php-format
 msgid "Booking request: %1$s — %2$s"
-msgstr ""
+msgstr "Richiesta di prenotazione: %1$s — %2$s"
 
 #. TRANSLATORS Mail subject; %1$s is the room name, %2$s the booking title
 #, php-format
 msgid "Booking canceled: %1$s — %2$s"
-msgstr ""
+msgstr "Prenotazione annullata: %1$s — %2$s"
 
 #. TRANSLATORS Mail subject when one date of a recurring booking is canceled; %1$s is the room name, %2$s the booking title
 #, php-format
 msgid "Booking canceled: %1$s — %2$s (single occurrence)"
-msgstr ""
+msgstr "Prenotazione annullata: %1$s — %2$s (singola occorrenza)"
 
 #. TRANSLATORS Shown in a booking mail in place of a missing start or end time
 msgid "Unknown time"
-msgstr ""
+msgstr "Orario sconosciuto"
 
 #. TRANSLATORS Mail subject of the SMTP test mail; %s is the room name
 #, php-format
 msgid "Test email from %s"
-msgstr ""
+msgstr "Email di prova da %s"
 
 msgid "This is a test email from the room booking system."
-msgstr ""
+msgstr "Questa è un'email di prova dal sistema di prenotazione delle sale."
 
 #. TRANSLATORS Line in a booking mail; %s is the room name
 #, php-format
 msgid "Room: %s"
-msgstr ""
+msgstr "Sala: %s"
 
 #. TRANSLATORS Line in the test mail; %s is the room's email address
 #, php-format
 msgid "Email: %s"
-msgstr ""
+msgstr "Email: %s"
 
 #. TRANSLATORS SMTP is the protocol for sending mail; keep the abbreviation
 msgid "If you receive this, the SMTP configuration is working correctly."
-msgstr ""
+msgstr "Se ricevi questo messaggio, la configurazione SMTP funziona correttamente."
 
 #. TRANSLATORS Name of the booking function, used as mail sender name and as the title of the personal settings section
 #. TRANSLATORS src/views/PersonalSettings.vue:4
 msgid "Room booking"
-msgstr ""
+msgstr "Prenotazione sale"
 
 #. TRANSLATORS Line in a booking mail; %s is a formatted date, or date and time
 #, php-format
 msgid "Date: %s"
-msgstr ""
+msgstr "Data: %s"
 
 #. TRANSLATORS Line in a booking mail; %1$s is the start (date and time), %2$s the end time or end date
 #, php-format
 msgid "Date: %1$s – %2$s"
-msgstr ""
+msgstr "Data: %1$s – %2$s"
 
 #. TRANSLATORS Line in a booking mail; %s is the booking title
 #, php-format
 msgid "Event: %s"
-msgstr ""
+msgstr "Evento: %s"
 
 msgid "Your booking has been confirmed."
-msgstr ""
+msgstr "La tua prenotazione è stata confermata."
 
 #. TRANSLATORS Line in a booking mail; %s is the name of the person who booked
 #, php-format
 msgid "Organizer: %s"
-msgstr ""
+msgstr "Organizzatore: %s"
 
 msgid "The room has been reserved for your event."
-msgstr ""
+msgstr "La sala è stata riservata per il tuo evento."
 
 msgid "Your booking request has been declined."
-msgstr ""
+msgstr "La tua richiesta di prenotazione è stata rifiutata."
 
 msgid "Please contact the room manager for more information."
-msgstr ""
+msgstr "Contatta il gestore della sala per maggiori informazioni."
 
 msgid "Your booking request was automatically declined because you do not have permission to book this room."
-msgstr ""
+msgstr "La tua richiesta di prenotazione è stata rifiutata automaticamente perché non hai il permesso di prenotare questa sala."
 
 msgid "Please contact your administrator if you believe this is an error."
-msgstr ""
+msgstr "Contatta il tuo amministratore se ritieni che si tratti di un errore."
 
 msgid "This room has restrictions on how far in advance it can be booked."
-msgstr ""
+msgstr "Questa sala ha delle limitazioni su quanto in anticipo può essere prenotata."
 
 #. TRANSLATORS Mail text; %n is the number of days ahead the room can be booked
 msgid "This room has a maximum booking horizon of %n day."
 msgid_plural "This room has a maximum booking horizon of %n days."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Questa sala ha un orizzonte di prenotazione massimo di %n giorno."
+msgstr[1] "Questa sala ha un orizzonte di prenotazione massimo di %n giorni."
 
 #. TRANSLATORS In a mail; %s is a formatted date
 #, php-format
 msgid "Bookings on or after %s are not allowed."
-msgstr ""
+msgstr "Non sono consentite prenotazioni a partire dal %s."
 
 #. TRANSLATORS Mail text. The booking horizon is how many days ahead a room can be booked
 msgid "Your booking request could not be processed because it exceeds the room's booking horizon."
-msgstr ""
+msgstr "Non è stato possibile elaborare la tua richiesta di prenotazione perché supera l'orizzonte di prenotazione della sala."
 
 msgid "Please choose a different date or contact the room manager."
-msgstr ""
+msgstr "Scegli un'altra data o contatta il gestore della sala."
 
 msgid "This room is available during:"
-msgstr ""
+msgstr "Questa sala è disponibile nei seguenti orari:"
 
 msgid "Your booking request could not be processed because it falls outside the room's availability hours."
-msgstr ""
+msgstr "Non è stato possibile elaborare la tua richiesta di prenotazione perché non rientra negli orari di disponibilità della sala."
 
 msgid "Dates outside the availability hours:"
-msgstr ""
+msgstr "Date fuori dagli orari di disponibilità:"
 
 msgid "Please choose a time within the room's availability or contact the room manager."
-msgstr ""
+msgstr "Scegli un orario in cui la sala è disponibile o contatta il gestore della sala."
 
 msgid "Your booking request could not be processed right now because the room is still being synchronized."
-msgstr ""
+msgstr "Al momento non è stato possibile elaborare la tua richiesta di prenotazione perché la sala è ancora in fase di sincronizzazione."
 
 msgid "This is a temporary state — please try again in a few minutes. If the problem persists, contact your administrator."
-msgstr ""
+msgstr "Si tratta di una situazione temporanea — riprova tra qualche minuto. Se il problema persiste, contatta il tuo amministratore."
 
 #. TRANSLATORS Abbreviation of Sunday; keep it short
 msgid "Sun"
-msgstr ""
+msgstr "Dom"
 
 #. TRANSLATORS Abbreviation of Monday; keep it short
 msgid "Mon"
-msgstr ""
+msgstr "Lun"
 
 #. TRANSLATORS Abbreviation of Tuesday; keep it short
 msgid "Tue"
-msgstr ""
+msgstr "Mar"
 
 #. TRANSLATORS Abbreviation of Wednesday; keep it short
 msgid "Wed"
-msgstr ""
+msgstr "Mer"
 
 #. TRANSLATORS Abbreviation of Thursday; keep it short
 msgid "Thu"
-msgstr ""
+msgstr "Gio"
 
 #. TRANSLATORS Abbreviation of Friday; keep it short
 msgid "Fri"
-msgstr ""
+msgstr "Ven"
 
 #. TRANSLATORS Abbreviation of Saturday; keep it short
 msgid "Sat"
-msgstr ""
+msgstr "Sab"
 
 msgid "Your booking could not be processed due to a scheduling conflict."
-msgstr ""
+msgstr "Non è stato possibile elaborare la tua prenotazione a causa di un conflitto di orario."
 
 msgid "The room is already booked for this time slot. Please choose a different time."
-msgstr ""
+msgstr "La sala è già prenotata in questa fascia oraria. Scegli un orario diverso."
 
 #. TRANSLATORS Heading in a mail above a list of dates on which the room is already booked
 msgid "Conflicting dates:"
-msgstr ""
+msgstr "Date in conflitto:"
 
 msgid "The room is already booked on these dates, so the whole series was declined. Exclude these dates from the series, or choose a different time, and book again."
-msgstr ""
+msgstr "La sala è già prenotata in queste date, quindi l'intera serie è stata rifiutata. Escludi queste date dalla serie, oppure scegli un orario diverso, e prenota di nuovo."
 
 #. TRANSLATORS Last line of a list of dates in a mail; %n is the number of dates not listed
 msgid "and %n more date"
 msgid_plural "and %n more dates"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "e %n altra data"
+msgstr[1] "e altre %n date"
 
 msgid "A new booking request requires your approval."
-msgstr ""
+msgstr "Una nuova richiesta di prenotazione necessita della tua approvazione."
 
 #. TRANSLATORS Line in a mail to room managers; %1$s is the name, %2$s the email address of the person who booked
 #, php-format
 msgid "Requested by: %1$s (%2$s)"
-msgstr ""
+msgstr "Richiesta da: %1$s (%2$s)"
 
 #. TRANSLATORS In a mail, followed by a link on the next line
 msgid "Review and respond:"
-msgstr ""
+msgstr "Esamina e rispondi:"
 
 msgid "Log in to approve or decline this booking request."
-msgstr ""
+msgstr "Accedi per approvare o rifiutare questa richiesta di prenotazione."
 
 msgid "A booking has been canceled."
-msgstr ""
+msgstr "Una prenotazione è stata annullata."
 
 #. TRANSLATORS Line in a mail; %s is the name of the person who canceled
 #, php-format
 msgid "Canceled by: %s"
-msgstr ""
+msgstr "Annullata da: %s"
 
 msgid "The room is now available for this time slot."
-msgstr ""
+msgstr "La sala è ora disponibile in questa fascia oraria."
 
 msgid "A single occurrence of your recurring booking has been canceled by a room manager."
-msgstr ""
+msgstr "Una singola occorrenza della tua prenotazione ricorrente è stata annullata da un gestore della sala."
 
 #. TRANSLATORS Line in a mail; %s is the date of the canceled occurrence of a recurring booking
 #, php-format
 msgid "Canceled occurrence: %s"
-msgstr ""
+msgstr "Occorrenza annullata: %s"
 
 msgid "The recurring series continues as scheduled; only this one occurrence has been removed."
-msgstr ""
+msgstr "La serie ricorrente prosegue come previsto; è stata rimossa solo questa occorrenza."
 
 msgid "If you still need this room for the canceled time, please make a new booking or contact the room manager."
-msgstr ""
+msgstr "Se hai ancora bisogno di questa sala nell'orario annullato, effettua una nuova prenotazione o contatta il gestore della sala."
 
 msgid "Your booking has been canceled by a room manager."
-msgstr ""
+msgstr "La tua prenotazione è stata annullata da un gestore della sala."
 
 msgid "The room has been released and is no longer reserved for your event."
-msgstr ""
+msgstr "La sala è stata liberata e non è più riservata per il tuo evento."
 
 msgid "If you still need this room, please make a new booking or contact the room manager."
-msgstr ""
+msgstr "Se hai ancora bisogno di questa sala, effettua una nuova prenotazione o contatta il gestore della sala."
 
 msgid "Shows how RoomVox features are used, to decide what to develop and maintain."
-msgstr ""
+msgstr "Mostra come vengono usate le funzionalità di RoomVox, per decidere cosa sviluppare e mantenere."
 
 msgid "Used to size a license and to find installations that may need one."
-msgstr ""
+msgstr "Serve per dimensionare una licenza e per individuare le installazioni che potrebbero averne bisogno."
 
 #. TRANSLATORS Label of a usage statistics field: the anonymous ID of this server
 msgid "Installation identifier"
-msgstr ""
+msgstr "Identificatore dell'installazione"
 
 #. TRANSLATORS SHA-256 is a hash algorithm; keep the name. VoxCloud is a company name
 msgid "A SHA-256 hash of this server's address, needed to tell installations apart and to join the reports of the VoxCloud apps on one server with its license records. The address itself is not sent."
-msgstr ""
+msgstr "Un hash SHA-256 dell'indirizzo di questo server, necessario per distinguere le installazioni e per collegare i rapporti delle app di VoxCloud su uno stesso server ai suoi dati di licenza. L'indirizzo in sé non viene inviato."
 
 #. TRANSLATORS Label of a usage statistics field: the version of the list of fields that is sent
 msgid "Field-list version"
-msgstr ""
+msgstr "Versione dell'elenco dei campi"
 
 msgid "Which version of this list the report follows, so that fields added later are only sent after you agree to them."
-msgstr ""
+msgstr "Quale versione di questo elenco segue il rapporto, così che i campi aggiunti in seguito vengano inviati solo dopo il tuo consenso."
 
 #. TRANSLATORS Label of a usage statistics field; RoomVox is a product name
 msgid "RoomVox version"
-msgstr ""
+msgstr "Versione di RoomVox"
 
 msgid "Shows which RoomVox releases are still in use."
-msgstr ""
+msgstr "Mostra quali versioni di RoomVox sono ancora in uso."
 
 #. TRANSLATORS Label of a usage statistics field
 msgid "Nextcloud version"
-msgstr ""
+msgstr "Versione di Nextcloud"
 
 msgid "Shows which Nextcloud versions RoomVox must keep supporting."
-msgstr ""
+msgstr "Mostra quali versioni di Nextcloud RoomVox deve continuare a supportare."
 
 #. TRANSLATORS Label of a usage statistics field; PHP is a programming language
 msgid "PHP version"
-msgstr ""
+msgstr "Versione di PHP"
 
 msgid "Shows which PHP versions RoomVox must keep supporting. Only the major and minor version, such as 8.3."
-msgstr ""
+msgstr "Mostra quali versioni di PHP RoomVox deve continuare a supportare. Solo la versione principale e secondaria, ad esempio 8.3."
 
 msgid "Number of user accounts"
-msgstr ""
+msgstr "Numero di account utente"
 
 msgid "Nextcloud subscription (yes or no)"
-msgstr ""
+msgstr "Abbonamento Nextcloud (sì o no)"
 
 #. TRANSLATORS Nextcloud Enterprise is a product name
 msgid "Shows whether this server has a Nextcloud Enterprise subscription. Such servers are listed as Enterprise customers and are not approached about a license."
-msgstr ""
+msgstr "Mostra se questo server ha un abbonamento Nextcloud Enterprise. Questi server vengono registrati come clienti Enterprise e non vengono contattati per una licenza."
 
 msgid "Accounts active in the last 30 days"
-msgstr ""
+msgstr "Account attivi negli ultimi 30 giorni"
 
 msgid "Number of disabled accounts"
-msgstr ""
+msgstr "Numero di account disabilitati"
 
 #. TRANSLATORS Label of a usage statistics field
 msgid "Country"
-msgstr ""
+msgstr "Paese"
 
 msgid "Shown on a world map of installations. Taken from the default phone region, or worked out on this server from the default time zone. The time zone itself is not sent."
-msgstr ""
+msgstr "Mostrato su una mappa mondiale delle installazioni. Ricavato dalla regione telefonica predefinita, oppure determinato su questo server dal fuso orario predefinito. Il fuso orario in sé non viene inviato."
 
 #. TRANSLATORS Label of a usage statistics field
 msgid "Number of rooms"
-msgstr ""
+msgstr "Numero di sale"
 
 msgid "Number of room groups"
-msgstr ""
+msgstr "Numero di gruppi di sale"
 
 msgid "Rooms that accept bookings automatically"
-msgstr ""
+msgstr "Sale che accettano le prenotazioni automaticamente"
 
 msgid "Rooms with their own mail server"
-msgstr ""
+msgstr "Sale con un proprio server di posta"
 
 #. TRANSLATORS Label of a usage statistics field; Microsoft Exchange is a product name
 msgid "Microsoft Exchange sync switched on (yes or no)"
-msgstr ""
+msgstr "Sincronizzazione con Microsoft Exchange attivata (sì o no)"
 
 #. TRANSLATORS Tenant ID, client ID and client secret are Microsoft Azure terms
 msgid "Shows whether the Exchange integration is used. The tenant ID, client ID and client secret are never sent."
-msgstr ""
+msgstr "Mostra se viene usata l'integrazione con Exchange. L'ID tenant, l'ID client e il segreto client non vengono mai inviati."
 
 #. TRANSLATORS Label of a usage statistics field
 msgid "Rooms synced with Microsoft Exchange"
-msgstr ""
+msgstr "Sale sincronizzate con Microsoft Exchange"
 
 msgid "CalDAV-native room booking via any calendar app"
-msgstr ""
+msgstr "Prenotazione di sale nativa CalDAV da qualsiasi app di calendario"
 
 msgid ""
 "RoomVox makes it easy to book and manage rooms in your organization. Whether it's meeting rooms, lecture halls, studios, or shared spaces — users simply add a room to their calendar event and RoomVox takes care of the rest.\n"
@@ -610,880 +611,904 @@ msgid ""
 "* Mozilla Thunderbird\n"
 "* eM Client"
 msgstr ""
+"RoomVox semplifica la prenotazione e la gestione delle sale nella tua organizzazione. Che si tratti di sale riunioni, aule, studi o spazi condivisi — gli utenti aggiungono semplicemente una sala al loro evento del calendario e RoomVox si occupa del resto.\n"
+"\n"
+"Non serve un portale di prenotazione separato. Le sale compaiono direttamente nell'app di calendario che il tuo team usa già.\n"
+"\n"
+"**Per gli utenti:**\n"
+"* Prenota sale direttamente dal tuo calendario — senza strumenti aggiuntivi\n"
+"* Conferma immediata o richieste di approvazione automatiche\n"
+"* Notifiche email con allegati di calendario\n"
+"\n"
+"**Per gli amministratori:**\n"
+"* Gestione completa delle sale con gruppi, permessi e regole di disponibilità\n"
+"* Accettazione automatica o flusso di approvazione da parte del gestore, per ogni sala\n"
+"* Controllo degli accessi basato sui ruoli (Visualizzatore / Prenotatore / Gestore)\n"
+"* Importazione/esportazione CSV per una migrazione semplice da MS365/Exchange\n"
+"* API REST pubblica per display, chioschi e segnaletica digitale\n"
+"* Configurazione email e SMTP per singola sala\n"
+"* Sincronizzazione bidirezionale con Microsoft Exchange\n"
+"\n"
+"**Client di calendario compatibili:**\n"
+"* Calendario di Nextcloud\n"
+"* Calendario di Apple (iOS/macOS)\n"
+"* Microsoft Outlook\n"
+"* Mozilla Thunderbird\n"
+"* eM Client"
 
 #. TRANSLATORS Shown as the detected format when the CSV file is not recognized
 msgid "Unknown format"
-msgstr ""
+msgstr "Formato sconosciuto"
 
 #. TRANSLATORS Status of a row in the import preview
 msgid "Error"
-msgstr ""
+msgstr "Errore"
 
 #. TRANSLATORS Status of a row in the import preview: a new room will be created
 msgid "New"
-msgstr ""
+msgstr "Nuova"
 
 #. TRANSLATORS Status of a row in the import preview: an existing room will be updated
 msgid "Update"
-msgstr ""
+msgstr "Aggiornamento"
 
 msgid "Please select a CSV file"
-msgstr ""
+msgstr "Seleziona un file CSV"
 
 msgid "No rooms found in CSV file"
-msgstr ""
+msgstr "Nessuna sala trovata nel file CSV"
 
 msgid "Failed to parse CSV file"
-msgstr ""
+msgstr "Impossibile analizzare il file CSV"
 
 #. TRANSLATORS Error message
 msgid "Import failed"
-msgstr ""
+msgstr "Importazione non riuscita"
 
 #. TRANSLATORS Confirmation message
 msgid "API token created"
-msgstr ""
+msgstr "Token API creato"
 
 #. TRANSLATORS Error; {error} is a message from the server
 msgid "Failed to create API token: {error}"
-msgstr ""
+msgstr "Impossibile creare il token API: {error}"
 
 #. TRANSLATORS Confirmation message
 msgid "API token deleted"
-msgstr ""
+msgstr "Token API eliminato"
 
 msgid "Failed to delete API token"
-msgstr ""
+msgstr "Impossibile eliminare il token API"
 
 msgid "Failed to copy token"
-msgstr ""
+msgstr "Impossibile copiare il token"
 
 #. TRANSLATORS Tab, column header and heading
 #. TRANSLATORS src/App.vue:353
 #. TRANSLATORS src/views/RoomList.vue:4
 msgid "Rooms"
-msgstr ""
+msgstr "Sale"
 
 #. TRANSLATORS Tab and heading
 msgid "Bookings"
-msgstr ""
+msgstr "Prenotazioni"
 
 #. TRANSLATORS Tab label; keep it short
 msgid "Import / export"
-msgstr ""
+msgstr "Importa / esporta"
 
 #. TRANSLATORS Tab label; keep it short
 msgid "Settings"
-msgstr ""
+msgstr "Impostazioni"
 
 #. TRANSLATORS Tab label; keep it short
 msgid "Statistics"
-msgstr ""
+msgstr "Statistiche"
 
 #. TRANSLATORS Tab label; keep it short
 msgid "Support"
-msgstr ""
+msgstr "Supporto"
 
 #. TRANSLATORS Label under a number on the statistics tab
 msgid "Total rooms"
-msgstr ""
+msgstr "Sale totali"
 
 #. TRANSLATORS Label under a number on the statistics tab
 msgid "Active rooms"
-msgstr ""
+msgstr "Sale attive"
 
 #. TRANSLATORS Label under a number on the statistics tab, and heading
 msgid "Room groups"
-msgstr ""
+msgstr "Gruppi di sale"
 
 msgid "Failed to load rooms"
-msgstr ""
+msgstr "Impossibile caricare le sale"
 
 #. TRANSLATORS Confirmation message
 msgid "Room created"
-msgstr ""
+msgstr "Sala creata"
 
 #. TRANSLATORS Confirmation message
 msgid "Room updated"
-msgstr ""
+msgstr "Sala aggiornata"
 
 #. TRANSLATORS Error; {room} is the name of another room
 msgid "Room \"{room}\" already uses this email address"
-msgstr ""
+msgstr "La sala \"{room}\" utilizza già questo indirizzo email"
 
 #. TRANSLATORS Error; {error} is a message from the server
 msgid "Failed to save room: {error}"
-msgstr ""
+msgstr "Impossibile salvare la sala: {error}"
 
 #. TRANSLATORS Confirmation message
 msgid "Room deleted"
-msgstr ""
+msgstr "Sala eliminata"
 
 msgid "Failed to delete room"
-msgstr ""
+msgstr "Impossibile eliminare la sala"
 
 #. TRANSLATORS Confirmation message
 msgid "Room group created"
-msgstr ""
+msgstr "Gruppo di sale creato"
 
 #. TRANSLATORS Confirmation message
 msgid "Room group updated"
-msgstr ""
+msgstr "Gruppo di sale aggiornato"
 
 #. TRANSLATORS Error; {error} is a message from the server
 msgid "Failed to save room group: {error}"
-msgstr ""
+msgstr "Impossibile salvare il gruppo di sale: {error}"
 
 #. TRANSLATORS Confirmation message
 msgid "Room group deleted"
-msgstr ""
+msgstr "Gruppo di sale eliminato"
 
 #. TRANSLATORS Error; {error} is a message from the server
 msgid "Failed to delete room group: {error}"
-msgstr ""
+msgstr "Impossibile eliminare il gruppo di sale: {error}"
 
 msgid "Room moved to group"
-msgstr ""
+msgstr "Sala spostata nel gruppo"
 
 msgid "Room removed from group"
-msgstr ""
+msgstr "Sala rimossa dal gruppo"
 
 #. TRANSLATORS Error; {error} is a message from the server
 msgid "Failed to move room: {error}"
-msgstr ""
+msgstr "Impossibile spostare la sala: {error}"
 
 msgid "Failed to save Exchange settings"
-msgstr ""
+msgstr "Impossibile salvare le impostazioni di Exchange"
 
 #. TRANSLATORS Result of the Exchange connection test
 msgid "Connection successful"
-msgstr ""
+msgstr "Connessione riuscita"
 
 #. TRANSLATORS Result of the Exchange connection test
 msgid "Connection failed"
-msgstr ""
+msgstr "Connessione non riuscita"
 
 msgid "Failed to save settings"
-msgstr ""
+msgstr "Impossibile salvare le impostazioni"
 
 msgid "Cannot delete: this room type is in use"
-msgstr ""
+msgstr "Impossibile eliminare: questo tipo di sala è in uso"
 
 msgid "Cannot delete: this facility is in use"
-msgstr ""
+msgstr "Impossibile eliminare: questa dotazione è in uso"
 
 #. TRANSLATORS Link to the documentation (src/App.vue:13)
 msgid "Learn more"
-msgstr ""
+msgstr "Scopri di più"
 
 #. TRANSLATORS Accessible name of the administration settings page (src/App.vue:19)
 msgid "RoomVox administration"
-msgstr ""
+msgstr "Amministrazione di RoomVox"
 
 #. TRANSLATORS Section heading (src/App.vue:78)
 msgid "Export rooms"
-msgstr ""
+msgstr "Esporta sale"
 
 #. TRANSLATORS CSV is a file format; Excel and LibreOffice are product names (src/App.vue:80)
 msgid "Download all rooms as a CSV file. This file can be imported into another RoomVox instance or edited in Excel/LibreOffice."
-msgstr ""
+msgstr "Scarica tutte le sale come file CSV. Questo file può essere importato in un'altra istanza di RoomVox o modificato in Excel/LibreOffice."
 
 #. TRANSLATORS Button: download the rooms as a CSV file (src/App.vue:86)
 msgid "Export CSV"
-msgstr ""
+msgstr "Esporta CSV"
 
 #. TRANSLATORS Section heading (src/App.vue:91)
 msgid "Import rooms"
-msgstr ""
+msgstr "Importa sale"
 
 #. TRANSLATORS MS365 is Microsoft 365, a product name (src/App.vue:93)
 msgid "Upload a CSV file to import rooms. RoomVox and MS365 formats are supported."
-msgstr ""
+msgstr "Carica un file CSV per importare le sale. Sono supportati i formati RoomVox e MS365."
 
 #. TRANSLATORS Text in the file drop zone (src/App.vue:103)
 msgid "Drag and drop a CSV file here"
-msgstr ""
+msgstr "Trascina qui un file CSV"
 
 #. TRANSLATORS Between "Drag and drop a CSV file here" and the "Choose file" button (src/App.vue:105)
 msgid "or"
-msgstr ""
+msgstr "oppure"
 
 #. TRANSLATORS Button that opens the file picker (src/App.vue:108)
 msgid "Choose file"
-msgstr ""
+msgstr "Scegli file"
 
 #. TRANSLATORS Accessible name of the hidden file input; read by screen readers only (src/App.vue:119)
 msgid "Choose a CSV file to import"
-msgstr ""
+msgstr "Scegli un file CSV da importare"
 
 #. TRANSLATORS Heading above the list of CSV formats (src/App.vue:129)
 msgid "Supported formats"
-msgstr ""
+msgstr "Formati supportati"
 
 #. TRANSLATORS src/App.vue:131
 msgid "Exported from another RoomVox installation"
-msgstr ""
+msgstr "Esportato da un'altra installazione di RoomVox"
 
 #. TRANSLATORS Followed by a PowerShell command that must not be translated; PowerShell is a product name (src/App.vue:133)
 msgid "Exported via PowerShell:"
-msgstr ""
+msgstr "Esportato tramite PowerShell:"
 
 #. TRANSLATORS src/App.vue:135
 msgid "Column names are automatically detected and mapped."
-msgstr ""
+msgstr "I nomi delle colonne vengono rilevati e associati automaticamente."
 
 #. TRANSLATORS Button: download an example CSV file (src/App.vue:142)
 msgid "Download sample CSV"
-msgstr ""
+msgstr "Scarica CSV di esempio"
 
 #. TRANSLATORS src/App.vue:144
 msgid "Download an example file with headers and a sample row"
-msgstr ""
+msgstr "Scarica un file di esempio con le intestazioni e una riga di esempio"
 
 #. TRANSLATORS Label followed by the format name of the uploaded CSV file (src/App.vue:154)
 msgid "Detected format:"
-msgstr ""
+msgstr "Formato rilevato:"
 
 #. TRANSLATORS Import preview summary; each placeholder is a number of rooms (src/App.vue:162)
 msgid "New: {create}, existing: {update}, errors: {errors}"
-msgstr ""
+msgstr "Nuove: {create}, esistenti: {update}, errori: {errors}"
 
 #. TRANSLATORS Column header in the import preview: what happens to the row (src/App.vue:175)
 msgid "Action"
-msgstr ""
+msgstr "Azione"
 
 #. TRANSLATORS Column header or field label (src/App.vue:177)
 #. TRANSLATORS src/views/PersonalSettings.vue:26
 #. TRANSLATORS src/views/RoomList.vue:104
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. TRANSLATORS Column header: email address (src/App.vue:179)
 msgid "Email"
-msgstr ""
+msgstr "Email"
 
 #. TRANSLATORS Column header and field label: number of seats (src/App.vue:181)
 #. TRANSLATORS src/views/PersonalSettings.vue:29
 #. TRANSLATORS src/views/RoomEditor.vue:44
 #. TRANSLATORS src/views/RoomList.vue:134
 msgid "Capacity"
-msgstr ""
+msgstr "Capienza"
 
 #. TRANSLATORS Column header and field label (src/App.vue:183)
 #. TRANSLATORS src/views/RoomEditor.vue:76
 msgid "Building"
-msgstr ""
+msgstr "Edificio"
 
 #. TRANSLATORS Column header, heading and field label: equipment in a room (src/App.vue:185)
 #. TRANSLATORS src/App.vue:594
 #. TRANSLATORS src/views/RoomEditor.vue:130
 msgid "Facilities"
-msgstr ""
+msgstr "Dotazioni"
 
 #. TRANSLATORS Column header in the import preview: problems found in a row (src/App.vue:187)
 msgid "Issues"
-msgstr ""
+msgstr "Problemi"
 
 #. TRANSLATORS Import preview; {name} is the existing room the row will update (src/App.vue:211)
 msgid "Matches: {name}"
-msgstr ""
+msgstr "Corrisponde a: {name}"
 
 #. TRANSLATORS Label above two choices: only create, or create and update (src/App.vue:222)
 msgid "Import mode:"
-msgstr ""
+msgstr "Modalità di importazione:"
 
 #. TRANSLATORS src/App.vue:229
 msgid "Only create new rooms (skip existing)"
-msgstr ""
+msgstr "Crea solo nuove sale (salta quelle esistenti)"
 
 #. TRANSLATORS src/App.vue:236
 msgid "Create new + update existing rooms"
-msgstr ""
+msgstr "Crea nuove sale + aggiorna quelle esistenti"
 
 #. TRANSLATORS Checkbox; Exchange is Microsoft Exchange (src/App.vue:246)
 msgid "Enable Exchange calendar sync for imported rooms"
-msgstr ""
+msgstr "Abilita la sincronizzazione del calendario Exchange per le sale importate"
 
 #. TRANSLATORS MS365 is Microsoft 365, a product name (src/App.vue:250)
 msgid "Links each room to its MS365 mailbox for bidirectional calendar sync. Requires Exchange sync to be configured in settings."
-msgstr ""
+msgstr "Collega ogni sala alla relativa casella di posta MS365 per la sincronizzazione bidirezionale del calendario. Richiede che la sincronizzazione con Exchange sia configurata nelle impostazioni."
 
 #. TRANSLATORS Button: go back to the previous screen (src/App.vue:257)
 #. TRANSLATORS src/views/PermissionEditor.vue:8
 #. TRANSLATORS src/views/RoomEditor.vue:8
 #. TRANSLATORS src/views/RoomGroupEditor.vue:8
 msgid "Back"
-msgstr ""
+msgstr "Indietro"
 
 #. TRANSLATORS Button text while the import runs (src/App.vue:267)
 msgid "Importing …"
-msgstr ""
+msgstr "Importazione in corso …"
 
 #. TRANSLATORS Button: start the import (verb) (src/App.vue:269)
 msgid "Import"
-msgstr ""
+msgstr "Importa"
 
 #. TRANSLATORS Label under a number in the import result: rooms created (src/App.vue:280)
 msgid "Created"
-msgstr ""
+msgstr "Create"
 
 #. TRANSLATORS Label under a number in the import result: rooms updated (src/App.vue:285)
 msgid "Updated"
-msgstr ""
+msgstr "Aggiornate"
 
 #. TRANSLATORS Label under a number in the import result: rows skipped (src/App.vue:290)
 msgid "Skipped"
-msgstr ""
+msgstr "Saltate"
 
 #. TRANSLATORS Label under a number in the import result, and heading of the error list (src/App.vue:295)
 msgid "Errors"
-msgstr ""
+msgstr "Errori"
 
 #. TRANSLATORS Import result; {line} is the row number in the CSV file (src/App.vue:304)
 msgid "Line {line}:"
-msgstr ""
+msgstr "Riga {line}:"
 
 #. TRANSLATORS Button: close the import result (src/App.vue:313)
 msgid "Done"
-msgstr ""
+msgstr "Fatto"
 
 #. TRANSLATORS Section heading (src/App.vue:325)
 msgid "Room statistics"
-msgstr ""
+msgstr "Statistiche delle sale"
 
 #. TRANSLATORS src/App.vue:326
 msgid "Rooms and room groups in this RoomVox installation."
-msgstr ""
+msgstr "Sale e gruppi di sale in questa installazione di RoomVox."
 
 #. TRANSLATORS Section heading. An API token is a key that external systems use to access RoomVox (src/App.vue:342)
 msgid "API tokens"
-msgstr ""
+msgstr "Token API"
 
 #. TRANSLATORS API is a technical term; keep it if your language has no usual equivalent (src/App.vue:344)
 msgid "Manage API tokens for external integrations. Tokens allow external systems to access the RoomVox API."
-msgstr ""
+msgstr "Gestisci i token API per le integrazioni esterne. I token consentono ai sistemi esterni di accedere all'API di RoomVox."
 
 #. TRANSLATORS Column header and field label: what an API token may do (src/App.vue:352)
 #. TRANSLATORS src/App.vue:419
 msgid "Scope"
-msgstr ""
+msgstr "Ambito"
 
 #. TRANSLATORS Column header in the API token table (src/App.vue:355)
 msgid "Creation date"
-msgstr ""
+msgstr "Data di creazione"
 
 #. TRANSLATORS Column header in the API token table: when the token was last used (src/App.vue:357)
 msgid "Last used"
-msgstr ""
+msgstr "Ultimo utilizzo"
 
 #. TRANSLATORS src/App.vue:367
 #. TRANSLATORS Shown when an API token is valid for every room, and as the room filter that shows every room
 #. TRANSLATORS src/views/BookingOverview.vue:25
 msgid "All rooms"
-msgstr ""
+msgstr "Tutte le sale"
 
 #. TRANSLATORS src/App.vue:372
 #. TRANSLATORS Accessible name of a delete button (icon only); read by screen readers (src/views/RoomEditor.vue:542)
 #. TRANSLATORS src/views/RoomGroupEditor.vue:79
 msgid "Delete"
-msgstr ""
+msgstr "Elimina"
 
 #. TRANSLATORS Empty state of the API token list (src/App.vue:385)
 msgid "No API tokens created yet."
-msgstr ""
+msgstr "Nessun token API creato finora."
 
 #. TRANSLATORS Heading of a notice that shows the new API token once (src/App.vue:391)
 msgid "Token created. Copy it now — it will not be shown again."
-msgstr ""
+msgstr "Token creato. Copialo ora — non verrà più mostrato."
 
 #. TRANSLATORS Button text after copying to the clipboard (src/App.vue:400)
 #. TRANSLATORS Button text after copying to the clipboard (src/views/RoomEditor.vue:396)
 msgid "Copied"
-msgstr ""
+msgstr "Copiato"
 
 #. TRANSLATORS Button: copy to the clipboard (verb) (src/App.vue:402)
 #. TRANSLATORS Button: copy to the clipboard (verb) (src/views/RoomEditor.vue:398)
 msgid "Copy"
-msgstr ""
+msgstr "Copia"
 
 #. TRANSLATORS Field label: name of the new API token (src/App.vue:412)
 msgid "Token name"
-msgstr ""
+msgstr "Nome del token"
 
 #. TRANSLATORS Example name for an API token used by a display screen; may be replaced by a local example (src/App.vue:414)
 msgid "e.g. Lobby Display"
-msgstr ""
+msgstr "es. Display della reception"
 
 #. TRANSLATORS Button: create an API token (src/App.vue:430)
 msgid "Create token"
-msgstr ""
+msgstr "Crea token"
 
 #. TRANSLATORS Heading above the explanation of the API token scopes read, book and admin (src/App.vue:436)
 msgid "Scopes"
-msgstr ""
+msgstr "Ambiti"
 
 #. TRANSLATORS What the API token scope "read" allows (src/App.vue:439)
 msgid "View rooms, availability, and calendar feed"
-msgstr ""
+msgstr "Visualizzare sale, disponibilità e feed del calendario"
 
 #. TRANSLATORS {scope} is the name of another scope, "read"; keep it as is (src/App.vue:441)
 msgid "Everything in {scope} + create and cancel bookings"
-msgstr ""
+msgstr "Tutto ciò che consente {scope} + creare e annullare prenotazioni"
 
 #. TRANSLATORS {scope} is the name of another scope, "book"; keep it as is (src/App.vue:443)
 msgid "Everything in {scope} + manage rooms and view statistics"
-msgstr ""
+msgstr "Tutto ciò che consente {scope} + gestire le sale e visualizzare le statistiche"
 
 #. TRANSLATORS Heading above an example command that uses an API token (src/App.vue:446)
 msgid "Usage"
-msgstr ""
+msgstr "Utilizzo"
 
 #. TRANSLATORS src/App.vue:451
 #. TRANSLATORS Section heading for general settings (src/views/RoomEditor.vue:22)
 #. TRANSLATORS src/views/RoomGroupEditor.vue:21
 msgid "General"
-msgstr ""
+msgstr "Generale"
 
 #. TRANSLATORS src/App.vue:455
 msgid "Auto-accept bookings by default for new rooms"
-msgstr ""
+msgstr "Accetta automaticamente le prenotazioni per impostazione predefinita nelle nuove sale"
 
 #. TRANSLATORS Switch label (src/App.vue:461)
 msgid "Enable email notifications"
-msgstr ""
+msgstr "Abilita le notifiche email"
 
 #. TRANSLATORS src/App.vue:466
 msgid "Show weekends in calendar"
-msgstr ""
+msgstr "Mostra i fine settimana nel calendario"
 
 #. TRANSLATORS Section heading; Microsoft Exchange is a product name (src/App.vue:471)
 msgid "Microsoft Exchange sync"
-msgstr ""
+msgstr "Sincronizzazione con Microsoft Exchange"
 
 #. TRANSLATORS Switch label; Exchange is Microsoft Exchange (src/App.vue:478)
 msgid "Enable Exchange calendar sync"
-msgstr ""
+msgstr "Abilita la sincronizzazione del calendario Exchange"
 
 #. TRANSLATORS Field label. Azure AD is a Microsoft product; the tenant ID identifies an organization there (src/App.vue:486)
 msgid "Azure AD tenant ID"
-msgstr ""
+msgstr "ID tenant di Azure AD"
 
 #. TRANSLATORS Placeholder text in an input field; {example} is a sample value such as 'smtp.company.com' (src/App.vue:488)
 #. TRANSLATORS src/components/SupportSettings.vue:48
 #. TRANSLATORS src/views/RoomEditor.vue:59
 msgid "e.g. {example}"
-msgstr ""
+msgstr "es. {example}"
 
 #. TRANSLATORS Field label: the ID of the app registration in Microsoft Azure (src/App.vue:492)
 msgid "Client ID"
-msgstr ""
+msgstr "ID client"
 
 #. TRANSLATORS src/App.vue:493
 msgid "App registration client ID"
-msgstr ""
+msgstr "ID client della registrazione dell'app"
 
 #. TRANSLATORS Field label: the password of the app registration in Microsoft Azure (src/App.vue:497)
 msgid "Client secret"
-msgstr ""
+msgstr "Segreto client"
 
 #. TRANSLATORS src/App.vue:498
 msgid "(saved — enter new value to change)"
-msgstr ""
+msgstr "(salvato — inserisci un nuovo valore per modificarlo)"
 
 msgid "App registration client secret"
-msgstr ""
+msgstr "Segreto client della registrazione dell'app"
 
 #. TRANSLATORS src/App.vue:506
 msgid "Max inline sync per request"
-msgstr ""
+msgstr "Max sincronizzazioni inline per richiesta"
 
 #. TRANSLATORS src/App.vue:507
 msgid "Rooms per request (default: 1)"
-msgstr ""
+msgstr "Sale per richiesta (predefinito: 1)"
 
 #. TRANSLATORS src/App.vue:514
 msgid "Rate limit (per 10 sec)"
-msgstr ""
+msgstr "Limite di frequenza (ogni 10 sec)"
 
 #. TRANSLATORS src/App.vue:515
 msgid "Max inline syncs per 10 sec (default: 5)"
-msgstr ""
+msgstr "Max sincronizzazioni inline ogni 10 sec (predefinito: 5)"
 
 #. TRANSLATORS Button text while the connection test runs (src/App.vue:530)
 msgid "Testing …"
-msgstr ""
+msgstr "Verifica in corso …"
 
 #. TRANSLATORS Button (verb) (src/App.vue:532)
 msgid "Test connection"
-msgstr ""
+msgstr "Verifica connessione"
 
 #. TRANSLATORS Section heading (src/App.vue:543)
 msgid "Room types"
-msgstr ""
+msgstr "Tipi di sala"
 
 #. TRANSLATORS src/App.vue:544
 msgid "Configure the available room types. Types that are in use cannot be deleted."
-msgstr ""
+msgstr "Configura i tipi di sala disponibili. I tipi in uso non possono essere eliminati."
 
 #. TRANSLATORS Accessible name of the input that renames a room type; read by screen readers (src/App.vue:561)
 msgid "Room type name"
-msgstr ""
+msgstr "Nome del tipo di sala"
 
 #. TRANSLATORS Field label for adding a room type (src/App.vue:579)
 msgid "New room type"
-msgstr ""
+msgstr "Nuovo tipo di sala"
 
 #. TRANSLATORS Accessible name of an add button (icon only); read by screen readers (src/App.vue:584)
 #. TRANSLATORS src/App.vue:633
 msgid "Add"
-msgstr ""
+msgstr "Aggiungi"
 
 #. TRANSLATORS src/App.vue:595
 msgid "Configure the available facilities for rooms. Facilities that are in use cannot be deleted."
-msgstr ""
+msgstr "Configura le dotazioni disponibili per le sale. Le dotazioni in uso non possono essere eliminate."
 
 #. TRANSLATORS Accessible name of the input that renames a facility; read by screen readers (src/App.vue:611)
 msgid "Facility name"
-msgstr ""
+msgstr "Nome della dotazione"
 
 #. TRANSLATORS Field label for adding a facility (src/App.vue:629)
 msgid "New facility"
-msgstr ""
+msgstr "Nuova dotazione"
 
 #. TRANSLATORS Confirmation message (src/App.vue:645)
 msgid "Settings saved"
-msgstr ""
+msgstr "Impostazioni salvate"
 
 #. TRANSLATORS Import preview; %n is the number of rooms in the uploaded file (src/App.vue:159)
 msgid "%n room found"
 msgid_plural "%n rooms found"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n sala trovata"
+msgstr[1] "%n sale trovate"
 
 #. TRANSLATORS {email} is an email address shown as a link
 msgid "Subscriptions are sold through Nextcloud. Contact your Nextcloud account manager or {email}."
-msgstr ""
+msgstr "Gli abbonamenti sono venduti tramite Nextcloud. Contatta il tuo account manager di Nextcloud o {email}."
 
 #. TRANSLATORS Benefit of a subscription, shown as a short title
 msgid "Guaranteed compatibility"
-msgstr ""
+msgstr "Compatibilità garantita"
 
 msgid "Tested with every new Nextcloud release"
-msgstr ""
+msgstr "Testato con ogni nuova versione di Nextcloud"
 
 #. TRANSLATORS Benefit of a subscription, shown as a short title
 msgid "Email support"
-msgstr ""
+msgstr "Supporto via email"
 
 msgid "Direct support from the developers"
-msgstr ""
+msgstr "Supporto diretto dagli sviluppatori"
 
 #. TRANSLATORS Benefit of a subscription, shown as a short title
 msgid "Priority bug fixes"
-msgstr ""
+msgstr "Correzioni di bug prioritarie"
 
 msgid "Your issues get priority attention"
-msgstr ""
+msgstr "Le tue segnalazioni ricevono un'attenzione prioritaria"
 
 #. TRANSLATORS Benefit of a subscription, shown as a short title
 msgid "Active development"
-msgstr ""
+msgstr "Sviluppo attivo"
 
 msgid "New features and improvements"
-msgstr ""
+msgstr "Nuove funzionalità e miglioramenti"
 
 msgid "Please enter a subscription key"
-msgstr ""
+msgstr "Inserisci una chiave di abbonamento"
 
 msgid "Failed to save subscription key"
-msgstr ""
+msgstr "Impossibile salvare la chiave di abbonamento"
 
 #. TRANSLATORS Notification after the subscription key was saved and checked: the subscription is now active
 msgid "Subscription activated!"
-msgstr ""
+msgstr "Abbonamento attivato!"
 
 msgid "Subscription key saved but validation failed."
-msgstr ""
+msgstr "Chiave di abbonamento salvata, ma la convalida non è riuscita."
 
 msgid "Subscription key removed."
-msgstr ""
+msgstr "Chiave di abbonamento rimossa."
 
 msgid "Failed to remove subscription key"
-msgstr ""
+msgstr "Impossibile rimuovere la chiave di abbonamento"
 
 msgid "Could not save the setting. Please try again."
-msgstr ""
+msgstr "Impossibile salvare l'impostazione. Riprova."
 
 #. TRANSLATORS Confirmation message
 msgid "Report sent"
-msgstr ""
+msgstr "Rapporto inviato"
 
 #. TRANSLATORS Message after "Send report now" when a report was sent shortly before
 msgid "Already sent recently"
-msgstr ""
+msgstr "Già inviato di recente"
 
 msgid "Usage statistics are switched off, so no report was sent."
-msgstr ""
+msgstr "Le statistiche di utilizzo sono disattivate, quindi non è stato inviato alcun rapporto."
 
 #. TRANSLATORS {message} is a technical message, often in English
 msgid "The statistics server returned an error: {message}"
-msgstr ""
+msgstr "Il server delle statistiche ha restituito un errore: {message}"
 
 msgid "Failed to send report"
-msgstr ""
+msgstr "Impossibile inviare il rapporto"
 
 msgid "Could not reach the statistics server. Please try again later."
-msgstr ""
+msgstr "Impossibile raggiungere il server delle statistiche. Riprova più tardi."
 
 #. TRANSLATORS Section heading (src/components/SupportSettings.vue:7)
 msgid "About RoomVox"
-msgstr ""
+msgstr "Informazioni su RoomVox"
 
 #. TRANSLATORS src/components/SupportSettings.vue:8
 msgid "RoomVox is free and open source (AGPL-3.0). You can use all features without a subscription — no limits, no restrictions, no catch."
-msgstr ""
+msgstr "RoomVox è libero e open source (AGPL-3.0). Puoi usare tutte le funzionalità senza abbonamento — nessun limite, nessuna restrizione, nessun trucco."
 
 #. TRANSLATORS Section heading (src/components/SupportSettings.vue:11)
 msgid "Subscription"
-msgstr ""
+msgstr "Abbonamento"
 
 #. TRANSLATORS src/components/SupportSettings.vue:12
 msgid "If RoomVox is valuable to your organization, consider subscribing. Your subscription funds active development, guaranteed Nextcloud compatibility, and email support."
-msgstr ""
+msgstr "Se RoomVox è prezioso per la tua organizzazione, valuta di sottoscrivere un abbonamento. Il tuo abbonamento finanzia lo sviluppo attivo, la compatibilità garantita con Nextcloud e il supporto via email."
 
 #. TRANSLATORS src/components/SupportSettings.vue:14
 msgid "What a subscription includes"
-msgstr ""
+msgstr "Cosa include un abbonamento"
 
 #. TRANSLATORS Field label (src/components/SupportSettings.vue:47)
 msgid "Subscription key"
-msgstr ""
+msgstr "Chiave di abbonamento"
 
 #. TRANSLATORS Button text while saving (src/components/SupportSettings.vue:58)
 #. TRANSLATORS Button text while saving (src/views/PermissionEditor.vue:85)
 msgid "Saving …"
-msgstr ""
+msgstr "Salvataggio in corso …"
 
 #. TRANSLATORS Button: save the subscription key and activate it (src/components/SupportSettings.vue:60)
 msgid "Save & activate"
-msgstr ""
+msgstr "Salva e attiva"
 
 #. TRANSLATORS Button (src/components/SupportSettings.vue:67)
 msgid "Remove subscription key"
-msgstr ""
+msgstr "Rimuovi chiave di abbonamento"
 
 #. TRANSLATORS src/components/SupportSettings.vue:73
 msgid "Subscription active — thank you for supporting RoomVox!"
-msgstr ""
+msgstr "Abbonamento attivo — grazie per sostenere RoomVox!"
 
 #. TRANSLATORS src/components/SupportSettings.vue:76
 msgid "Subscription key is invalid or expired."
-msgstr ""
+msgstr "La chiave di abbonamento non è valida o è scaduta."
 
 #. TRANSLATORS Section heading (src/components/SupportSettings.vue:84)
 msgid "Usage statistics"
-msgstr ""
+msgstr "Statistiche di utilizzo"
 
 #. TRANSLATORS {server} is a host name, licenses.voxcloud.nl; VoxCloud is a company name (src/components/SupportSettings.vue:86)
 msgid "With your permission, RoomVox sends usage statistics about this installation to {server}, run by VoxCloud, once a day. No personal data, content or names are sent. Nothing is sent until you switch this on."
-msgstr ""
+msgstr "Con il tuo consenso, RoomVox invia una volta al giorno statistiche di utilizzo su questa installazione a {server}, gestito da VoxCloud. Non vengono inviati dati personali, contenuti né nomi. Non viene inviato nulla finché non attivi questa opzione."
 
 #. TRANSLATORS src/components/SupportSettings.vue:115
 msgid "Not sent until you agree to it"
-msgstr ""
+msgstr "Non viene inviato finché non dai il tuo consenso"
 
 #. TRANSLATORS src/components/SupportSettings.vue:128
 msgid "Agree to the added fields"
-msgstr ""
+msgstr "Accetta i campi aggiunti"
 
 #. TRANSLATORS Button text while the report is sent (src/components/SupportSettings.vue:138)
 msgid "Sending …"
-msgstr ""
+msgstr "Invio in corso …"
 
 #. TRANSLATORS Button (src/components/SupportSettings.vue:140)
 msgid "Send report now"
-msgstr ""
+msgstr "Invia rapporto ora"
 
 #. TRANSLATORS {date} is a formatted date and time (src/components/SupportSettings.vue:144)
 msgid "Last report: {date}"
-msgstr ""
+msgstr "Ultimo rapporto: {date}"
 
 #. TRANSLATORS src/components/SupportSettings.vue:147
 msgid "No report sent yet"
-msgstr ""
+msgstr "Nessun rapporto ancora inviato"
 
 #. TRANSLATORS {server} is a host name, licenses.voxcloud.nl (src/components/SupportSettings.vue:159)
 msgid "Separate from this switch: while a subscription key is entered, RoomVox also reports the key, the installation identifier and the number of rooms, room groups, accounts and disabled accounts to {server}, so the subscription can be checked and seats counted. That report is part of the subscription and stops when the key is removed."
-msgstr ""
+msgstr "Indipendentemente da questo interruttore: finché è inserita una chiave di abbonamento, RoomVox invia anche a {server} la chiave, l'identificatore dell'installazione e il numero di sale, gruppi di sale, account e account disabilitati, così da poter verificare l'abbonamento e contare le postazioni. Questo rapporto fa parte dell'abbonamento e si interrompe quando la chiave viene rimossa."
 
 #. TRANSLATORS Section heading (src/components/SupportSettings.vue:164)
 msgid "Help"
-msgstr ""
+msgstr "Aiuto"
 
 #. TRANSLATORS src/components/SupportSettings.vue:166
 msgid "Questions or feedback?"
-msgstr ""
+msgstr "Domande o feedback?"
 
 #. TRANSLATORS Link button (src/components/SupportSettings.vue:177)
 msgid "Documentation"
-msgstr ""
+msgstr "Documentazione"
 
 #. TRANSLATORS Link button (src/components/SupportSettings.vue:186)
 msgid "Report an issue"
-msgstr ""
+msgstr "Segnala un problema"
 
 #. TRANSLATORS Link button; Vox apps are the RoomVox family of apps (product names) (src/components/SupportSettings.vue:195)
 msgid "Other Vox apps"
-msgstr ""
+msgstr "Altre app Vox"
 
 #. TRANSLATORS Support tab; %n is the number of Nextcloud accounts on this server (src/components/SupportSettings.vue:35)
 msgid "%n account on this server"
 msgid_plural "%n accounts on this server"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n account su questo server"
+msgstr[1] "%n account su questo server"
 
 #. TRANSLATORS Link that opens the list of usage statistics fields; %n is the number of fields (src/components/SupportSettings.vue:108)
 msgid "What is sent, and what it is used for (%n field)"
 msgid_plural "What is sent, and what it is used for (%n fields)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Cosa viene inviato e a cosa serve (%n campo)"
+msgstr[1] "Cosa viene inviato e a cosa serve (%n campi)"
 
 #. TRANSLATORS Error in the booking dialog
 msgid "Invalid date/time selection"
-msgstr ""
+msgstr "Selezione di data/ora non valida"
 
 msgid "End time must be after start time"
-msgstr ""
+msgstr "L'ora di fine deve essere successiva all'ora di inizio"
 
 #. TRANSLATORS Confirmation message
 msgid "Booking created successfully"
-msgstr ""
+msgstr "Prenotazione creata correttamente"
 
 msgid "Failed to create booking"
-msgstr ""
+msgstr "Impossibile creare la prenotazione"
 
 #. TRANSLATORS src/components/calendar/CreateBookingModal.vue:2
 #. TRANSLATORS Dialog title and button (verb) (src/components/calendar/CreateBookingModal.vue:95)
 msgid "Create booking"
-msgstr ""
+msgstr "Crea prenotazione"
 
 #. TRANSLATORS Heading of the booking dialog (src/components/calendar/CreateBookingModal.vue:5)
 msgid "New booking"
-msgstr ""
+msgstr "Nuova prenotazione"
 
 #. TRANSLATORS Field label: title of the booking (src/components/calendar/CreateBookingModal.vue:10)
 msgid "Title"
-msgstr ""
+msgstr "Titolo"
 
 #. TRANSLATORS Placeholder in the booking title field (src/components/calendar/CreateBookingModal.vue:15)
 msgid "Meeting name"
-msgstr ""
+msgstr "Nome della riunione"
 
 #. TRANSLATORS Field label and column header (src/components/calendar/CreateBookingModal.vue:21)
 #. TRANSLATORS src/views/BookingOverview.vue:115
 #. TRANSLATORS src/views/PersonalSettings.vue:73
 msgid "Room"
-msgstr ""
+msgstr "Sala"
 
 #. TRANSLATORS Placeholder of the room picker (src/components/calendar/CreateBookingModal.vue:26)
 msgid "Select a room"
-msgstr ""
+msgstr "Seleziona una sala"
 
 #. TRANSLATORS Field label (src/components/calendar/CreateBookingModal.vue:34)
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #. TRANSLATORS Placeholder of the date picker (src/components/calendar/CreateBookingModal.vue:40)
 msgid "Select date"
-msgstr ""
+msgstr "Seleziona una data"
 
 #. TRANSLATORS Field label and placeholder (src/components/calendar/CreateBookingModal.vue:47)
 #. TRANSLATORS src/components/calendar/CreateBookingModal.vue:53
 msgid "Start time"
-msgstr ""
+msgstr "Ora di inizio"
 
 #. TRANSLATORS Field label and placeholder (src/components/calendar/CreateBookingModal.vue:57)
 #. TRANSLATORS src/components/calendar/CreateBookingModal.vue:63
 msgid "End time"
-msgstr ""
+msgstr "Ora di fine"
 
 #. TRANSLATORS Field label (src/components/calendar/CreateBookingModal.vue:69)
 #. TRANSLATORS src/views/RoomEditor.vue:109
 #. TRANSLATORS src/views/RoomGroupEditor.vue:34
 msgid "Description"
-msgstr ""
+msgstr "Descrizione"
 
 #. TRANSLATORS Placeholder in a description field (src/components/calendar/CreateBookingModal.vue:74)
 #. TRANSLATORS src/views/RoomGroupEditor.vue:36
 msgid "Optional description"
-msgstr ""
+msgstr "Descrizione facoltativa"
 
 #. TRANSLATORS Button: close the dialog without saving (not: cancel a booking) (src/components/calendar/CreateBookingModal.vue:85)
 #. TRANSLATORS src/views/RoomEditor.vue:512
 #. TRANSLATORS src/views/RoomGroupEditor.vue:50
 msgid "Cancel"
-msgstr ""
+msgstr "Annulla"
 
 #. TRANSLATORS Booking status
 msgid "Accepted"
-msgstr ""
+msgstr "Accettata"
 
 #. TRANSLATORS Booking status: waiting for approval
 #. TRANSLATORS src/views/BookingOverview.vue:11
 msgid "Pending"
-msgstr ""
+msgstr "In attesa"
 
 #. TRANSLATORS Booking status
 msgid "Declined"
-msgstr ""
+msgstr "Rifiutata"
 
 #. TRANSLATORS Booking status when the server reports none
 msgid "Unknown"
-msgstr ""
+msgstr "Sconosciuta"
 
 #. TRANSLATORS Shown instead of a time for a booking that lasts all day
 #. TRANSLATORS src/views/BookingOverview.vue:150
 msgid "All day"
-msgstr ""
+msgstr "Tutto il giorno"
 
 #. TRANSLATORS Confirmation message
 msgid "Booking accepted"
-msgstr ""
+msgstr "Prenotazione accettata"
 
 #. TRANSLATORS Confirmation message
 msgid "Booking declined"
-msgstr ""
+msgstr "Prenotazione rifiutata"
 
 msgid "Failed to respond to booking"
-msgstr ""
+msgstr "Impossibile rispondere alla prenotazione"
 
 #. TRANSLATORS Confirmation message: one date of a recurring booking was canceled
 msgid "Occurrence canceled"
-msgstr ""
+msgstr "Occorrenza annullata"
 
 #. TRANSLATORS Confirmation message
 msgid "Booking canceled"
-msgstr ""
+msgstr "Prenotazione annullata"
 
 msgid "Failed to cancel booking"
-msgstr ""
+msgstr "Impossibile annullare la prenotazione"
 
 #. TRANSLATORS Dialog title (src/components/calendar/EventDetailsModal.vue:3)
 msgid "Booking details"
-msgstr ""
+msgstr "Dettagli della prenotazione"
 
 #. TRANSLATORS Button: accept a booking request (verb) (src/components/calendar/EventDetailsModal.vue:48)
 msgid "Accept"
-msgstr ""
+msgstr "Accetta"
 
 #. TRANSLATORS Button: decline a booking request (verb) (src/components/calendar/EventDetailsModal.vue:58)
 msgid "Decline"
-msgstr ""
+msgstr "Rifiuta"
 
 #. TRANSLATORS Button and tooltip; Calendar is the Nextcloud Calendar app (src/components/calendar/EventDetailsModal.vue:71)
 #. TRANSLATORS src/views/BookingOverview.vue:184
 msgid "Open in Calendar"
-msgstr ""
+msgstr "Apri in Calendario"
 
 #. TRANSLATORS Button, dialog title and confirmation: cancel a booking (verb) (src/components/calendar/EventDetailsModal.vue:83)
 #. TRANSLATORS src/components/calendar/EventDetailsModal.vue:97
@@ -1491,769 +1516,769 @@ msgstr ""
 #. TRANSLATORS src/views/BookingOverview.vue:191
 #. TRANSLATORS src/views/BookingOverview.vue:239
 msgid "Cancel booking"
-msgstr ""
+msgstr "Annulla prenotazione"
 
 #. TRANSLATORS Button: close the dialog (src/components/calendar/EventDetailsModal.vue:90)
 msgid "Close"
-msgstr ""
+msgstr "Chiudi"
 
 #. TRANSLATORS src/components/calendar/EventDetailsModal.vue:101
 #. TRANSLATORS src/views/BookingOverview.vue:218
 msgid "This booking is part of a recurring series. What would you like to cancel?"
-msgstr ""
+msgstr "Questa prenotazione fa parte di una serie ricorrente. Cosa vuoi annullare?"
 
 #. TRANSLATORS src/components/calendar/EventDetailsModal.vue:102
 #. TRANSLATORS src/views/BookingOverview.vue:221
 msgid "The booker will be notified by email."
-msgstr ""
+msgstr "Chi ha effettuato la prenotazione riceverà una notifica via email."
 
 #. TRANSLATORS src/components/calendar/EventDetailsModal.vue:105
 #. TRANSLATORS src/views/BookingOverview.vue:224
 msgid "Are you sure you want to cancel this booking? The booker will be notified by email."
-msgstr ""
+msgstr "Vuoi davvero annullare questa prenotazione? Chi ha effettuato la prenotazione riceverà una notifica via email."
 
 #. TRANSLATORS Button in the cancel dialog: keep the booking, do not cancel it (src/components/calendar/EventDetailsModal.vue:109)
 #. TRANSLATORS src/views/BookingOverview.vue:229
 msgid "Keep"
-msgstr ""
+msgstr "Mantieni"
 
 #. TRANSLATORS Choice in the cancel dialog: cancel only this date of a recurring booking (src/components/calendar/EventDetailsModal.vue:113)
 #. TRANSLATORS src/views/BookingOverview.vue:232
 msgid "This occurrence"
-msgstr ""
+msgstr "Questa occorrenza"
 
 #. TRANSLATORS Choice in the cancel dialog: cancel all dates of a recurring booking (src/components/calendar/EventDetailsModal.vue:117)
 #. TRANSLATORS src/views/BookingOverview.vue:235
 msgid "Entire series"
-msgstr ""
+msgstr "Intera serie"
 
 #. TRANSLATORS Calendar button that jumps to today, and booking filter
 #. TRANSLATORS src/components/calendar/ResourceCalendar.vue:16
 #. TRANSLATORS src/views/BookingOverview.vue:7
 msgid "Today"
-msgstr ""
+msgstr "Oggi"
 
 #. TRANSLATORS Calendar view button: show one day
 #. TRANSLATORS src/components/calendar/ResourceCalendar.vue:23
 msgid "Day"
-msgstr ""
+msgstr "Giorno"
 
 #. TRANSLATORS Calendar view button: show one week
 #. TRANSLATORS src/components/calendar/ResourceCalendar.vue:28
 msgid "Week"
-msgstr ""
+msgstr "Settimana"
 
 #. TRANSLATORS Calendar view button: show one month
 #. TRANSLATORS src/components/calendar/ResourceCalendar.vue:33
 msgid "Month"
-msgstr ""
+msgstr "Mese"
 
 #. TRANSLATORS Confirmation message after dragging a booking to another time
 msgid "Booking rescheduled"
-msgstr ""
+msgstr "Prenotazione spostata"
 
 msgid "Failed to reschedule booking"
-msgstr ""
+msgstr "Impossibile spostare la prenotazione"
 
 #. TRANSLATORS Confirmation message
 msgid "Booking updated"
-msgstr ""
+msgstr "Prenotazione aggiornata"
 
 msgid "Failed to update booking"
-msgstr ""
+msgstr "Impossibile aggiornare la prenotazione"
 
 #. TRANSLATORS Booking filter: all statuses or all dates
 msgid "All"
-msgstr ""
+msgstr "Tutte"
 
 #. TRANSLATORS Booking filter
 msgid "Upcoming"
-msgstr ""
+msgstr "Prossime"
 
 #. TRANSLATORS Booking filter
 #. TRANSLATORS src/views/BookingOverview.vue:15
 msgid "This week"
-msgstr ""
+msgstr "Questa settimana"
 
 #. TRANSLATORS Booking filter
 msgid "This month"
-msgstr ""
+msgstr "Questo mese"
 
 #. TRANSLATORS Booking filter
 msgid "Past"
-msgstr ""
+msgstr "Passate"
 
 #. TRANSLATORS Empty state
 msgid "No pending bookings"
-msgstr ""
+msgstr "Nessuna prenotazione in attesa"
 
 #. TRANSLATORS Empty state
 msgid "No accepted bookings"
-msgstr ""
+msgstr "Nessuna prenotazione accettata"
 
 #. TRANSLATORS Empty state
 msgid "No declined bookings"
-msgstr ""
+msgstr "Nessuna prenotazione rifiutata"
 
 #. TRANSLATORS Empty state
 msgid "No bookings"
-msgstr ""
+msgstr "Nessuna prenotazione"
 
 msgid "All booking requests have been processed"
-msgstr ""
+msgstr "Tutte le richieste di prenotazione sono state elaborate"
 
 msgid "No events found for the selected filters"
-msgstr ""
+msgstr "Nessun evento trovato per i filtri selezionati"
 
 msgid "Failed to load bookings"
-msgstr ""
+msgstr "Impossibile caricare le prenotazioni"
 
 #. TRANSLATORS Relative date shown instead of a date
 msgid "Tomorrow"
-msgstr ""
+msgstr "Domani"
 
 #. TRANSLATORS Booking status: the request has not been answered yet
 msgid "Needs action"
-msgstr ""
+msgstr "Azione richiesta"
 
 #. TRANSLATORS Tooltip of an icon button; also read by screen readers (src/views/BookingOverview.vue:66)
 msgid "List view"
-msgstr ""
+msgstr "Vista elenco"
 
 #. TRANSLATORS Tooltip of an icon button; also read by screen readers (src/views/BookingOverview.vue:73)
 msgid "Calendar view"
-msgstr ""
+msgstr "Vista calendario"
 
 #. TRANSLATORS Column header: the booking title (src/views/BookingOverview.vue:111)
 #. TRANSLATORS src/views/PersonalSettings.vue:74
 msgid "Event"
-msgstr ""
+msgstr "Evento"
 
 #. TRANSLATORS Column header and heading (src/views/BookingOverview.vue:120)
 #. TRANSLATORS src/views/PersonalSettings.vue:30
 #. TRANSLATORS src/views/RoomEditor.vue:73
 msgid "Location"
-msgstr ""
+msgstr "Luogo"
 
 #. TRANSLATORS Column header: date and time of the booking (src/views/BookingOverview.vue:125)
 #. TRANSLATORS src/views/PersonalSettings.vue:75
 msgid "When"
-msgstr ""
+msgstr "Quando"
 
 #. TRANSLATORS Column header: the person who booked (src/views/BookingOverview.vue:130)
 msgid "Organizer"
-msgstr ""
+msgstr "Organizzatore"
 
 #. TRANSLATORS Column header (src/views/BookingOverview.vue:135)
 #. TRANSLATORS src/views/RoomList.vue:141
 msgid "Status"
-msgstr ""
+msgstr "Stato"
 
 #. TRANSLATORS Column header above the action buttons (src/views/BookingOverview.vue:139)
 #. TRANSLATORS src/views/RoomList.vue:142
 msgid "Actions"
-msgstr ""
+msgstr "Azioni"
 
 #. TRANSLATORS Role heading: groups that can see the room
 msgid "Viewers"
-msgstr ""
+msgstr "Visualizzatori"
 
 msgid "Groups that can see the room in their calendar, but cannot book."
-msgstr ""
+msgstr "Gruppi che possono vedere la sala nel proprio calendario, ma non possono prenotarla."
 
 #. TRANSLATORS Empty state of the Viewers role
 msgid "No viewers configured"
-msgstr ""
+msgstr "Nessun visualizzatore configurato"
 
 #. TRANSLATORS Role heading: groups that can book the room
 msgid "Bookers"
-msgstr ""
+msgstr "Prenotatori"
 
 msgid "Groups that can see and book the room. Bookings follow the auto-accept or approval workflow."
-msgstr ""
+msgstr "Gruppi che possono vedere e prenotare la sala. Le prenotazioni seguono il flusso di accettazione automatica o di approvazione."
 
 #. TRANSLATORS Empty state of the Bookers role
 msgid "No bookers configured"
-msgstr ""
+msgstr "Nessun prenotatore configurato"
 
 #. TRANSLATORS Role heading: groups that manage the room
 msgid "Managers"
-msgstr ""
+msgstr "Gestori"
 
 msgid "Groups that can see, book, and manage the room. Members receive approval requests and can accept/decline bookings."
-msgstr ""
+msgstr "Gruppi che possono vedere, prenotare e gestire la sala. I membri ricevono le richieste di approvazione e possono accettare/rifiutare le prenotazioni."
 
 #. TRANSLATORS Empty state of the Managers role
 msgid "No managers configured"
-msgstr ""
+msgstr "Nessun gestore configurato"
 
 msgid "Failed to load permissions"
-msgstr ""
+msgstr "Impossibile caricare i permessi"
 
 #. TRANSLATORS Confirmation message
 #. TRANSLATORS src/views/PermissionEditor.vue:93
 msgid "Permissions saved"
-msgstr ""
+msgstr "Permessi salvati"
 
 msgid "Failed to save permissions"
-msgstr ""
+msgstr "Impossibile salvare i permessi"
 
 #. TRANSLATORS Heading; {name} is the name of a room or room group (src/views/PermissionEditor.vue:11)
 msgid "Permissions: {name}"
-msgstr ""
+msgstr "Permessi: {name}"
 
 #. TRANSLATORS src/views/PermissionEditor.vue:15
 msgid "These permissions apply to all rooms in this group. Individual rooms can have additional permissions on top of these."
-msgstr ""
+msgstr "Questi permessi si applicano a tutte le sale di questo gruppo. Le singole sale possono avere permessi aggiuntivi oltre a questi."
 
 #. TRANSLATORS src/views/PermissionEditor.vue:19
 msgid "This room inherits permissions from its group (shown as \"inherited\" below). You can add room-specific permissions that will be merged with the inherited ones."
-msgstr ""
+msgstr "Questa sala eredita i permessi dal proprio gruppo (indicati come \"ereditato\" qui sotto). Puoi aggiungere permessi specifici per la sala, che verranno uniti a quelli ereditati."
 
 #. TRANSLATORS Label above the permissions that come from the room group (src/views/PermissionEditor.vue:34)
 msgid "Inherited from group"
-msgstr ""
+msgstr "Ereditati dal gruppo"
 
 #. TRANSLATORS Badge next to a permission that comes from the room group; keep it short (src/views/PermissionEditor.vue:41)
 msgid "inherited"
-msgstr ""
+msgstr "ereditato"
 
 #. TRANSLATORS Placeholder of the search field for Nextcloud groups (src/views/PermissionEditor.vue:67)
 msgid "Search groups …"
-msgstr ""
+msgstr "Cerca gruppi …"
 
 #. TRANSLATORS Button (src/views/PermissionEditor.vue:87)
 msgid "Save permissions"
-msgstr ""
+msgstr "Salva permessi"
 
 #. TRANSLATORS Tab label; keep it short
 msgid "My rooms"
-msgstr ""
+msgstr "Le mie sale"
 
 #. TRANSLATORS Tab label; {count} is the number of open booking requests
 msgid "Approvals ({count})"
-msgstr ""
+msgstr "Approvazioni ({count})"
 
 #. TRANSLATORS Tab label; keep it short
 msgid "Approvals"
-msgstr ""
+msgstr "Approvazioni"
 
 #. TRANSLATORS Role label: the user is a Nextcloud administrator (a person); keep it short
 msgid "Administrator"
-msgstr ""
+msgstr "Amministratore"
 
 #. TRANSLATORS Role badge: the user manages the room; keep it short
 msgid "Manager"
-msgstr ""
+msgstr "Gestore"
 
 #. TRANSLATORS Role badge: the user can book the room; keep it short
 msgid "Booker"
-msgstr ""
+msgstr "Prenotatore"
 
 #. TRANSLATORS Role badge: the user can only see the room; keep it short
 msgid "Viewer"
-msgstr ""
+msgstr "Visualizzatore"
 
 msgid "Failed to load approvals"
-msgstr ""
+msgstr "Impossibile caricare le approvazioni"
 
 #. TRANSLATORS Empty state heading (src/views/PersonalSettings.vue:16)
 msgid "No rooms"
-msgstr ""
+msgstr "Nessuna sala"
 
 #. TRANSLATORS src/views/PersonalSettings.vue:17
 msgid "You do not have access to any rooms yet. Ask your administrator to grant you access."
-msgstr ""
+msgstr "Non hai ancora accesso a nessuna sala. Chiedi al tuo amministratore di concederti l'accesso."
 
 #. TRANSLATORS Column header: room type (src/views/PersonalSettings.vue:28)
 #. TRANSLATORS src/views/RoomList.vue:119
 msgid "Type"
-msgstr ""
+msgstr "Tipo"
 
 #. TRANSLATORS Column header and field label: who to ask about the room (src/views/PersonalSettings.vue:32)
 msgid "Responsible contact"
-msgstr ""
+msgstr "Referente"
 
 #. TRANSLATORS Column header: the user's role for the room (src/views/PersonalSettings.vue:34)
 msgid "Role"
-msgstr ""
+msgstr "Ruolo"
 
 #. TRANSLATORS Empty state heading (src/views/PersonalSettings.vue:63)
 msgid "No pending approvals"
-msgstr ""
+msgstr "Nessuna approvazione in attesa"
 
 #. TRANSLATORS src/views/PersonalSettings.vue:64
 msgid "All booking requests have been processed."
-msgstr ""
+msgstr "Tutte le richieste di prenotazione sono state elaborate."
 
 #. TRANSLATORS Column header: the person who requested the booking (src/views/PersonalSettings.vue:77)
 msgid "Requested by"
-msgstr ""
+msgstr "Richiesta da"
 
 #. TRANSLATORS Option in the room group picker: the room belongs to no group
 msgid "No group"
-msgstr ""
+msgstr "Nessun gruppo"
 
 #. TRANSLATORS Result of checking an Exchange room address
 msgid "Resource found"
-msgstr ""
+msgstr "Risorsa trovata"
 
 #. TRANSLATORS Result of checking an Exchange room address
 msgid "Resource not found"
-msgstr ""
+msgstr "Risorsa non trovata"
 
 msgid "Failed to queue sync"
-msgstr ""
+msgstr "Impossibile mettere in coda la sincronizzazione"
 
 #. TRANSLATORS Error; the feed is the room's calendar feed link
 msgid "Failed to update feed"
-msgstr ""
+msgstr "Impossibile aggiornare il feed"
 
 #. TRANSLATORS Error; the feed is the room's calendar feed link
 msgid "Failed to regenerate feed"
-msgstr ""
+msgstr "Impossibile rigenerare il feed"
 
 msgid "Could not copy to clipboard"
-msgstr ""
+msgstr "Impossibile copiare negli appunti"
 
 #. TRANSLATORS Error under the email field
 msgid "Invalid email address"
-msgstr ""
+msgstr "Indirizzo email non valido"
 
 msgid "Capacity cannot be negative"
-msgstr ""
+msgstr "La capienza non può essere negativa"
 
 msgid "Port must be between 1 and 65535"
-msgstr ""
+msgstr "La porta deve essere compresa tra 1 e 65535"
 
 #. TRANSLATORS Heading (src/views/RoomEditor.vue:13)
 #. TRANSLATORS src/views/RoomList.vue:25
 msgid "New room"
-msgstr ""
+msgstr "Nuova sala"
 
 #. TRANSLATORS Heading (src/views/RoomEditor.vue:15)
 msgid "Edit room"
-msgstr ""
+msgstr "Modifica sala"
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:26)
 msgid "Room name"
-msgstr ""
+msgstr "Nome della sala"
 
 #. TRANSLATORS src/views/RoomEditor.vue:29
 msgid "e.g. Meeting Room 1"
-msgstr ""
+msgstr "es. Sala riunioni 1"
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:37)
 msgid "Room number"
-msgstr ""
+msgstr "Numero della sala"
 
 #. TRANSLATORS Placeholder: example room number; keep the format, translate floor and room (src/views/RoomEditor.vue:41)
 msgid "e.g. 2.17 (floor.room)"
-msgstr ""
+msgstr "es. 2.17 (piano.sala)"
 
 #. TRANSLATORS Placeholder of the capacity field (src/views/RoomEditor.vue:51)
 msgid "Number of seats"
-msgstr ""
+msgstr "Numero di posti"
 
 #. TRANSLATORS Field label: the floor of the building (src/views/RoomEditor.vue:56)
 msgid "Floor"
-msgstr ""
+msgstr "Piano"
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:63)
 msgid "Room type"
-msgstr ""
+msgstr "Tipo di sala"
 
 #. TRANSLATORS Placeholder: example building name; may be replaced by a local example (src/views/RoomEditor.vue:80)
 msgid "e.g. Building A"
-msgstr ""
+msgstr "es. Edificio A"
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:84)
 msgid "Street and number"
-msgstr ""
+msgstr "Via e numero civico"
 
 #. TRANSLATORS Placeholder: example street address; may be replaced by a local example (src/views/RoomEditor.vue:88)
 msgid "e.g. Heidelberglaan 8"
-msgstr ""
+msgstr "es. Via Garibaldi 8"
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:92)
 msgid "Postal code"
-msgstr ""
+msgstr "Codice postale"
 
 #. TRANSLATORS Placeholder: example postal code; may be replaced by a local example (src/views/RoomEditor.vue:96)
 msgid "e.g. 3584 CS"
-msgstr ""
+msgstr "es. 20121"
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:100)
 msgid "City"
-msgstr ""
+msgstr "Città"
 
 #. TRANSLATORS Placeholder: example city; may be replaced by a local example (src/views/RoomEditor.vue:104)
 msgid "e.g. Utrecht"
-msgstr ""
+msgstr "es. Milano"
 
 #. TRANSLATORS Placeholder (src/views/RoomEditor.vue:113)
 msgid "Optional room description"
-msgstr ""
+msgstr "Descrizione facoltativa della sala"
 
 #. TRANSLATORS src/views/RoomEditor.vue:118
 msgid "Responsible contact (visible to viewers)"
-msgstr ""
+msgstr "Referente (visibile ai visualizzatori)"
 
 #. TRANSLATORS Placeholder of the responsible contact field; {email} is an example email address (src/views/RoomEditor.vue:122)
 msgid "e.g. {email} or 'Ask building manager'"
-msgstr ""
+msgstr "es. {email} o \"Chiedi al responsabile dell'edificio\""
 
 #. TRANSLATORS src/views/RoomEditor.vue:144
 msgid "Auto-accept bookings (no manual approval required)"
-msgstr ""
+msgstr "Accetta automaticamente le prenotazioni (non è richiesta l'approvazione manuale)"
 
 #. TRANSLATORS src/views/RoomEditor.vue:150
 msgid "Room is active and bookable"
-msgstr ""
+msgstr "La sala è attiva e prenotabile"
 
 #. TRANSLATORS Toggle button (src/views/RoomEditor.vue:158)
 msgid "Hide email settings"
-msgstr ""
+msgstr "Nascondi impostazioni email"
 
 #. TRANSLATORS Toggle button that shows the email address field (src/views/RoomEditor.vue:160)
 msgid "Custom email address"
-msgstr ""
+msgstr "Indirizzo email personalizzato"
 
 #. TRANSLATORS CalDAV is a calendar protocol; keep the name (src/views/RoomEditor.vue:165)
 msgid "A unique email is auto-generated for CalDAV scheduling. Only change this if you need a specific address."
-msgstr ""
+msgstr "Per la pianificazione CalDAV viene generato automaticamente un indirizzo email univoco. Modificalo solo se ti serve un indirizzo specifico."
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:168)
 msgid "Email address"
-msgstr ""
+msgstr "Indirizzo email"
 
 #. TRANSLATORS src/views/RoomEditor.vue:171
 msgid "Leave empty for auto-generated address"
-msgstr ""
+msgstr "Lascia vuoto per usare un indirizzo generato automaticamente"
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:181)
 msgid "Room group"
-msgstr ""
+msgstr "Gruppo di sale"
 
 #. TRANSLATORS Section heading: when the room can be booked (src/views/RoomEditor.vue:193)
 msgid "Availability"
-msgstr ""
+msgstr "Disponibilità"
 
 #. TRANSLATORS src/views/RoomEditor.vue:195
 msgid "Restrict when this room can be booked. Bookings outside these hours will be automatically declined."
-msgstr ""
+msgstr "Limita quando questa sala può essere prenotata. Le prenotazioni al di fuori di questi orari verranno rifiutate automaticamente."
 
 #. TRANSLATORS Switch label (src/views/RoomEditor.vue:203)
 msgid "Restrict booking hours"
-msgstr ""
+msgstr "Limita gli orari di prenotazione"
 
 #. TRANSLATORS Heading of an availability rule; {number} is its position, 1, 2, 3 (src/views/RoomEditor.vue:213)
 msgid "Rule {number}"
-msgstr ""
+msgstr "Regola {number}"
 
 #. TRANSLATORS Field label: weekdays a rule applies to (src/views/RoomEditor.vue:225)
 msgid "Days"
-msgstr ""
+msgstr "Giorni"
 
 #. TRANSLATORS Field label: start time of an availability rule (src/views/RoomEditor.vue:240)
 msgid "From"
-msgstr ""
+msgstr "Dalle"
 
 #. TRANSLATORS Field label: end time of an availability rule (src/views/RoomEditor.vue:245)
 msgid "To"
-msgstr ""
+msgstr "Alle"
 
 #. TRANSLATORS Button that adds an availability rule (src/views/RoomEditor.vue:254)
 msgid "+ Add rule"
-msgstr ""
+msgstr "+ Aggiungi regola"
 
 #. TRANSLATORS Label before buttons with ready-made availability rules (src/views/RoomEditor.vue:260)
 msgid "Presets:"
-msgstr ""
+msgstr "Preimpostazioni:"
 
 #. TRANSLATORS Preset button: Monday to Friday, 08:00 to 18:00 (src/views/RoomEditor.vue:263)
 msgid "Weekdays 08-18"
-msgstr ""
+msgstr "Lun-Ven 08-18"
 
 #. TRANSLATORS Preset button: Monday to Friday, 09:00 to 17:00 (src/views/RoomEditor.vue:267)
 msgid "Weekdays 09-17"
-msgstr ""
+msgstr "Lun-Ven 09-17"
 
 #. TRANSLATORS Field label: how many days ahead the room can be booked (src/views/RoomEditor.vue:274)
 msgid "Maximum booking horizon"
-msgstr ""
+msgstr "Orizzonte di prenotazione massimo"
 
 #. TRANSLATORS src/views/RoomEditor.vue:276
 msgid "Limit how far in advance bookings can be made. Recurring events that extend beyond this limit will be declined. Set to 0 for no limit."
-msgstr ""
+msgstr "Limita con quanto anticipo si possono effettuare le prenotazioni. Gli eventi ricorrenti che si estendono oltre questo limite verranno rifiutati. Imposta 0 per non avere limiti."
 
 #. TRANSLATORS Unit after the number field of the booking horizon (src/views/RoomEditor.vue:285)
 msgid "days"
-msgstr ""
+msgstr "giorni"
 
 #. TRANSLATORS Section heading; SMTP is the protocol for sending mail (src/views/RoomEditor.vue:292)
 msgid "SMTP configuration"
-msgstr ""
+msgstr "Configurazione SMTP"
 
 #. TRANSLATORS SMTP is the protocol for sending mail; keep the abbreviation (src/views/RoomEditor.vue:295)
 msgid "Optional: configure a dedicated SMTP server for this room. If empty, the global Nextcloud mail configuration is used."
-msgstr ""
+msgstr "Facoltativo: configura un server SMTP dedicato per questa sala. Se vuoto, viene usata la configurazione email globale di Nextcloud."
 
 #. TRANSLATORS Field label: the name of the mail server (src/views/RoomEditor.vue:300)
 msgid "SMTP host"
-msgstr ""
+msgstr "Host SMTP"
 
 #. TRANSLATORS Field label: the port number of the mail server (src/views/RoomEditor.vue:307)
 msgid "SMTP port"
-msgstr ""
+msgstr "Porta SMTP"
 
 #. TRANSLATORS Field label: login name for the mail server (src/views/RoomEditor.vue:318)
 msgid "Username"
-msgstr ""
+msgstr "Nome utente"
 
 #. TRANSLATORS Placeholder of the mail server login name field (src/views/RoomEditor.vue:322)
 msgid "SMTP username"
-msgstr ""
+msgstr "Nome utente SMTP"
 
 #. TRANSLATORS Field label (src/views/RoomEditor.vue:326)
 msgid "Password"
-msgstr ""
+msgstr "Password"
 
 #. TRANSLATORS src/views/RoomEditor.vue:329
 msgid "Leave empty to keep current"
-msgstr ""
+msgstr "Lascia vuoto per mantenere quella attuale"
 
 #. TRANSLATORS Field label: connection encryption, followed by the options None, TLS and SSL (src/views/RoomEditor.vue:334)
 msgid "Encryption"
-msgstr ""
+msgstr "Cifratura"
 
 #. TRANSLATORS Encryption option: no encryption (src/views/RoomEditor.vue:356)
 msgid "None"
-msgstr ""
+msgstr "Nessuna"
 
 #. TRANSLATORS Section heading. A feed is a link that calendar apps subscribe to (src/views/RoomEditor.vue:364)
 msgid "External calendar feed"
-msgstr ""
+msgstr "Feed esterno del calendario"
 
 #. TRANSLATORS iCal is a calendar file format; keep the name. The app names are product names (src/views/RoomEditor.vue:367)
 msgid "Publish this room's bookings as an iCal feed that external calendar apps (Nextcloud Calendar, Outlook, Apple Calendar) and signage displays can subscribe to — no login required."
-msgstr ""
+msgstr "Pubblica le prenotazioni di questa sala come feed iCal a cui possono iscriversi le app di calendario esterne (Calendario di Nextcloud, Outlook, Calendario di Apple) e i display di segnaletica digitale — senza bisogno di accedere."
 
 #. TRANSLATORS Switch label (src/views/RoomEditor.vue:376)
 msgid "Enable external feed"
-msgstr ""
+msgstr "Abilita feed esterno"
 
 #. TRANSLATORS src/views/RoomEditor.vue:381
 msgid "Anyone with this URL can see the titles and organizers of all bookings for this room. Only share it with people or systems you trust. If a URL leaks, regenerate it below."
-msgstr ""
+msgstr "Chiunque abbia questo URL può vedere i titoli e gli organizzatori di tutte le prenotazioni di questa sala. Condividilo solo con persone o sistemi di cui ti fidi. Se un URL viene diffuso, rigeneralo qui sotto."
 
 #. TRANSLATORS Field label: the link to the calendar feed (src/views/RoomEditor.vue:386)
 #. TRANSLATORS src/views/RoomEditor.vue:391
 msgid "Feed URL"
-msgstr ""
+msgstr "URL del feed"
 
 #. TRANSLATORS Button: create a new feed link, the old one stops working (src/views/RoomEditor.vue:406)
 msgid "Regenerate URL"
-msgstr ""
+msgstr "Rigenera URL"
 
 #. TRANSLATORS src/views/RoomEditor.vue:409
 msgid "Regenerating creates a new URL and immediately breaks any existing subscriptions."
-msgstr ""
+msgstr "La rigenerazione crea un nuovo URL e interrompe immediatamente tutte le iscrizioni esistenti."
 
 #. TRANSLATORS Section heading; Exchange is Microsoft Exchange (src/views/RoomEditor.vue:420)
 msgid "Exchange calendar sync"
-msgstr ""
+msgstr "Sincronizzazione del calendario Exchange"
 
 #. TRANSLATORS Microsoft 365 Exchange is a product name (src/views/RoomEditor.vue:423)
 msgid "Map this room to a Microsoft 365 Exchange room resource. Bookings will be synced bidirectionally."
-msgstr ""
+msgstr "Associa questa sala a una risorsa sala di Microsoft 365 Exchange. Le prenotazioni verranno sincronizzate in modo bidirezionale."
 
 #. TRANSLATORS Field label: email address of the room mailbox in Microsoft Exchange (src/views/RoomEditor.vue:429)
 msgid "Exchange resource email"
-msgstr ""
+msgstr "Email della risorsa Exchange"
 
 #. TRANSLATORS Button text while the address is checked (src/views/RoomEditor.vue:446)
 msgid "Validating …"
-msgstr ""
+msgstr "Convalida in corso …"
 
 #. TRANSLATORS Button: check the address (verb) (src/views/RoomEditor.vue:448)
 msgid "Validate"
-msgstr ""
+msgstr "Convalida"
 
 #. TRANSLATORS src/views/RoomEditor.vue:461
 msgid "Enable sync for this room"
-msgstr ""
+msgstr "Abilita la sincronizzazione per questa sala"
 
 #. TRANSLATORS Status; Exchange is Microsoft Exchange (src/views/RoomEditor.vue:471)
 msgid "Exchange sync queued …"
-msgstr ""
+msgstr "Sincronizzazione con Exchange in coda …"
 
 #. TRANSLATORS Status; Exchange is Microsoft Exchange (src/views/RoomEditor.vue:473)
 msgid "Syncing Exchange calendar …"
-msgstr ""
+msgstr "Sincronizzazione del calendario Exchange in corso …"
 
 #. TRANSLATORS Label followed by an error message (src/views/RoomEditor.vue:478)
 msgid "Initial sync failed:"
-msgstr ""
+msgstr "Sincronizzazione iniziale non riuscita:"
 
 #. TRANSLATORS Button (src/views/RoomEditor.vue:481)
 msgid "Retry"
-msgstr ""
+msgstr "Riprova"
 
 #. TRANSLATORS Status; Exchange is Microsoft Exchange (src/views/RoomEditor.vue:487)
 msgid "Exchange calendar synced successfully"
-msgstr ""
+msgstr "Calendario Exchange sincronizzato correttamente"
 
 #. TRANSLATORS Label followed by a date and time (src/views/RoomEditor.vue:492)
 msgid "Last synced:"
-msgstr ""
+msgstr "Ultima sincronizzazione:"
 
 #. TRANSLATORS Label followed by an error message (src/views/RoomEditor.vue:497)
 msgid "Last error:"
-msgstr ""
+msgstr "Ultimo errore:"
 
 #. TRANSLATORS Button (src/views/RoomEditor.vue:507)
 msgid "Create room"
-msgstr ""
+msgstr "Crea sala"
 
 #. TRANSLATORS Button (src/views/RoomEditor.vue:509)
 #. TRANSLATORS Button (src/views/RoomGroupEditor.vue:47)
 msgid "Save changes"
-msgstr ""
+msgstr "Salva modifiche"
 
 #. TRANSLATORS Button (src/views/RoomEditor.vue:519)
 #. TRANSLATORS src/views/RoomGroupEditor.vue:56
 msgid "Manage permissions"
-msgstr ""
+msgstr "Gestisci permessi"
 
 #. TRANSLATORS Button and dialog title (src/views/RoomEditor.vue:526)
 #. TRANSLATORS src/views/RoomEditor.vue:533
 msgid "Delete room"
-msgstr ""
+msgstr "Elimina sala"
 
 #. TRANSLATORS src/views/RoomEditor.vue:535
 msgid "Are you sure you want to delete this room? This action cannot be undone."
-msgstr ""
+msgstr "Vuoi davvero eliminare questa sala? Questa azione non può essere annullata."
 
 #. TRANSLATORS Heading (src/views/RoomGroupEditor.vue:13)
 msgid "New room group"
-msgstr ""
+msgstr "Nuovo gruppo di sale"
 
 #. TRANSLATORS Heading (src/views/RoomGroupEditor.vue:15)
 msgid "Edit room group"
-msgstr ""
+msgstr "Modifica gruppo di sale"
 
 #. TRANSLATORS Field label: name of the room group (src/views/RoomGroupEditor.vue:25)
 msgid "Group name"
-msgstr ""
+msgstr "Nome del gruppo"
 
 #. TRANSLATORS Placeholder: example room group name; may be replaced by a local example (src/views/RoomGroupEditor.vue:28)
 msgid "e.g. Floor 3"
-msgstr ""
+msgstr "es. Piano 3"
 
 #. TRANSLATORS Button: create a room group (src/views/RoomGroupEditor.vue:45)
 msgid "Create group"
-msgstr ""
+msgstr "Crea gruppo"
 
 #. TRANSLATORS Button: delete a room group (src/views/RoomGroupEditor.vue:63)
 msgid "Delete group"
-msgstr ""
+msgstr "Elimina gruppo"
 
 #. TRANSLATORS Dialog title (src/views/RoomGroupEditor.vue:71)
 msgid "Delete room group"
-msgstr ""
+msgstr "Elimina gruppo di sale"
 
 #. TRANSLATORS src/views/RoomGroupEditor.vue:73
 msgid "Are you sure you want to delete this room group? Rooms in this group will become ungrouped. This only works if no rooms are assigned."
-msgstr ""
+msgstr "Vuoi davvero eliminare questo gruppo di sale? Le sale di questo gruppo rimarranno senza gruppo. Funziona solo se non ci sono sale assegnate."
 
 #. TRANSLATORS Placeholder of the room search field (src/views/RoomList.vue:9)
 msgid "Search rooms …"
-msgstr ""
+msgstr "Cerca sale …"
 
 #. TRANSLATORS Button: create a room group (src/views/RoomList.vue:19)
 msgid "New group"
-msgstr ""
+msgstr "Nuovo gruppo"
 
 #. TRANSLATORS Empty state heading (src/views/RoomList.vue:33)
 msgid "No rooms configured"
-msgstr ""
+msgstr "Nessuna sala configurata"
 
 #. TRANSLATORS src/views/RoomList.vue:34
 msgid "Create your first room to get started"
-msgstr ""
+msgstr "Crea la tua prima sala per iniziare"
 
 #. TRANSLATORS Empty state heading after a search (src/views/RoomList.vue:52)
 msgid "No matching rooms"
-msgstr ""
+msgstr "Nessuna sala corrispondente"
 
 #. TRANSLATORS src/views/RoomList.vue:53
 msgid "Try a different search query"
-msgstr ""
+msgstr "Prova una ricerca diversa"
 
 #. TRANSLATORS Accessible name of the actions menu button; {name} is a room group name; read by screen readers (src/views/RoomList.vue:74)
 msgid "Actions for group {name}"
-msgstr ""
+msgstr "Azioni per il gruppo {name}"
 
 #. TRANSLATORS Menu item (src/views/RoomList.vue:80)
 msgid "Edit group"
-msgstr ""
+msgstr "Modifica gruppo"
 
 #. TRANSLATORS Column heading in the room list: the room number, abbreviated (src/views/RoomList.vue:112)
 msgid "Room nr."
-msgstr ""
+msgstr "N. sala"
 
 #. TRANSLATORS Column header (src/views/RoomList.vue:127)
 msgid "Address"
-msgstr ""
+msgstr "Indirizzo"
 
 #. TRANSLATORS Column header: bookings are accepted without approval (src/views/RoomList.vue:140)
 msgid "Auto-accept"
-msgstr ""
+msgstr "Accettazione automatica"
 
 #. TRANSLATORS Value in the Auto-accept column (src/views/RoomList.vue:164)
 msgid "Yes"
-msgstr ""
+msgstr "Sì"
 
 #. TRANSLATORS Value in the Auto-accept column (src/views/RoomList.vue:166)
 msgid "No"
-msgstr ""
+msgstr "No"
 
 #. TRANSLATORS Room status badge (src/views/RoomList.vue:174)
 msgid "Active"
-msgstr ""
+msgstr "Attiva"
 
 #. TRANSLATORS Room status badge (src/views/RoomList.vue:176)
 msgid "Inactive"
-msgstr ""
+msgstr "Inattiva"
 
 #. TRANSLATORS Accessible name of the actions menu button; {name} is a room name; read by screen readers (src/views/RoomList.vue:182)
 #. TRANSLATORS src/views/RoomList.vue:317
 msgid "Actions for room {name}"
-msgstr ""
+msgstr "Azioni per la sala {name}"
 
 #. TRANSLATORS Menu item (verb) (src/views/RoomList.vue:188)
 msgid "Edit"
-msgstr ""
+msgstr "Modifica"
 
 #. TRANSLATORS src/views/RoomList.vue:209
 msgid "No rooms in this group"
-msgstr ""
+msgstr "Nessuna sala in questo gruppo"
 
 #. TRANSLATORS Heading above rooms that belong to no room group (src/views/RoomList.vue:220)
 msgid "Ungrouped rooms"
-msgstr ""
+msgstr "Sale senza gruppo"
 
 #. TRANSLATORS {calendarPermission} and {userPermission} are Microsoft permission names such as 'Calendars.ReadWrite'; Azure AD is a product name (src/App.vue:473)
 msgid "Connect RoomVox to Microsoft 365 Exchange to sync room calendars. Requires an Azure AD app registration with {calendarPermission} and {userPermission} application permissions."
-msgstr ""
+msgstr "Collega RoomVox a Microsoft 365 Exchange per sincronizzare i calendari delle sale. Richiede una registrazione dell'app in Azure AD con i permessi dell'applicazione {calendarPermission} e {userPermission}."
 
 #. TRANSLATORS {email} is an email address; Nextcloud Enterprise is a product name
 msgid "Nextcloud Enterprise subscription detected on this instance. RoomVox subscriptions are sold through Nextcloud — contact your Nextcloud account manager or {email}."
-msgstr ""
+msgstr "Rilevato un abbonamento Nextcloud Enterprise su questa istanza. Gli abbonamenti a RoomVox sono venduti tramite Nextcloud — contatta il tuo account manager di Nextcloud o {email}."
 
 #. TRANSLATORS %n is the number of Nextcloud accounts (always 100 or more); {email} is an email address
 msgid "RoomVox is running for %n account here and keeps working in full without a subscription. If your organization gets value from it, a subscription is much appreciated — it funds the maintenance. Sold through Nextcloud: contact your account manager or {email}."
 msgid_plural "RoomVox is running for %n accounts here and keeps working in full without a subscription. If your organization gets value from it, a subscription is much appreciated — it funds the maintenance. Sold through Nextcloud: contact your account manager or {email}."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Qui RoomVox è in uso per %n account e continua a funzionare completamente anche senza abbonamento. Se è utile alla tua organizzazione, un abbonamento è molto apprezzato — finanzia la manutenzione. Venduto tramite Nextcloud: contatta il tuo account manager o {email}."
+msgstr[1] "Qui RoomVox è in uso per %n account e continua a funzionare completamente anche senza abbonamento. Se è utile alla tua organizzazione, un abbonamento è molto apprezzato — finanzia la manutenzione. Venduto tramite Nextcloud: contatta il tuo account manager o {email}."
