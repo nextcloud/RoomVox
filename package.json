@@ -1,6 +1,6 @@
 {
     "name": "roomvox",
-    "version": "1.6.1",
+    "version": "1.6.2",
     "description": "Nextcloud Room Booking App",
     "scripts": {
         "prebuild": "node scripts/check-l10n-sync.js",
