@@ -46,6 +46,7 @@ if (!class_exists(\Sabre\VObject\Document::class)) {
     class Document {
         private array $components = [];
         private array $properties = [];
+        private array $children = [];
 
         public function __get(string $name): mixed {
             return $this->components[$name] ?? $this->properties[$name] ?? null;
@@ -61,6 +62,20 @@ if (!class_exists(\Sabre\VObject\Document::class)) {
 
         public function __isset(string $name): bool {
             return isset($this->components[$name]) || isset($this->properties[$name]);
+        }
+
+        /**
+         * Like Sabre: every component of that name, in order. The one set
+         * as $doc->VEVENT comes first, then those added with addChild()
+         * (recurrence overrides, for instance).
+         */
+        public function select(string $name): array {
+            $first = isset($this->components[$name]) ? [$this->components[$name]] : [];
+            return array_merge($first, $this->children[$name] ?? []);
+        }
+
+        public function addChild(string $name, mixed $child): void {
+            $this->children[$name][] = $child;
         }
 
         public function serialize(): string {

@@ -21,6 +21,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - **Three JavaScript dependencies updated**, as proposed for the GitHub repository ([#54](https://github.com/nextcloud/RoomVox/pull/54), [#55](https://github.com/nextcloud/RoomVox/pull/55), [#59](https://github.com/nextcloud/RoomVox/pull/59)): DOMPurify 3.5.0, fast-xml-parser 5.12.1 and fast-uri 3.1.9. That fixes two low advisories in packages that ship in the app's JavaScript (DOMPurify, fast-xml-parser) and a moderate one in a build tool (fast-uri). The other three updates proposed there ([#50](https://github.com/nextcloud/RoomVox/pull/50), [#51](https://github.com/nextcloud/RoomVox/pull/51), [#57](https://github.com/nextcloud/RoomVox/pull/57)) were already in, with newer versions. `npm audit` on the shipped dependencies still reports 6 moderate advisories, in Nextcloud's own `@nextcloud/*` libraries and webdav; fixing those needs major upgrades of those libraries.
 
+### Fixed
+
+- **A room booked with "Show time as Free" looked free to everyone else** ([#53](https://github.com/nextcloud/RoomVox/issues/53)): an organizer who does not want a booking to fill their own calendar, such as an all-day car park booking, marks it "Show time as Free". The room's copy of the booking kept that marking, so Nextcloud Calendar and other CalDAV clients showed the room as available, while a second booking for the same time was refused with a booking conflict. A booking now always makes its room busy, whatever the organizer's own calendar shows; the organizer's event keeps its own setting. The upgrade corrects the bookings already in room calendars that have not ended yet. It changes nothing else in them and sends no emails.
+
 ## [1.6.1] - 2026-10-11 - Security fix
 
 ### Security

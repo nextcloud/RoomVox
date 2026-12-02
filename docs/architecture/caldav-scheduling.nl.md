@@ -37,7 +37,7 @@ Komt er een boekingsverzoek binnen, dan loopt de plugin een vaste reeks controle
 5. **Conflictdetectie** — overlapt de afspraak met een bestaande boeking? Zo ja: `DECLINE` met `3.0`.
 6. **PARTSTAT bepalen** — `ACCEPTED` bij een ruimte met auto-accept, anders `TENTATIVE`.
 7. **Deelnemer verrijken** — `CUTYPE=ROOM` corrigeren, `LOCATION` en `CN` zetten.
-8. **Afleveren** in de agenda van de ruimte.
+8. **Afleveren** in de agenda van de ruimte. Een boeking maakt de ruimte altijd bezet: staat de afspraak van de organisator op vrij (`TRANSP:TRANSPARENT`), dan krijgt de kopie in de ruimte `TRANSP:OPAQUE` ([#53](https://github.com/nextcloud/RoomVox/issues/53)).
 9. **Status op `1.2`** zetten.
 10. **Notificeren** — de organisator bij een acceptatie, de managers bij een tentatieve boeking die goedkeuring nodig heeft.
 

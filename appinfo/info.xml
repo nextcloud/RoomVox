@@ -68,6 +68,7 @@ No separate booking portal needed. Rooms appear directly in the calendar app you
     <repair-steps>
         <post-migration>
             <step>OCA\RoomVox\Migration\MoveBookingsToRoomCalendars</step>
+            <step>OCA\RoomVox\Migration\MarkBookingsBusy</step>
             <step>OCA\RoomVox\Migration\QueueTelemetryConsent</step>
         </post-migration>
         <install>

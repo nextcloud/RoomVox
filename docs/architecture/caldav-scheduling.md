@@ -45,7 +45,8 @@ iTIP REQUEST arrives
     │     Fix CUTYPE=ROOM (iOS sends INDIVIDUAL), set LOCATION, set CN
     │
     ├─ 8. Deliver to room calendar
-    │     CalDAVService::createBooking()
+    │     CalDAVService::deliverToRoomCalendar()
+    │     TRANSP → OPAQUE: a booking always makes the room busy (#53)
     │
     ├─ 9. Set schedule status → 1.2 (delivered)
     │
