@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Nextcloud 3.14159\n"
 "Report-Msgid-Bugs-To: translations\\@example.com\n"
-"POT-Creation-Date: 2026-12-01 13:20+0100\n"
+"POT-Creation-Date: 2026-12-02 15:49+0100\n"
 "PO-Revision-Date: 2026-12-01 15:37+0000\n"
 "Last-Translator: \"AI first translation (Claude)\" <bot-voxcloud-ai@bots.noreply.weblate.org>\n"
 "Language-Team: Russian <https://weblate.voxcloud.nl/projects/voxcloud/roomvox/ru/>\n"
@@ -114,7 +114,7 @@ msgstr "Для помещения не настроена синхронизац
 
 #. TRANSLATORS Shown instead of a booking title when the booking has none
 #. TRANSLATORS src/components/calendar/EventDetailsModal.vue:6
-#. TRANSLATORS src/views/BookingOverview.vue:144
+#. TRANSLATORS src/views/BookingOverview.vue:161
 msgid "Unnamed event"
 msgstr "Событие без названия"
 
@@ -882,7 +882,7 @@ msgstr "Действие"
 
 #. TRANSLATORS Column header or field label (src/App.vue:177)
 #. TRANSLATORS src/views/PersonalSettings.vue:26
-#. TRANSLATORS src/views/RoomList.vue:104
+#. TRANSLATORS src/views/RoomList.vue:109
 msgid "Name"
 msgstr "Название"
 
@@ -892,19 +892,19 @@ msgstr "Электронная почта"
 
 #. TRANSLATORS Column header and field label: number of seats (src/App.vue:181)
 #. TRANSLATORS src/views/PersonalSettings.vue:29
-#. TRANSLATORS src/views/RoomEditor.vue:44
-#. TRANSLATORS src/views/RoomList.vue:134
+#. TRANSLATORS src/views/RoomEditor.vue:48
+#. TRANSLATORS src/views/RoomList.vue:139
 msgid "Capacity"
 msgstr "Вместимость"
 
 #. TRANSLATORS Column header and field label (src/App.vue:183)
-#. TRANSLATORS src/views/RoomEditor.vue:76
+#. TRANSLATORS src/views/RoomEditor.vue:86
 msgid "Building"
 msgstr "Здание"
 
 #. TRANSLATORS Column header, heading and field label: equipment in a room (src/App.vue:185)
-#. TRANSLATORS src/App.vue:594
-#. TRANSLATORS src/views/RoomEditor.vue:130
+#. TRANSLATORS src/App.vue:616
+#. TRANSLATORS src/views/RoomEditor.vue:152
 msgid "Facilities"
 msgstr "Оснащение"
 
@@ -1011,7 +1011,8 @@ msgid "All rooms"
 msgstr "Все помещения"
 
 #. TRANSLATORS src/App.vue:372
-#. TRANSLATORS Accessible name of a delete button (icon only); read by screen readers (src/views/RoomEditor.vue:542)
+#. TRANSLATORS src/views/RoomEditor.vue:242
+#. TRANSLATORS Accessible name of a delete button (icon only); read by screen readers (src/views/RoomEditor.vue:587)
 #. TRANSLATORS src/views/RoomGroupEditor.vue:79
 msgid "Delete"
 msgstr "Удалить"
@@ -1025,12 +1026,12 @@ msgid "Token created. Copy it now — it will not be shown again."
 msgstr "Токен создан. Скопируйте его сейчас — он больше не будет показан."
 
 #. TRANSLATORS Button text after copying to the clipboard (src/App.vue:400)
-#. TRANSLATORS Button text after copying to the clipboard (src/views/RoomEditor.vue:396)
+#. TRANSLATORS Button text after copying to the clipboard (src/views/RoomEditor.vue:439)
 msgid "Copied"
 msgstr "Скопировано"
 
 #. TRANSLATORS Button: copy to the clipboard (verb) (src/App.vue:402)
-#. TRANSLATORS Button: copy to the clipboard (verb) (src/views/RoomEditor.vue:398)
+#. TRANSLATORS Button: copy to the clipboard (verb) (src/views/RoomEditor.vue:441)
 msgid "Copy"
 msgstr "Копировать"
 
@@ -1098,7 +1099,7 @@ msgstr "Идентификатор каталога (клиента) Azure AD"
 
 #. TRANSLATORS Placeholder text in an input field; {example} is a sample value such as 'smtp.company.com' (src/App.vue:488)
 #. TRANSLATORS src/components/SupportSettings.vue:48
-#. TRANSLATORS src/views/RoomEditor.vue:59
+#. TRANSLATORS src/views/RoomEditor.vue:67
 msgid "e.g. {example}"
 msgstr "например, {example}"
 
@@ -1157,28 +1158,38 @@ msgstr "Настройте доступные типы помещений. Ис�
 msgid "Room type name"
 msgstr "Название типа помещения"
 
-#. TRANSLATORS Field label for adding a room type (src/App.vue:579)
+#. TRANSLATORS Accessible name of the button that moves a room type or facility one place up in its list (icon only); read by screen readers (src/App.vue:568)
+#. TRANSLATORS src/App.vue:639
+msgid "Move up"
+msgstr ""
+
+#. TRANSLATORS Accessible name of the button that moves a room type or facility one place down in its list (icon only); read by screen readers (src/App.vue:579)
+#. TRANSLATORS src/App.vue:649
+msgid "Move down"
+msgstr ""
+
+#. TRANSLATORS Field label for adding a room type (src/App.vue:601)
 msgid "New room type"
 msgstr "Новый тип помещения"
 
-#. TRANSLATORS Accessible name of an add button (icon only); read by screen readers (src/App.vue:584)
-#. TRANSLATORS src/App.vue:633
+#. TRANSLATORS Accessible name of an add button (icon only); read by screen readers (src/App.vue:606)
+#. TRANSLATORS src/App.vue:675
 msgid "Add"
 msgstr "Добавить"
 
-#. TRANSLATORS src/App.vue:595
+#. TRANSLATORS src/App.vue:617
 msgid "Configure the available facilities for rooms. Facilities that are in use cannot be deleted."
 msgstr "Настройте доступное оснащение помещений. Используемые элементы оснащения удалить нельзя."
 
-#. TRANSLATORS Accessible name of the input that renames a facility; read by screen readers (src/App.vue:611)
+#. TRANSLATORS Accessible name of the input that renames a facility; read by screen readers (src/App.vue:633)
 msgid "Facility name"
 msgstr "Название элемента оснащения"
 
-#. TRANSLATORS Field label for adding a facility (src/App.vue:629)
+#. TRANSLATORS Field label for adding a facility (src/App.vue:671)
 msgid "New facility"
 msgstr "Новый элемент оснащения"
 
-#. TRANSLATORS Confirmation message (src/App.vue:645)
+#. TRANSLATORS Confirmation message (src/App.vue:687)
 msgid "Settings saved"
 msgstr "Параметры сохранены"
 
@@ -1289,7 +1300,7 @@ msgid "Subscription key"
 msgstr "Ключ подписки"
 
 #. TRANSLATORS Button text while saving (src/components/SupportSettings.vue:58)
-#. TRANSLATORS Button text while saving (src/views/PermissionEditor.vue:85)
+#. TRANSLATORS Button text while saving (src/views/PermissionEditor.vue:89)
 msgid "Saving …"
 msgstr "Сохранение …"
 
@@ -1394,7 +1405,7 @@ msgid "Failed to create booking"
 msgstr "Не удалось создать бронирование"
 
 #. TRANSLATORS src/components/calendar/CreateBookingModal.vue:2
-#. TRANSLATORS Dialog title and button (verb) (src/components/calendar/CreateBookingModal.vue:95)
+#. TRANSLATORS Dialog title and button (verb) (src/components/calendar/CreateBookingModal.vue:97)
 msgid "Create booking"
 msgstr "Создать бронирование"
 
@@ -1411,46 +1422,46 @@ msgid "Meeting name"
 msgstr "Название встречи"
 
 #. TRANSLATORS Field label and column header (src/components/calendar/CreateBookingModal.vue:21)
-#. TRANSLATORS src/views/BookingOverview.vue:115
+#. TRANSLATORS Accessible name of the room filter above the bookings list; read by screen readers (src/views/BookingOverview.vue:27)
 #. TRANSLATORS src/views/PersonalSettings.vue:73
 msgid "Room"
 msgstr "Помещение"
 
-#. TRANSLATORS Placeholder of the room picker (src/components/calendar/CreateBookingModal.vue:26)
+#. TRANSLATORS Placeholder of the room picker (src/components/calendar/CreateBookingModal.vue:28)
 msgid "Select a room"
 msgstr "Выберите помещение"
 
-#. TRANSLATORS Field label (src/components/calendar/CreateBookingModal.vue:34)
+#. TRANSLATORS Field label (src/components/calendar/CreateBookingModal.vue:36)
 msgid "Date"
 msgstr "Дата"
 
-#. TRANSLATORS Placeholder of the date picker (src/components/calendar/CreateBookingModal.vue:40)
+#. TRANSLATORS Placeholder of the date picker (src/components/calendar/CreateBookingModal.vue:42)
 msgid "Select date"
 msgstr "Выберите дату"
 
-#. TRANSLATORS Field label and placeholder (src/components/calendar/CreateBookingModal.vue:47)
-#. TRANSLATORS src/components/calendar/CreateBookingModal.vue:53
+#. TRANSLATORS Field label and placeholder (src/components/calendar/CreateBookingModal.vue:49)
+#. TRANSLATORS src/components/calendar/CreateBookingModal.vue:55
 msgid "Start time"
 msgstr "Время начала"
 
-#. TRANSLATORS Field label and placeholder (src/components/calendar/CreateBookingModal.vue:57)
-#. TRANSLATORS src/components/calendar/CreateBookingModal.vue:63
+#. TRANSLATORS Field label and placeholder (src/components/calendar/CreateBookingModal.vue:59)
+#. TRANSLATORS src/components/calendar/CreateBookingModal.vue:65
 msgid "End time"
 msgstr "Время окончания"
 
-#. TRANSLATORS Field label (src/components/calendar/CreateBookingModal.vue:69)
-#. TRANSLATORS src/views/RoomEditor.vue:109
+#. TRANSLATORS Field label (src/components/calendar/CreateBookingModal.vue:71)
+#. TRANSLATORS src/views/RoomEditor.vue:127
 #. TRANSLATORS src/views/RoomGroupEditor.vue:34
 msgid "Description"
 msgstr "Описание"
 
-#. TRANSLATORS Placeholder in a description field (src/components/calendar/CreateBookingModal.vue:74)
+#. TRANSLATORS Placeholder in a description field (src/components/calendar/CreateBookingModal.vue:76)
 #. TRANSLATORS src/views/RoomGroupEditor.vue:36
 msgid "Optional description"
 msgstr "Описание (необязательно)"
 
-#. TRANSLATORS Button: close the dialog without saving (not: cancel a booking) (src/components/calendar/CreateBookingModal.vue:85)
-#. TRANSLATORS src/views/RoomEditor.vue:512
+#. TRANSLATORS Button: close the dialog without saving (not: cancel a booking) (src/components/calendar/CreateBookingModal.vue:87)
+#. TRANSLATORS src/views/RoomEditor.vue:557
 #. TRANSLATORS src/views/RoomGroupEditor.vue:50
 msgid "Cancel"
 msgstr "Отмена"
@@ -1473,7 +1484,7 @@ msgid "Unknown"
 msgstr "Неизвестно"
 
 #. TRANSLATORS Shown instead of a time for a booking that lasts all day
-#. TRANSLATORS src/views/BookingOverview.vue:150
+#. TRANSLATORS src/views/BookingOverview.vue:167
 msgid "All day"
 msgstr "Весь день"
 
@@ -1504,23 +1515,27 @@ msgid "Booking details"
 msgstr "Сведения о бронировании"
 
 #. TRANSLATORS Button: accept a booking request (verb) (src/components/calendar/EventDetailsModal.vue:48)
+#. TRANSLATORS Button: accept a booking request (verb) (src/views/BookingOverview.vue:184)
+#. TRANSLATORS Button: accept a booking request (verb) (src/views/PersonalSettings.vue:95)
 msgid "Accept"
 msgstr "Принять"
 
 #. TRANSLATORS Button: decline a booking request (verb) (src/components/calendar/EventDetailsModal.vue:58)
+#. TRANSLATORS Button: decline a booking request (verb) (src/views/BookingOverview.vue:194)
+#. TRANSLATORS Button: decline a booking request (verb) (src/views/PersonalSettings.vue:105)
 msgid "Decline"
 msgstr "Отклонить"
 
 #. TRANSLATORS Button and tooltip; Calendar is the Nextcloud Calendar app (src/components/calendar/EventDetailsModal.vue:71)
-#. TRANSLATORS src/views/BookingOverview.vue:184
+#. TRANSLATORS src/views/BookingOverview.vue:205
 msgid "Open in Calendar"
 msgstr "Открыть в Календаре"
 
 #. TRANSLATORS Button, dialog title and confirmation: cancel a booking (verb) (src/components/calendar/EventDetailsModal.vue:83)
 #. TRANSLATORS src/components/calendar/EventDetailsModal.vue:97
 #. TRANSLATORS Button, dialog title and confirmation: cancel a booking (verb) (src/components/calendar/EventDetailsModal.vue:83)
-#. TRANSLATORS src/views/BookingOverview.vue:191
-#. TRANSLATORS src/views/BookingOverview.vue:239
+#. TRANSLATORS src/views/BookingOverview.vue:212
+#. TRANSLATORS src/views/BookingOverview.vue:260
 msgid "Cancel booking"
 msgstr "Отменить бронирование"
 
@@ -1529,53 +1544,53 @@ msgid "Close"
 msgstr "Закрыть"
 
 #. TRANSLATORS src/components/calendar/EventDetailsModal.vue:101
-#. TRANSLATORS src/views/BookingOverview.vue:218
+#. TRANSLATORS src/views/BookingOverview.vue:239
 msgid "This booking is part of a recurring series. What would you like to cancel?"
 msgstr "Это бронирование входит в повторяющуюся серию. Что вы хотите отменить?"
 
 #. TRANSLATORS src/components/calendar/EventDetailsModal.vue:102
-#. TRANSLATORS src/views/BookingOverview.vue:221
+#. TRANSLATORS src/views/BookingOverview.vue:242
 msgid "The booker will be notified by email."
 msgstr "Автор бронирования получит уведомление по электронной почте."
 
 #. TRANSLATORS src/components/calendar/EventDetailsModal.vue:105
-#. TRANSLATORS src/views/BookingOverview.vue:224
+#. TRANSLATORS src/views/BookingOverview.vue:245
 msgid "Are you sure you want to cancel this booking? The booker will be notified by email."
 msgstr "Вы действительно хотите отменить это бронирование? Автор бронирования получит уведомление по электронной почте."
 
 #. TRANSLATORS Button in the cancel dialog: keep the booking, do not cancel it (src/components/calendar/EventDetailsModal.vue:109)
-#. TRANSLATORS src/views/BookingOverview.vue:229
+#. TRANSLATORS src/views/BookingOverview.vue:250
 msgid "Keep"
 msgstr "Оставить"
 
 #. TRANSLATORS Choice in the cancel dialog: cancel only this date of a recurring booking (src/components/calendar/EventDetailsModal.vue:113)
-#. TRANSLATORS src/views/BookingOverview.vue:232
+#. TRANSLATORS src/views/BookingOverview.vue:253
 msgid "This occurrence"
 msgstr "Это повторение"
 
 #. TRANSLATORS Choice in the cancel dialog: cancel all dates of a recurring booking (src/components/calendar/EventDetailsModal.vue:117)
-#. TRANSLATORS src/views/BookingOverview.vue:235
+#. TRANSLATORS src/views/BookingOverview.vue:256
 msgid "Entire series"
 msgstr "Вся серия"
 
 #. TRANSLATORS Calendar button that jumps to today, and booking filter
-#. TRANSLATORS src/components/calendar/ResourceCalendar.vue:16
+#. TRANSLATORS src/components/calendar/ResourceCalendar.vue:24
 #. TRANSLATORS src/views/BookingOverview.vue:7
 msgid "Today"
 msgstr "Сегодня"
 
 #. TRANSLATORS Calendar view button: show one day
-#. TRANSLATORS src/components/calendar/ResourceCalendar.vue:23
+#. TRANSLATORS src/components/calendar/ResourceCalendar.vue:31
 msgid "Day"
 msgstr "День"
 
 #. TRANSLATORS Calendar view button: show one week
-#. TRANSLATORS src/components/calendar/ResourceCalendar.vue:28
+#. TRANSLATORS src/components/calendar/ResourceCalendar.vue:36
 msgid "Week"
 msgstr "Неделя"
 
 #. TRANSLATORS Calendar view button: show one month
-#. TRANSLATORS src/components/calendar/ResourceCalendar.vue:33
+#. TRANSLATORS src/components/calendar/ResourceCalendar.vue:41
 msgid "Month"
 msgstr "Месяц"
 
@@ -1592,6 +1607,14 @@ msgstr "Бронирование обновлено"
 
 msgid "Failed to update booking"
 msgstr "Не удалось обновить бронирование"
+
+#. TRANSLATORS Accessible name of the button that shows the previous day, week or month of the room calendar (icon only); read by screen readers (src/components/calendar/ResourceCalendar.vue:8)
+msgid "Previous"
+msgstr ""
+
+#. TRANSLATORS Accessible name of the button that shows the next day, week or month of the room calendar (icon only); read by screen readers (src/components/calendar/ResourceCalendar.vue:18)
+msgid "Next"
+msgstr ""
 
 #. TRANSLATORS Booking filter: all statuses or all dates
 msgid "All"
@@ -1647,41 +1670,50 @@ msgstr "Завтра"
 msgid "Needs action"
 msgstr "Требует ответа"
 
-#. TRANSLATORS Tooltip of an icon button; also read by screen readers (src/views/BookingOverview.vue:66)
+#. TRANSLATORS src/views/BookingOverview.vue:37
+#. TRANSLATORS Column header (src/views/BookingOverview.vue:151)
+#. TRANSLATORS src/views/RoomList.vue:146
+msgid "Status"
+msgstr "Статус"
+
+#. TRANSLATORS Accessible name of the row of date filters above the bookings list (Upcoming, This week, This month, All, Past); read by screen readers (src/views/BookingOverview.vue:53)
+msgid "Period"
+msgstr ""
+
+#. TRANSLATORS Accessible name of the switch between the list and the calendar of bookings (noun); read by screen readers (src/views/BookingOverview.vue:65)
+msgid "View"
+msgstr ""
+
+#. TRANSLATORS Accessible name of an icon-only option; read by screen readers (src/views/BookingOverview.vue:69)
 msgid "List view"
 msgstr "Режим списка"
 
-#. TRANSLATORS Tooltip of an icon button; also read by screen readers (src/views/BookingOverview.vue:73)
+#. TRANSLATORS Accessible name of an icon-only option; read by screen readers (src/views/BookingOverview.vue:76)
 msgid "Calendar view"
 msgstr "Режим календаря"
 
-#. TRANSLATORS Column header: the booking title (src/views/BookingOverview.vue:111)
+#. TRANSLATORS Column header: the booking title (src/views/BookingOverview.vue:117)
 #. TRANSLATORS src/views/PersonalSettings.vue:74
 msgid "Event"
 msgstr "Событие"
 
-#. TRANSLATORS Column header and heading (src/views/BookingOverview.vue:120)
+#. TRANSLATORS Column header and heading (src/views/BookingOverview.vue:130)
 #. TRANSLATORS src/views/PersonalSettings.vue:30
-#. TRANSLATORS src/views/RoomEditor.vue:73
+#. TRANSLATORS src/views/RoomEditor.vue:83
 msgid "Location"
 msgstr "Местоположение"
 
-#. TRANSLATORS Column header: date and time of the booking (src/views/BookingOverview.vue:125)
+#. TRANSLATORS Column header: date and time of the booking (src/views/BookingOverview.vue:137)
 #. TRANSLATORS src/views/PersonalSettings.vue:75
 msgid "When"
 msgstr "Когда"
 
-#. TRANSLATORS Column header: the person who booked (src/views/BookingOverview.vue:130)
+#. TRANSLATORS Column header: the person who booked (src/views/BookingOverview.vue:144)
 msgid "Organizer"
 msgstr "Организатор"
 
-#. TRANSLATORS Column header (src/views/BookingOverview.vue:135)
-#. TRANSLATORS src/views/RoomList.vue:141
-msgid "Status"
-msgstr "Статус"
-
-#. TRANSLATORS Column header above the action buttons (src/views/BookingOverview.vue:139)
-#. TRANSLATORS src/views/RoomList.vue:142
+#. TRANSLATORS Column header above the action buttons (src/views/BookingOverview.vue:156)
+#. TRANSLATORS src/views/RoomList.vue:147
 msgid "Actions"
 msgstr "Действия"
 
@@ -1722,7 +1754,7 @@ msgid "Failed to load permissions"
 msgstr "Не удалось загрузить права доступа"
 
 #. TRANSLATORS Confirmation message
-#. TRANSLATORS src/views/PermissionEditor.vue:93
+#. TRANSLATORS src/views/PermissionEditor.vue:97
 msgid "Permissions saved"
 msgstr "Права доступа сохранены"
 
@@ -1749,11 +1781,15 @@ msgstr "Унаследовано от группы"
 msgid "inherited"
 msgstr "унаследовано"
 
-#. TRANSLATORS Placeholder of the search field for Nextcloud groups (src/views/PermissionEditor.vue:67)
+#. TRANSLATORS Accessible name of the button that takes a user or group off this role (icon only); {name} is the user or group; read by screen readers (src/views/PermissionEditor.vue:54)
+msgid "Remove {name}"
+msgstr ""
+
+#. TRANSLATORS Placeholder of the search field for Nextcloud groups (src/views/PermissionEditor.vue:71)
 msgid "Search groups …"
 msgstr "Поиск групп …"
 
-#. TRANSLATORS Button (src/views/PermissionEditor.vue:87)
+#. TRANSLATORS Button (src/views/PermissionEditor.vue:91)
 msgid "Save permissions"
 msgstr "Сохранить права доступа"
 
@@ -1797,7 +1833,7 @@ msgid "You do not have access to any rooms yet. Ask your administrator to grant 
 msgstr "У вас пока нет доступа ни к одному помещению. Обратитесь к администратору, чтобы получить доступ."
 
 #. TRANSLATORS Column header: room type (src/views/PersonalSettings.vue:28)
-#. TRANSLATORS src/views/RoomList.vue:119
+#. TRANSLATORS src/views/RoomList.vue:124
 msgid "Type"
 msgstr "Тип"
 
@@ -1870,299 +1906,298 @@ msgstr "Изменить помещение"
 msgid "Room name"
 msgstr "Название помещения"
 
-#. TRANSLATORS src/views/RoomEditor.vue:29
+#. TRANSLATORS src/views/RoomEditor.vue:31
 msgid "e.g. Meeting Room 1"
 msgstr "например, Переговорная 1"
 
-#. TRANSLATORS Field label (src/views/RoomEditor.vue:37)
+#. TRANSLATORS Field label (src/views/RoomEditor.vue:39)
 msgid "Room number"
 msgstr "Номер помещения"
 
-#. TRANSLATORS Placeholder: example room number; keep the format, translate floor and room (src/views/RoomEditor.vue:41)
+#. TRANSLATORS Placeholder: example room number; keep the format, translate floor and room (src/views/RoomEditor.vue:45)
 msgid "e.g. 2.17 (floor.room)"
 msgstr "например, 2.17 (этаж.помещение)"
 
-#. TRANSLATORS Placeholder of the capacity field (src/views/RoomEditor.vue:51)
+#. TRANSLATORS Placeholder of the capacity field (src/views/RoomEditor.vue:57)
 msgid "Number of seats"
 msgstr "Количество мест"
 
-#. TRANSLATORS Field label: the floor of the building (src/views/RoomEditor.vue:56)
+#. TRANSLATORS Field label: the floor of the building (src/views/RoomEditor.vue:62)
 msgid "Floor"
 msgstr "Этаж"
 
-#. TRANSLATORS Field label (src/views/RoomEditor.vue:63)
+#. TRANSLATORS Field label (src/views/RoomEditor.vue:71)
 msgid "Room type"
 msgstr "Тип помещения"
 
-#. TRANSLATORS Placeholder: example building name; may be replaced by a local example (src/views/RoomEditor.vue:80)
+#. TRANSLATORS Placeholder: example building name; may be replaced by a local example (src/views/RoomEditor.vue:92)
 msgid "e.g. Building A"
 msgstr "например, Здание А"
 
-#. TRANSLATORS Field label (src/views/RoomEditor.vue:84)
+#. TRANSLATORS Field label (src/views/RoomEditor.vue:96)
 msgid "Street and number"
 msgstr "Улица и номер дома"
 
-#. TRANSLATORS Placeholder: example street address; may be replaced by a local example (src/views/RoomEditor.vue:88)
+#. TRANSLATORS Placeholder: example street address; may be replaced by a local example (src/views/RoomEditor.vue:102)
 msgid "e.g. Heidelberglaan 8"
 msgstr "например, ул. Тверская, 8"
 
-#. TRANSLATORS Field label (src/views/RoomEditor.vue:92)
+#. TRANSLATORS Field label (src/views/RoomEditor.vue:106)
 msgid "Postal code"
 msgstr "Почтовый индекс"
 
-#. TRANSLATORS Placeholder: example postal code; may be replaced by a local example (src/views/RoomEditor.vue:96)
+#. TRANSLATORS Placeholder: example postal code; may be replaced by a local example (src/views/RoomEditor.vue:112)
 msgid "e.g. 3584 CS"
 msgstr "например, 125009"
 
-#. TRANSLATORS Field label (src/views/RoomEditor.vue:100)
+#. TRANSLATORS Field label (src/views/RoomEditor.vue:116)
 msgid "City"
 msgstr "Город"
 
-#. TRANSLATORS Placeholder: example city; may be replaced by a local example (src/views/RoomEditor.vue:104)
+#. TRANSLATORS Placeholder: example city; may be replaced by a local example (src/views/RoomEditor.vue:122)
 msgid "e.g. Utrecht"
 msgstr "например, Москва"
 
-#. TRANSLATORS Placeholder (src/views/RoomEditor.vue:113)
+#. TRANSLATORS Placeholder (src/views/RoomEditor.vue:133)
 msgid "Optional room description"
 msgstr "Описание помещения (необязательно)"
 
-#. TRANSLATORS src/views/RoomEditor.vue:118
+#. TRANSLATORS src/views/RoomEditor.vue:138
 msgid "Responsible contact (visible to viewers)"
 msgstr "Контактное лицо (видно наблюдателям)"
 
-#. TRANSLATORS Placeholder of the responsible contact field; {email} is an example email address (src/views/RoomEditor.vue:122)
+#. TRANSLATORS Placeholder of the responsible contact field; {email} is an example email address (src/views/RoomEditor.vue:144)
 msgid "e.g. {email} or 'Ask building manager'"
 msgstr "например, {email} или «Обратитесь к администратору здания»"
 
-#. TRANSLATORS src/views/RoomEditor.vue:144
+#. TRANSLATORS src/views/RoomEditor.vue:166
 msgid "Auto-accept bookings (no manual approval required)"
 msgstr "Автоматически принимать бронирования (ручное подтверждение не требуется)"
 
-#. TRANSLATORS src/views/RoomEditor.vue:150
+#. TRANSLATORS src/views/RoomEditor.vue:172
 msgid "Room is active and bookable"
 msgstr "Помещение активно и доступно для бронирования"
 
-#. TRANSLATORS Toggle button (src/views/RoomEditor.vue:158)
+#. TRANSLATORS Toggle button (src/views/RoomEditor.vue:180)
 msgid "Hide email settings"
 msgstr "Скрыть параметры электронной почты"
 
-#. TRANSLATORS Toggle button that shows the email address field (src/views/RoomEditor.vue:160)
+#. TRANSLATORS Toggle button that shows the email address field (src/views/RoomEditor.vue:182)
 msgid "Custom email address"
 msgstr "Свой адрес электронной почты"
 
-#. TRANSLATORS CalDAV is a calendar protocol; keep the name (src/views/RoomEditor.vue:165)
+#. TRANSLATORS CalDAV is a calendar protocol; keep the name (src/views/RoomEditor.vue:187)
 msgid "A unique email is auto-generated for CalDAV scheduling. Only change this if you need a specific address."
 msgstr "Уникальный адрес электронной почты для планирования через CalDAV создаётся автоматически. Изменяйте его, только если вам нужен определённый адрес."
 
-#. TRANSLATORS Field label (src/views/RoomEditor.vue:168)
+#. TRANSLATORS Field label (src/views/RoomEditor.vue:190)
 msgid "Email address"
 msgstr "Адрес электронной почты"
 
-#. TRANSLATORS src/views/RoomEditor.vue:171
+#. TRANSLATORS src/views/RoomEditor.vue:195
 msgid "Leave empty for auto-generated address"
 msgstr "Оставьте пустым, чтобы использовать автоматически созданный адрес"
 
-#. TRANSLATORS Field label (src/views/RoomEditor.vue:181)
+#. TRANSLATORS Field label (src/views/RoomEditor.vue:205)
 msgid "Room group"
 msgstr "Группа помещений"
 
-#. TRANSLATORS Section heading: when the room can be booked (src/views/RoomEditor.vue:193)
+#. TRANSLATORS Section heading: when the room can be booked (src/views/RoomEditor.vue:219)
 msgid "Availability"
 msgstr "Доступность"
 
-#. TRANSLATORS src/views/RoomEditor.vue:195
+#. TRANSLATORS src/views/RoomEditor.vue:221
 msgid "Restrict when this room can be booked. Bookings outside these hours will be automatically declined."
 msgstr "Ограничьте время, когда это помещение можно бронировать. Бронирования вне этих часов будут автоматически отклоняться."
 
-#. TRANSLATORS Switch label (src/views/RoomEditor.vue:203)
+#. TRANSLATORS Switch label (src/views/RoomEditor.vue:229)
 msgid "Restrict booking hours"
 msgstr "Ограничить время бронирования"
 
-#. TRANSLATORS Heading of an availability rule; {number} is its position, 1, 2, 3 (src/views/RoomEditor.vue:213)
+#. TRANSLATORS Heading of an availability rule; {number} is its position, 1, 2, 3 (src/views/RoomEditor.vue:239)
 msgid "Rule {number}"
 msgstr "Правило {number}"
 
-#. TRANSLATORS Field label: weekdays a rule applies to (src/views/RoomEditor.vue:225)
+#. TRANSLATORS Field label: weekdays a rule applies to (src/views/RoomEditor.vue:252)
 msgid "Days"
 msgstr "Дни"
 
-#. TRANSLATORS Field label: start time of an availability rule (src/views/RoomEditor.vue:240)
+#. TRANSLATORS Field label: start time of an availability rule (src/views/RoomEditor.vue:270)
 msgid "From"
 msgstr "С"
 
-#. TRANSLATORS Field label: end time of an availability rule (src/views/RoomEditor.vue:245)
+#. TRANSLATORS Field label: end time of an availability rule (src/views/RoomEditor.vue:278)
 msgid "To"
 msgstr "До"
 
-#. TRANSLATORS Button that adds an availability rule (src/views/RoomEditor.vue:254)
+#. TRANSLATORS Button that adds an availability rule (src/views/RoomEditor.vue:287)
 msgid "+ Add rule"
 msgstr "+ Добавить правило"
 
-#. TRANSLATORS Label before buttons with ready-made availability rules (src/views/RoomEditor.vue:260)
+#. TRANSLATORS Label before buttons with ready-made availability rules (src/views/RoomEditor.vue:293)
 msgid "Presets:"
 msgstr "Предустановки:"
 
-#. TRANSLATORS Preset button: Monday to Friday, 08:00 to 18:00 (src/views/RoomEditor.vue:263)
+#. TRANSLATORS Preset button: Monday to Friday, 08:00 to 18:00 (src/views/RoomEditor.vue:296)
 msgid "Weekdays 08-18"
 msgstr "Будни 08-18"
 
-#. TRANSLATORS Preset button: Monday to Friday, 09:00 to 17:00 (src/views/RoomEditor.vue:267)
+#. TRANSLATORS Preset button: Monday to Friday, 09:00 to 17:00 (src/views/RoomEditor.vue:300)
 msgid "Weekdays 09-17"
 msgstr "Будни 09-17"
 
-#. TRANSLATORS Field label: how many days ahead the room can be booked (src/views/RoomEditor.vue:274)
+#. TRANSLATORS Field label: how many days ahead the room can be booked (src/views/RoomEditor.vue:307)
 msgid "Maximum booking horizon"
 msgstr "Максимальный горизонт бронирования"
 
-#. TRANSLATORS src/views/RoomEditor.vue:276
+#. TRANSLATORS src/views/RoomEditor.vue:309
 msgid "Limit how far in advance bookings can be made. Recurring events that extend beyond this limit will be declined. Set to 0 for no limit."
 msgstr "Ограничьте, на какой срок вперёд можно бронировать. Повторяющиеся события, выходящие за этот предел, будут отклоняться. Укажите 0, чтобы не ограничивать срок."
 
-#. TRANSLATORS Unit after the number field of the booking horizon (src/views/RoomEditor.vue:285)
+#. TRANSLATORS Unit after the number field of the booking horizon (src/views/RoomEditor.vue:320)
 msgid "days"
 msgstr "дн."
 
-#. TRANSLATORS Section heading; SMTP is the protocol for sending mail (src/views/RoomEditor.vue:292)
+#. TRANSLATORS Section heading; SMTP is the protocol for sending mail (src/views/RoomEditor.vue:327)
 msgid "SMTP configuration"
 msgstr "Конфигурация SMTP"
 
-#. TRANSLATORS SMTP is the protocol for sending mail; keep the abbreviation (src/views/RoomEditor.vue:295)
+#. TRANSLATORS SMTP is the protocol for sending mail; keep the abbreviation (src/views/RoomEditor.vue:330)
 msgid "Optional: configure a dedicated SMTP server for this room. If empty, the global Nextcloud mail configuration is used."
 msgstr "Необязательно: укажите отдельный SMTP-сервер для этого помещения. Если он не задан, используется общая конфигурация почты Nextcloud."
 
-#. TRANSLATORS Field label: the name of the mail server (src/views/RoomEditor.vue:300)
+#. TRANSLATORS Field label: the name of the mail server (src/views/RoomEditor.vue:335)
 msgid "SMTP host"
 msgstr "Сервер SMTP"
 
-#. TRANSLATORS Field label: the port number of the mail server (src/views/RoomEditor.vue:307)
+#. TRANSLATORS Field label: the port number of the mail server (src/views/RoomEditor.vue:344)
 msgid "SMTP port"
 msgstr "Порт SMTP"
 
-#. TRANSLATORS Field label: login name for the mail server (src/views/RoomEditor.vue:318)
+#. TRANSLATORS Field label: login name for the mail server (src/views/RoomEditor.vue:357)
 msgid "Username"
 msgstr "Имя пользователя"
 
-#. TRANSLATORS Placeholder of the mail server login name field (src/views/RoomEditor.vue:322)
+#. TRANSLATORS Placeholder of the mail server login name field (src/views/RoomEditor.vue:363)
 msgid "SMTP username"
 msgstr "Имя пользователя SMTP"
 
-#. TRANSLATORS Field label (src/views/RoomEditor.vue:326)
+#. TRANSLATORS Field label (src/views/RoomEditor.vue:367)
 msgid "Password"
 msgstr "Пароль"
 
-#. TRANSLATORS src/views/RoomEditor.vue:329
+#. TRANSLATORS src/views/RoomEditor.vue:372
 msgid "Leave empty to keep current"
 msgstr "Оставьте пустым, чтобы не менять"
 
-#. TRANSLATORS Field label: connection encryption, followed by the options None, TLS and SSL (src/views/RoomEditor.vue:334)
+#. TRANSLATORS Field label: connection encryption, followed by the options None, TLS and SSL (src/views/RoomEditor.vue:377)
 msgid "Encryption"
 msgstr "Шифрование"
 
-#. TRANSLATORS Encryption option: no encryption (src/views/RoomEditor.vue:356)
+#. TRANSLATORS Encryption option: no encryption (src/views/RoomEditor.vue:399)
 msgid "None"
 msgstr "Без шифрования"
 
-#. TRANSLATORS Section heading. A feed is a link that calendar apps subscribe to (src/views/RoomEditor.vue:364)
+#. TRANSLATORS Section heading. A feed is a link that calendar apps subscribe to (src/views/RoomEditor.vue:407)
 msgid "External calendar feed"
 msgstr "Внешняя ссылка на календарь"
 
-#. TRANSLATORS iCal is a calendar file format; keep the name. The app names are product names (src/views/RoomEditor.vue:367)
+#. TRANSLATORS iCal is a calendar file format; keep the name. The app names are product names (src/views/RoomEditor.vue:410)
 msgid "Publish this room's bookings as an iCal feed that external calendar apps (Nextcloud Calendar, Outlook, Apple Calendar) and signage displays can subscribe to — no login required."
 msgstr "Публикация бронирований этого помещения в формате iCal по ссылке, которую можно подключить во внешних приложениях календаря (Календарь Nextcloud, Outlook, Календарь Apple) и на информационных экранах — без входа в систему."
 
-#. TRANSLATORS Switch label (src/views/RoomEditor.vue:376)
+#. TRANSLATORS Switch label (src/views/RoomEditor.vue:419)
 msgid "Enable external feed"
 msgstr "Включить внешнюю ссылку на календарь"
 
-#. TRANSLATORS src/views/RoomEditor.vue:381
+#. TRANSLATORS src/views/RoomEditor.vue:424
 msgid "Anyone with this URL can see the titles and organizers of all bookings for this room. Only share it with people or systems you trust. If a URL leaks, regenerate it below."
 msgstr "Любой, у кого есть эта ссылка, может видеть названия и организаторов всех бронирований этого помещения. Делитесь ею только с людьми или системами, которым вы доверяете. Если ссылка попала к посторонним, перевыпустите её ниже."
 
-#. TRANSLATORS Field label: the link to the calendar feed (src/views/RoomEditor.vue:386)
-#. TRANSLATORS src/views/RoomEditor.vue:391
+#. TRANSLATORS Field label: the link to the calendar feed (src/views/RoomEditor.vue:429)
 msgid "Feed URL"
 msgstr "Ссылка на календарь"
 
-#. TRANSLATORS Button: create a new feed link, the old one stops working (src/views/RoomEditor.vue:406)
+#. TRANSLATORS Button: create a new feed link, the old one stops working (src/views/RoomEditor.vue:449)
 msgid "Regenerate URL"
 msgstr "Перевыпустить ссылку"
 
-#. TRANSLATORS src/views/RoomEditor.vue:409
+#. TRANSLATORS src/views/RoomEditor.vue:452
 msgid "Regenerating creates a new URL and immediately breaks any existing subscriptions."
 msgstr "При перевыпуске создаётся новая ссылка, а все существующие подключения сразу перестают работать."
 
-#. TRANSLATORS Section heading; Exchange is Microsoft Exchange (src/views/RoomEditor.vue:420)
+#. TRANSLATORS Section heading; Exchange is Microsoft Exchange (src/views/RoomEditor.vue:463)
 msgid "Exchange calendar sync"
 msgstr "Синхронизация календаря Exchange"
 
-#. TRANSLATORS Microsoft 365 Exchange is a product name (src/views/RoomEditor.vue:423)
+#. TRANSLATORS Microsoft 365 Exchange is a product name (src/views/RoomEditor.vue:466)
 msgid "Map this room to a Microsoft 365 Exchange room resource. Bookings will be synced bidirectionally."
 msgstr "Свяжите это помещение с ресурсом помещения в Microsoft 365 Exchange. Синхронизация бронирований будет двусторонней."
 
-#. TRANSLATORS Field label: email address of the room mailbox in Microsoft Exchange (src/views/RoomEditor.vue:429)
+#. TRANSLATORS Field label: email address of the room mailbox in Microsoft Exchange (src/views/RoomEditor.vue:472)
 msgid "Exchange resource email"
 msgstr "Адрес электронной почты ресурса Exchange"
 
-#. TRANSLATORS Button text while the address is checked (src/views/RoomEditor.vue:446)
+#. TRANSLATORS Button text while the address is checked (src/views/RoomEditor.vue:491)
 msgid "Validating …"
 msgstr "Проверка …"
 
-#. TRANSLATORS Button: check the address (verb) (src/views/RoomEditor.vue:448)
+#. TRANSLATORS Button: check the address (verb) (src/views/RoomEditor.vue:493)
 msgid "Validate"
 msgstr "Проверить"
 
-#. TRANSLATORS src/views/RoomEditor.vue:461
+#. TRANSLATORS src/views/RoomEditor.vue:506
 msgid "Enable sync for this room"
 msgstr "Включить синхронизацию для этого помещения"
 
-#. TRANSLATORS Status; Exchange is Microsoft Exchange (src/views/RoomEditor.vue:471)
+#. TRANSLATORS Status; Exchange is Microsoft Exchange (src/views/RoomEditor.vue:516)
 msgid "Exchange sync queued …"
 msgstr "Синхронизация с Exchange поставлена в очередь …"
 
-#. TRANSLATORS Status; Exchange is Microsoft Exchange (src/views/RoomEditor.vue:473)
+#. TRANSLATORS Status; Exchange is Microsoft Exchange (src/views/RoomEditor.vue:518)
 msgid "Syncing Exchange calendar …"
 msgstr "Синхронизация календаря Exchange …"
 
-#. TRANSLATORS Label followed by an error message (src/views/RoomEditor.vue:478)
+#. TRANSLATORS Label followed by an error message (src/views/RoomEditor.vue:523)
 msgid "Initial sync failed:"
 msgstr "Не удалось выполнить первоначальную синхронизацию:"
 
-#. TRANSLATORS Button (src/views/RoomEditor.vue:481)
+#. TRANSLATORS Button (src/views/RoomEditor.vue:526)
 msgid "Retry"
 msgstr "Повторить"
 
-#. TRANSLATORS Status; Exchange is Microsoft Exchange (src/views/RoomEditor.vue:487)
+#. TRANSLATORS Status; Exchange is Microsoft Exchange (src/views/RoomEditor.vue:532)
 msgid "Exchange calendar synced successfully"
 msgstr "Календарь Exchange успешно синхронизирован"
 
-#. TRANSLATORS Label followed by a date and time (src/views/RoomEditor.vue:492)
+#. TRANSLATORS Label followed by a date and time (src/views/RoomEditor.vue:537)
 msgid "Last synced:"
 msgstr "Последняя синхронизация:"
 
-#. TRANSLATORS Label followed by an error message (src/views/RoomEditor.vue:497)
+#. TRANSLATORS Label followed by an error message (src/views/RoomEditor.vue:542)
 msgid "Last error:"
 msgstr "Последняя ошибка:"
 
-#. TRANSLATORS Button (src/views/RoomEditor.vue:507)
+#. TRANSLATORS Button (src/views/RoomEditor.vue:552)
 msgid "Create room"
 msgstr "Создать помещение"
 
-#. TRANSLATORS Button (src/views/RoomEditor.vue:509)
+#. TRANSLATORS Button (src/views/RoomEditor.vue:554)
 #. TRANSLATORS Button (src/views/RoomGroupEditor.vue:47)
 msgid "Save changes"
 msgstr "Сохранить изменения"
 
-#. TRANSLATORS Button (src/views/RoomEditor.vue:519)
+#. TRANSLATORS Button (src/views/RoomEditor.vue:564)
 #. TRANSLATORS src/views/RoomGroupEditor.vue:56
 msgid "Manage permissions"
 msgstr "Управление правами доступа"
 
-#. TRANSLATORS Button and dialog title (src/views/RoomEditor.vue:526)
-#. TRANSLATORS src/views/RoomEditor.vue:533
+#. TRANSLATORS Button and dialog title (src/views/RoomEditor.vue:571)
+#. TRANSLATORS src/views/RoomEditor.vue:578
 msgid "Delete room"
 msgstr "Удалить помещение"
 
-#. TRANSLATORS src/views/RoomEditor.vue:535
+#. TRANSLATORS src/views/RoomEditor.vue:580
 msgid "Are you sure you want to delete this room? This action cannot be undone."
 msgstr "Вы действительно хотите удалить это помещение? Это действие нельзя отменить."
 
@@ -2198,7 +2233,7 @@ msgstr "Удалить группу помещений"
 msgid "Are you sure you want to delete this room group? Rooms in this group will become ungrouped. This only works if no rooms are assigned."
 msgstr "Вы действительно хотите удалить эту группу помещений? Помещения из этой группы останутся без группы. Удаление возможно, только если к группе не привязано ни одного помещения."
 
-#. TRANSLATORS Placeholder of the room search field (src/views/RoomList.vue:9)
+#. TRANSLATORS Label of the room search field (src/views/RoomList.vue:9)
 msgid "Search rooms …"
 msgstr "Поиск помещений …"
 
@@ -2222,56 +2257,56 @@ msgstr "Нет подходящих помещений"
 msgid "Try a different search query"
 msgstr "Попробуйте изменить поисковый запрос"
 
-#. TRANSLATORS Accessible name of the actions menu button; {name} is a room group name; read by screen readers (src/views/RoomList.vue:74)
+#. TRANSLATORS Accessible name of the actions menu button; {name} is a room group name; read by screen readers (src/views/RoomList.vue:79)
 msgid "Actions for group {name}"
 msgstr "Действия для группы {name}"
 
-#. TRANSLATORS Menu item (src/views/RoomList.vue:80)
+#. TRANSLATORS Menu item (src/views/RoomList.vue:85)
 msgid "Edit group"
 msgstr "Изменить группу"
 
-#. TRANSLATORS Column heading in the room list: the room number, abbreviated (src/views/RoomList.vue:112)
+#. TRANSLATORS Column heading in the room list: the room number, abbreviated (src/views/RoomList.vue:117)
 msgid "Room nr."
 msgstr "№ помещения"
 
-#. TRANSLATORS Column header (src/views/RoomList.vue:127)
+#. TRANSLATORS Column header (src/views/RoomList.vue:132)
 msgid "Address"
 msgstr "Адрес"
 
-#. TRANSLATORS Column header: bookings are accepted without approval (src/views/RoomList.vue:140)
+#. TRANSLATORS Column header: bookings are accepted without approval (src/views/RoomList.vue:145)
 msgid "Auto-accept"
 msgstr "Автоматическое принятие"
 
-#. TRANSLATORS Value in the Auto-accept column (src/views/RoomList.vue:164)
+#. TRANSLATORS Value in the Auto-accept column (src/views/RoomList.vue:169)
 msgid "Yes"
 msgstr "Да"
 
-#. TRANSLATORS Value in the Auto-accept column (src/views/RoomList.vue:166)
+#. TRANSLATORS Value in the Auto-accept column (src/views/RoomList.vue:171)
 msgid "No"
 msgstr "Нет"
 
-#. TRANSLATORS Room status badge (src/views/RoomList.vue:174)
+#. TRANSLATORS Room status badge (src/views/RoomList.vue:179)
 msgid "Active"
 msgstr "Активно"
 
-#. TRANSLATORS Room status badge (src/views/RoomList.vue:176)
+#. TRANSLATORS Room status badge (src/views/RoomList.vue:181)
 msgid "Inactive"
 msgstr "Неактивно"
 
-#. TRANSLATORS Accessible name of the actions menu button; {name} is a room name; read by screen readers (src/views/RoomList.vue:182)
-#. TRANSLATORS src/views/RoomList.vue:317
+#. TRANSLATORS Accessible name of the actions menu button; {name} is a room name; read by screen readers (src/views/RoomList.vue:187)
+#. TRANSLATORS src/views/RoomList.vue:327
 msgid "Actions for room {name}"
 msgstr "Действия для помещения {name}"
 
-#. TRANSLATORS Menu item (verb) (src/views/RoomList.vue:188)
+#. TRANSLATORS Menu item (verb) (src/views/RoomList.vue:193)
 msgid "Edit"
 msgstr "Изменить"
 
-#. TRANSLATORS src/views/RoomList.vue:209
+#. TRANSLATORS src/views/RoomList.vue:214
 msgid "No rooms in this group"
 msgstr "В этой группе нет помещений"
 
-#. TRANSLATORS Heading above rooms that belong to no room group (src/views/RoomList.vue:220)
+#. TRANSLATORS Heading above rooms that belong to no room group (src/views/RoomList.vue:229)
 msgid "Ungrouped rooms"
 msgstr "Помещения без группы"
 
