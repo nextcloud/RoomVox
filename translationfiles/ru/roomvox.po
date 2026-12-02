@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Nextcloud 3.14159\n"
 "Report-Msgid-Bugs-To: translations\\@example.com\n"
 "POT-Creation-Date: 2026-12-02 15:49+0100\n"
-"PO-Revision-Date: 2026-12-01 15:37+0000\n"
+"PO-Revision-Date: 2026-12-02 15:42+0000\n"
 "Last-Translator: \"AI first translation (Claude)\" <bot-voxcloud-ai@bots.noreply.weblate.org>\n"
 "Language-Team: Russian <https://weblate.voxcloud.nl/projects/voxcloud/roomvox/ru/>\n"
 "Language: ru\n"
@@ -1161,12 +1161,12 @@ msgstr "Название типа помещения"
 #. TRANSLATORS Accessible name of the button that moves a room type or facility one place up in its list (icon only); read by screen readers (src/App.vue:568)
 #. TRANSLATORS src/App.vue:639
 msgid "Move up"
-msgstr ""
+msgstr "Переместить выше"
 
 #. TRANSLATORS Accessible name of the button that moves a room type or facility one place down in its list (icon only); read by screen readers (src/App.vue:579)
 #. TRANSLATORS src/App.vue:649
 msgid "Move down"
-msgstr ""
+msgstr "Переместить ниже"
 
 #. TRANSLATORS Field label for adding a room type (src/App.vue:601)
 msgid "New room type"
@@ -1610,11 +1610,11 @@ msgstr "Не удалось обновить бронирование"
 
 #. TRANSLATORS Accessible name of the button that shows the previous day, week or month of the room calendar (icon only); read by screen readers (src/components/calendar/ResourceCalendar.vue:8)
 msgid "Previous"
-msgstr ""
+msgstr "Назад"
 
 #. TRANSLATORS Accessible name of the button that shows the next day, week or month of the room calendar (icon only); read by screen readers (src/components/calendar/ResourceCalendar.vue:18)
 msgid "Next"
-msgstr ""
+msgstr "Вперёд"
 
 #. TRANSLATORS Booking filter: all statuses or all dates
 msgid "All"
@@ -1678,11 +1678,11 @@ msgstr "Статус"
 
 #. TRANSLATORS Accessible name of the row of date filters above the bookings list (Upcoming, This week, This month, All, Past); read by screen readers (src/views/BookingOverview.vue:53)
 msgid "Period"
-msgstr ""
+msgstr "Период"
 
 #. TRANSLATORS Accessible name of the switch between the list and the calendar of bookings (noun); read by screen readers (src/views/BookingOverview.vue:65)
 msgid "View"
-msgstr ""
+msgstr "Режим просмотра"
 
 #. TRANSLATORS Accessible name of an icon-only option; read by screen readers (src/views/BookingOverview.vue:69)
 msgid "List view"
@@ -1783,7 +1783,7 @@ msgstr "унаследовано"
 
 #. TRANSLATORS Accessible name of the button that takes a user or group off this role (icon only); {name} is the user or group; read by screen readers (src/views/PermissionEditor.vue:54)
 msgid "Remove {name}"
-msgstr ""
+msgstr "Удалить {name}"
 
 #. TRANSLATORS Placeholder of the search field for Nextcloud groups (src/views/PermissionEditor.vue:71)
 msgid "Search groups …"
