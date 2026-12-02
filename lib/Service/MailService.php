@@ -201,8 +201,8 @@ class MailService {
         $subject = $maxDays > 0
             ? $l->n(
                 // TRANSLATORS Mail subject; %1$s is the room name, %2$s the booking title, %n the number of days ahead the room can be booked
-                'Booking declined: %1$s — %2$s (exceeds the %n-day booking horizon)',
-                'Booking declined: %1$s — %2$s (exceeds the %n-day booking horizon)',
+                'Booking declined: %1$s — %2$s (more than %n day ahead)',
+                'Booking declined: %1$s — %2$s (more than %n days ahead)',
                 $maxDays,
                 [$room['name'], $this->summary($l, $eventInfo)],
             )

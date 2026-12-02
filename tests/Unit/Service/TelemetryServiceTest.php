@@ -22,6 +22,7 @@ use OCP\Notification\IManager as INotificationManager;
 use OCP\Notification\INotification;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
+use OCP\AppFramework\Utility\ITimeFactory;
 
 /**
  * The usage-statistics report, checked against design TELEMETRY.md 1.1.0.
@@ -86,6 +87,8 @@ class TelemetryServiceTest extends TestCase {
             $notifications,
             $this->createMock(IGroupManager::class),
             $this->createMock(LoggerInterface::class),
+            $this->createMock(IConfig::class),
+            $this->createMock(ITimeFactory::class),
         );
     }
 

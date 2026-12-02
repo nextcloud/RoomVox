@@ -88,12 +88,9 @@ npm run build
 ls -lh js/
 ```
 
-### Regenerate Translations (if needed)
+### Translations: Merge Weblate's Pull Request First
 
-```bash
-# After editing l10n/*.json files
-npm run build  # rebuild also picks up updated translations
-```
+RoomVox is translated in VoxCloud's Weblate. Translations reach `main` only through Weblate's pull request (branch `l10n/weblate`); never edit or regenerate `l10n/` or `translationfiles/<lang>/` by hand. Merge that pull request before you build, so the tarball ships the latest translations. See [Release Process → Translations](release-process.md#translations).
 
 ### Create the Tarball
 

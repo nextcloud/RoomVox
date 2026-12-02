@@ -38,7 +38,7 @@
                 <!-- Pending booking actions -->
                 <template v-if="isPending">
                     <NcButton
-                        type="success"
+                        variant="success"
                         :disabled="loading"
                         @click="handleRespond('accept')">
                         <template #icon>
@@ -48,7 +48,7 @@
                         {{ t('roomvox', 'Accept') }}
                     </NcButton>
                     <NcButton
-                        type="error"
+                        variant="error"
                         :disabled="loading"
                         @click="handleRespond('decline')">
                         <template #icon>
@@ -61,7 +61,7 @@
 
                 <!-- Open in Calendar link -->
                 <NcButton
-                    type="tertiary"
+                    variant="tertiary"
                     :href="calendarLink"
                     target="_blank">
                     <template #icon>
@@ -73,7 +73,7 @@
 
                 <!-- Delete button -->
                 <NcButton
-                    type="tertiary"
+                    variant="tertiary"
                     :disabled="loading"
                     @click="confirmDelete">
                     <template #icon>
@@ -85,7 +85,7 @@
 
                 <div class="spacer" />
 
-                <NcButton type="tertiary" @click="$emit('close')">
+                <NcButton variant="tertiary" @click="$emit('close')">
                     <!-- TRANSLATORS Button: close the dialog -->
                     {{ t('roomvox', 'Close') }}
                 </NcButton>
@@ -106,18 +106,18 @@
             </template>
             <template #actions>
                 <!-- TRANSLATORS Button in the cancel dialog: keep the booking, do not cancel it -->
-                <NcButton type="tertiary" @click="showDeleteDialog = false">{{ t('roomvox', 'Keep') }}</NcButton>
+                <NcButton variant="tertiary" @click="showDeleteDialog = false">{{ t('roomvox', 'Keep') }}</NcButton>
                 <template v-if="booking.recurrenceId">
-                    <NcButton type="warning" :disabled="loading" @click="executeDelete('occurrence')">
+                    <NcButton variant="warning" :disabled="loading" @click="executeDelete('occurrence')">
                         <!-- TRANSLATORS Choice in the cancel dialog: cancel only this date of a recurring booking -->
                         {{ t('roomvox', 'This occurrence') }}
                     </NcButton>
-                    <NcButton type="error" :disabled="loading" @click="executeDelete('series')">
+                    <NcButton variant="error" :disabled="loading" @click="executeDelete('series')">
                         <!-- TRANSLATORS Choice in the cancel dialog: cancel all dates of a recurring booking -->
                         {{ t('roomvox', 'Entire series') }}
                     </NcButton>
                 </template>
-                <NcButton v-else type="error" :disabled="loading" @click="executeDelete('series')">
+                <NcButton v-else variant="error" :disabled="loading" @click="executeDelete('series')">
                     {{ t('roomvox', 'Cancel booking') }}
                 </NcButton>
             </template>

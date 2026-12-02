@@ -2,6 +2,10 @@ import { createApp } from 'vue'
 import { translate, translatePlural } from '@nextcloud/l10n'
 import PersonalSettings from './views/PersonalSettings.vue'
 
+// The toasts of @nextcloud/dialogs need their stylesheet; without it they
+// render unstyled (design RELEASE-CHECKLIST §5.2).
+import '@nextcloud/dialogs/style.css'
+
 const app = createApp(PersonalSettings)
 
 // See main.js — components call t('roomvox', …) directly so the Nextcloud

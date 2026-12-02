@@ -24,6 +24,8 @@ use OCP\Notification\INotification;
 use OCP\Security\ICrypto;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
+use OCP\AppFramework\Utility\ITimeFactory;
+use OCP\IConfig;
 
 /**
  * The endpoints that change the usage-statistics choice: the three
@@ -56,6 +58,8 @@ class TelemetryControllersTest extends TestCase {
             $notifications,
             $this->createMock(IGroupManager::class),
             $this->createMock(LoggerInterface::class),
+            $this->createMock(IConfig::class),
+            $this->createMock(ITimeFactory::class),
         );
     }
 

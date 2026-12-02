@@ -12,7 +12,7 @@ Deze gids beschrijft de vereisten en het installatieproces voor RoomVox.
 
 ## Ondersteunde talen
 
-RoomVox is beschikbaar in het Engels (en), Nederlands (nl), Duits (de) en Frans (fr). De taal wordt automatisch bepaald door de taalinstelling van de gebruiker in Nextcloud — er is geen extra configuratie nodig.
+RoomVox is beschikbaar in het Engels (en), Deens (da), Nederlands (nl), Frans (fr), Duits (de, je-vorm), Duits (de_DE, u-vorm), Italiaans (it), Pools (pl), Braziliaans-Portugees (pt_BR), Russisch (ru) en Spaans (es). De taal wordt automatisch bepaald door de taalinstelling van de gebruiker in Nextcloud — er is geen extra configuratie nodig.
 
 ## Installatie
 

@@ -132,6 +132,20 @@ Full documentation is available in the [docs/](docs/index.md) directory:
 - [Architecture](docs/architecture/overview.md) — Technical overview
 - [API Reference](docs/architecture/api-reference.md) — REST API endpoints
 
+## Translations
+
+RoomVox is translated in VoxCloud's Weblate. New strings are first translated by AI (Claude) and then reviewed by people in Weblate. Translations reach this repository as pull requests and ship with the next release. Translation maintainer: Rik Dekker.
+
+To fix or add a translation:
+
+1. Download `translationfiles/<language>/roomvox.po` from this repository. For a language that isn't there yet, start from the template `translationfiles/templates/roomvox.pot`.
+2. Edit it in a PO editor such as Poedit or Lokalize. Don't change the `msgid` lines. You can send back the whole file; we only use what changed.
+3. Mail it to info@voxcloud.nl, or open a pull request. We take the file from the pull request, and you close it afterwards. Its checks may fail; that's expected.
+4. Tell us once how you want to be credited: a name and a noreply address, such as your GitHub one.
+5. If you checked translations without changing them, tell us which. We mark them as reviewed, under your name.
+
+Spotted an error but don't want to edit the file? [Open an issue](https://github.com/nextcloud/RoomVox/issues).
+
 ## License
 
 AGPL-3.0-or-later

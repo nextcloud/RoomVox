@@ -53,6 +53,17 @@ RoomVox heeft geen runtime-Composer-dependencies, dus de tarball bevat terecht g
 
 **Certificaat en key moeten bij elkaar horen.** Vergelijk voor elke release de MD5 van je lokale public key met die van het certificaat in de App Store. Vraag nooit zomaar een nieuw certificaat aan: een nieuw certificaat trekt het oude in en breekt alles wat er nog op leunt.
 
+## Vertalingen
+
+RoomVox wordt vertaald in de Weblate van VoxCloud (component `voxcloud/roomvox`). `translationfiles/<lang>/roomvox.po` is de bron en Weblate de enige die erin schrijft, via pull requests vanaf de branch `l10n/weblate`; de automatische tests bouwen daaruit `l10n/<lang>.js|json`. De volledige stappen staan in [RELEASE_CHECKLIST.md § 2](../../RELEASE_CHECKLIST.md).
+
+Bij een release:
+
+- Nieuwe teksten krijgen een eerste vertaling door AI. Een mens keurt die goed op een reviewpagina voordat ze in Weblate komt; daar reviewen mensen haar daarna.
+- Merge de pull request van Weblate zodra `l10n sync` en `l10n gate` groen zijn, en bouw daarna pas de tarball.
+- De controle op bronteksten (`scripts/check-l10n-sync.js`) draait vóór elke `npm run build` en in de automatische tests op Forgejo. Faalt die op een nieuwe of gewijzigde tekst, draai dan `npm run pot` en commit `translationfiles/templates/roomvox.pot` samen met de manifesten `l10n/.source-strings.json` en `l10n/.source-count.json`.
+- Een foute vertaling verbeter je in Weblate, nooit in de repository.
+
 ## Het Nextcloud-plafond ophogen
 
 Ondersteuning voor een nieuwe Nextcloud-major volgt steeds dezelfde route: controleer de app tegen een **draaiende** instantie van die major — niet tegen de release notes — door elk `OCP\`-symbool dat de app importeert te resolven en elke class te laden, installeer en enable de app, en lees het log. Leg de audit vast onder `docs/architecture/`, verhoog dan pas `max-version` in `info.xml` plus het versienummer in beide versiebestanden, en smoke-test op de bijbehorende testserver.

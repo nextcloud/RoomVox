@@ -21,6 +21,8 @@
                     <label for="booking-room">{{ t('roomvox', 'Room') }} *</label>
                     <NcSelect
                         v-model="selectedRoom"
+                        input-id="booking-room"
+                        label-outside
                         :options="roomOptions"
                         :placeholder="// TRANSLATORS Placeholder of the room picker
                             t('roomvox', 'Select a room')"
@@ -80,13 +82,13 @@
                 </div>
 
                 <div class="modal-actions">
-                    <NcButton type="tertiary" @click="$emit('close')">
+                    <NcButton variant="tertiary" @click="$emit('close')">
                         <!-- TRANSLATORS Button: close the dialog without saving (not: cancel a booking) -->
                         {{ t('roomvox', 'Cancel') }}
                     </NcButton>
                     <NcButton
-                        type="primary"
-                        native-type="submit"
+                        variant="primary"
+                        type="submit"
                         :disabled="!isValid || loading">
                         <template v-if="loading">
                             <NcLoadingIcon :size="20" />

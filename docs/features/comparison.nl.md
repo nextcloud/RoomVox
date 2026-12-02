@@ -23,7 +23,7 @@ Hoeven ruimtes alleen in de agenda te verschijnen en volstaat het vrij/bezet-ant
 | Nextcloud | 32–35 | 31–35 (0.12) · 34–35 (1.0) |
 | PHP | 8.2+ | 8.1–8.5 (0.12) · 8.3–8.5 (1.0) |
 | Beheerinterface | Web-UI (beheerder) + persoonlijke pagina voor ruimtebeheerders | Web-UI in de beheerinstellingen (1.0: tonen, aanmaken, verwijderen) + `occ` |
-| Talen van de interface | Engels, Nederlands, Duits, Frans | Alleen Engels |
+| Talen van de interface | Engels, Deens, Nederlands, Frans, Duits (je- en u-vorm), Italiaans, Pools, Braziliaans-Portugees, Russisch, Spaans | Alleen Engels |
 | Wie beslist over een boeking | De eigen boekingsregels van RoomVox | De vrij/bezet-controle van de Nextcloud-server |
 
 ## Functievergelijking

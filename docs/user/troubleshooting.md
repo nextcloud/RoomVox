@@ -78,20 +78,20 @@ eM Client sometimes only sets the `LOCATION` field without adding the room as an
 
 ### Outlook's Scheduling Assistant shows no availability for a room
 
-Outlook shows free/busy only from Exchange or from an Internet Free/Busy (IFB) service, and RoomVox does not provide one. IFB add-ins for Nextcloud, such as NC Connector, look addresses up in Nextcloud's system address book. That address book lists users but not rooms, so colleagues show their availability and rooms show none. Booking is not affected: add the room as an attendee and send the invitation, and RoomVox accepts or declines it. To see beforehand whether a room is free, use Nextcloud Calendar.
+Outlook shows free/busy only from Exchange or from an Internet Free/Busy (IFB) service, and RoomVox does not provide one, so the Scheduling Assistant shows no availability for rooms. Booking is not affected: add the room as an attendee and send the invitation, and RoomVox accepts or declines it. To see beforehand whether a room is free, use Nextcloud Calendar.
 
 ## Language Issues
 
 ### Tour or notifications appear in the wrong language
 
-RoomVox is available in English, Dutch, German, and French. The language is determined by your Nextcloud language setting.
+RoomVox is available in English, Danish, Dutch, French, German (informal and formal), Italian, Polish, Brazilian Portuguese, Russian, and Spanish. The language is determined by your Nextcloud language setting.
 
 **Try:**
 
 1. Check your Nextcloud language in **Personal Settings → Language**
 2. Hard-refresh: `Ctrl+Shift+R` / `Cmd+Shift+R`
 
-If you'd like RoomVox in another language, contact your administrator — translations can be contributed via Transifex.
+If you'd like RoomVox in another language, contact your administrator. RoomVox is translated in VoxCloud's Weblate; new texts may appear in English until the next release. Found a translation error? Report it as an issue on [GitHub](https://github.com/nextcloud/RoomVox/issues).
 
 ## See Also
 

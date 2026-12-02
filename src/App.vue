@@ -563,6 +563,28 @@
                             <span class="room-type-id">{{ type.id }}</span>
                             <NcButton
                                 variant="tertiary"
+                                data-move="up"
+                                :aria-label="// TRANSLATORS Accessible name of the button that moves a room type or facility one place up in its list (icon only); read by screen readers
+                                    t('roomvox', 'Move up')"
+                                :disabled="index === 0"
+                                @click="moveItem(settings.roomTypes, index, -1, $event)">
+                                <template #icon>
+                                    <ChevronUp :size="20" />
+                                </template>
+                            </NcButton>
+                            <NcButton
+                                variant="tertiary"
+                                data-move="down"
+                                :aria-label="// TRANSLATORS Accessible name of the button that moves a room type or facility one place down in its list (icon only); read by screen readers
+                                    t('roomvox', 'Move down')"
+                                :disabled="index === settings.roomTypes.length - 1"
+                                @click="moveItem(settings.roomTypes, index, 1, $event)">
+                                <template #icon>
+                                    <ChevronDown :size="20" />
+                                </template>
+                            </NcButton>
+                            <NcButton
+                                variant="tertiary"
                                 :aria-label="t('roomvox', 'Delete')"
                                 :disabled="isRoomTypeInUse(type.id)"
                                 @click="removeRoomType(index)">
@@ -613,6 +635,26 @@
                             <span class="room-type-id">{{ facility.id }}</span>
                             <NcButton
                                 variant="tertiary"
+                                data-move="up"
+                                :aria-label="t('roomvox', 'Move up')"
+                                :disabled="index === 0"
+                                @click="moveItem(settings.facilities, index, -1, $event)">
+                                <template #icon>
+                                    <ChevronUp :size="20" />
+                                </template>
+                            </NcButton>
+                            <NcButton
+                                variant="tertiary"
+                                data-move="down"
+                                :aria-label="t('roomvox', 'Move down')"
+                                :disabled="index === settings.facilities.length - 1"
+                                @click="moveItem(settings.facilities, index, 1, $event)">
+                                <template #icon>
+                                    <ChevronDown :size="20" />
+                                </template>
+                            </NcButton>
+                            <NcButton
+                                variant="tertiary"
                                 :aria-label="t('roomvox', 'Delete')"
                                 :disabled="isFacilityInUse(facility.id)"
                                 @click="removeFacility(index)">
@@ -650,7 +692,7 @@
 </template>
 
 <script setup>
-import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
+import { ref, computed, nextTick, onMounted, onBeforeUnmount } from 'vue'
 import { showError, showSuccess } from '@nextcloud/dialogs'
 import { getLanguage } from '@nextcloud/l10n'
 import { t, n, asText } from './l10n.js'
@@ -669,6 +711,8 @@ import FolderMultiple from 'vue-material-design-icons/FolderMultiple.vue'
 import Close from 'vue-material-design-icons/Close.vue'
 import Plus from 'vue-material-design-icons/Plus.vue'
 import DragHorizontalVariant from 'vue-material-design-icons/DragHorizontalVariant.vue'
+import ChevronUp from 'vue-material-design-icons/ChevronUp.vue'
+import ChevronDown from 'vue-material-design-icons/ChevronDown.vue'
 import CalendarCheck from 'vue-material-design-icons/CalendarCheck.vue'
 import Cog from 'vue-material-design-icons/Cog.vue'
 import FileArrowUpDownOutline from 'vue-material-design-icons/FileArrowUpDownOutline.vue'
@@ -1263,6 +1307,28 @@ const onDragEnd = () => {
     }
     dragIndex.value = null
     dragOverIndex.value = null
+}
+
+// Move up / Move down: the way to reorder without dragging (WCAG 2.5.7,
+// design DESIGN-GUIDELINES §8). Saved through the same path as a drag.
+const moveItem = async (list, index, delta, event) => {
+    const target = index + delta
+    if (target < 0 || target >= list.length) {
+        return
+    }
+    const listElement = event?.target?.closest('ul')
+    const [moved] = list.splice(index, 1)
+    list.splice(target, 0, moved)
+    saveGlobalSettings()
+
+    // The row moved: keep the keyboard focus on the same button of the moved
+    // row, or on the other one when this one is now disabled at an end.
+    await nextTick()
+    const row = listElement?.children[target]
+    const action = delta < 0 ? 'up' : 'down'
+    const button = row?.querySelector(`[data-move="${action}"]:not([disabled])`)
+        || row?.querySelector('[data-move]:not([disabled])')
+    button?.focus()
 }
 
 // Facility helpers

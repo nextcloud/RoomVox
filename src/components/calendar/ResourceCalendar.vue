@@ -2,33 +2,41 @@
     <div class="resource-calendar">
         <div class="calendar-toolbar">
             <div class="toolbar-left">
-                <NcButton type="tertiary" @click="navigateDate(-1)">
+                <NcButton
+                    variant="tertiary"
+                    :aria-label="// TRANSLATORS Accessible name of the button that shows the previous day, week or month of the room calendar (icon only); read by screen readers
+                        t('roomvox', 'Previous')"
+                    @click="navigateDate(-1)">
                     <template #icon>
                         <ChevronLeft :size="20" />
                     </template>
                 </NcButton>
                 <span class="date-title">{{ dateTitle }}</span>
-                <NcButton type="tertiary" @click="navigateDate(1)">
+                <NcButton
+                    variant="tertiary"
+                    :aria-label="// TRANSLATORS Accessible name of the button that shows the next day, week or month of the room calendar (icon only); read by screen readers
+                        t('roomvox', 'Next')"
+                    @click="navigateDate(1)">
                     <template #icon>
                         <ChevronRight :size="20" />
                     </template>
                 </NcButton>
-                <NcButton type="tertiary" @click="goToToday">{{ t('roomvox', 'Today') }}</NcButton>
+                <NcButton variant="tertiary" @click="goToToday">{{ t('roomvox', 'Today') }}</NcButton>
             </div>
             <div class="toolbar-right">
                 <div class="view-selector">
                     <NcButton
-                        :type="currentView === 'resourceTimelineDay' ? 'primary' : 'tertiary'"
+                        :pressed="currentView === 'resourceTimelineDay'"
                         @click="changeView('resourceTimelineDay')">
                         {{ t('roomvox', 'Day') }}
                     </NcButton>
                     <NcButton
-                        :type="currentView === 'resourceTimelineWeek' ? 'primary' : 'tertiary'"
+                        :pressed="currentView === 'resourceTimelineWeek'"
                         @click="changeView('resourceTimelineWeek')">
                         {{ t('roomvox', 'Week') }}
                     </NcButton>
                     <NcButton
-                        :type="currentView === 'dayGridMonth' ? 'primary' : 'tertiary'"
+                        :pressed="currentView === 'dayGridMonth'"
                         @click="changeView('dayGridMonth')">
                         {{ t('roomvox', 'Month') }}
                     </NcButton>
