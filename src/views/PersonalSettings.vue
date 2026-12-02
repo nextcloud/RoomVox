@@ -44,7 +44,7 @@
                             <td>
                                 <NcChip
                                     :text="getRoleLabel(room.role)"
-                                    :type="getRoleVariant(room.role)"
+                                    :variant="getRoleVariant(room.role)"
                                     no-close />
                             </td>
                         </tr>
@@ -90,7 +90,9 @@
                             <td>
                                 <div class="booking-actions">
                                     <NcButton
-                                        type="success"
+                                        variant="success"
+                                        :aria-label="// TRANSLATORS Button: accept a booking request (verb)
+                                            t('roomvox', 'Accept')"
                                         :disabled="responding === booking.uid"
                                         @click="respond(booking.roomId, booking.uid, 'accept')">
                                         <template #icon>
@@ -98,7 +100,9 @@
                                         </template>
                                     </NcButton>
                                     <NcButton
-                                        type="error"
+                                        variant="error"
+                                        :aria-label="// TRANSLATORS Button: decline a booking request (verb)
+                                            t('roomvox', 'Decline')"
                                         :disabled="responding === booking.uid"
                                         @click="respond(booking.roomId, booking.uid, 'decline')">
                                         <template #icon>

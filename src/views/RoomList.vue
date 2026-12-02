@@ -5,20 +5,20 @@
             <div class="header-actions">
                 <NcTextField
                     v-model="searchQuery"
-                    :placeholder="// TRANSLATORS Placeholder of the room search field
+                    :label="// TRANSLATORS Label of the room search field
                         t('roomvox', 'Search rooms …')"
                     class="search-field"
                     trailing-button-icon="close"
                     :show-trailing-button="searchQuery !== ''"
                     @trailing-button-click="searchQuery = ''" />
-                <NcButton type="secondary" @click="$emit('create-group')">
+                <NcButton variant="secondary" @click="$emit('create-group')">
                     <template #icon>
                         <FolderPlus :size="20" />
                     </template>
                     <!-- TRANSLATORS Button: create a room group -->
                     {{ t('roomvox', 'New group') }}
                 </NcButton>
-                <NcButton type="primary" @click="$emit('create')">
+                <NcButton variant="primary" @click="$emit('create')">
                     <template #icon>
                         <Plus :size="20" />
                     </template>
@@ -36,7 +36,7 @@
                 <DoorOpen :size="64" />
             </template>
             <template #action>
-                <NcButton type="primary" @click="$emit('create')">
+                <NcButton variant="primary" @click="$emit('create')">
                     {{ t('roomvox', 'New room') }}
                 </NcButton>
             </template>
@@ -62,14 +62,19 @@
                  :key="group.id"
                  class="room-group"
                  :class="{ 'room-group--empty': groupedRooms[group.id]?.length === 0 }">
-                <div class="room-group__header" @click="toggleGroup(group.id)">
-                    <ChevronRight v-if="!expandedGroups.has(group.id)" :size="20" class="chevron" />
-                    <ChevronDown v-else :size="20" class="chevron" />
-                    <FolderMultiple :size="18" />
-                    <span class="room-group__name">{{ group.name }}</span>
-                    <NcCounterBubble v-if="filteredGroupRooms(group.id).length > 0" class="room-group__count" :count="filteredGroupRooms(group.id).length" />
-                    <span class="room-group__spacer" />
-                    <div class="room-group__actions" @click.stop>
+                <div class="room-group__header">
+                    <button type="button"
+                        class="room-group__toggle"
+                        :aria-expanded="expandedGroups.has(group.id) ? 'true' : 'false'"
+                        @click="toggleGroup(group.id)">
+                        <ChevronRight v-if="!expandedGroups.has(group.id)" :size="20" class="chevron" />
+                        <ChevronDown v-else :size="20" class="chevron" />
+                        <FolderMultiple :size="18" />
+                        <span class="room-group__name">{{ group.name }}</span>
+                        <NcCounterBubble v-if="filteredGroupRooms(group.id).length > 0" class="room-group__count" :count="filteredGroupRooms(group.id).length" />
+                        <span class="room-group__spacer" />
+                    </button>
+                    <div class="room-group__actions">
                         <NcActions :aria-label="// TRANSLATORS Accessible name of the actions menu button; {name} is a room group name; read by screen readers
                             t('roomvox', 'Actions for group {name}', { name: group.name }, asText)">
                             <NcActionButton @click="$emit('edit-group', group)">
@@ -99,42 +104,42 @@
                             </colgroup>
                             <thead>
                                 <tr>
-                                    <th @click="toggleSort('name')">
-                                        <span class="th-sortable">
+                                    <th :aria-sort="ariaSort('name')">
+                                        <NcButton variant="tertiary" class="th-sortable" @click="toggleSort('name')">
                                             {{ t('roomvox', 'Name') }}
                                             <ChevronUp v-if="sortBy === 'name' && sortDir === 'asc'" :size="14" />
                                             <ChevronDown v-else-if="sortBy === 'name' && sortDir === 'desc'" :size="14" />
-                                        </span>
+                                        </NcButton>
                                     </th>
-                                    <th @click="toggleSort('roomNumber')">
-                                        <span class="th-sortable">
+                                    <th :aria-sort="ariaSort('roomNumber')">
+                                        <NcButton variant="tertiary" class="th-sortable" @click="toggleSort('roomNumber')">
                                             <!-- TRANSLATORS Column heading in the room list: the room number, abbreviated -->
                                             {{ t('roomvox', 'Room nr.') }}
                                             <ChevronUp v-if="sortBy === 'roomNumber' && sortDir === 'asc'" :size="14" />
                                             <ChevronDown v-else-if="sortBy === 'roomNumber' && sortDir === 'desc'" :size="14" />
-                                        </span>
+                                        </NcButton>
                                     </th>
-                                    <th @click="toggleSort('roomType')">
-                                        <span class="th-sortable">
+                                    <th :aria-sort="ariaSort('roomType')">
+                                        <NcButton variant="tertiary" class="th-sortable" @click="toggleSort('roomType')">
                                             {{ t('roomvox', 'Type') }}
                                             <ChevronUp v-if="sortBy === 'roomType' && sortDir === 'asc'" :size="14" />
                                             <ChevronDown v-else-if="sortBy === 'roomType' && sortDir === 'desc'" :size="14" />
-                                        </span>
+                                        </NcButton>
                                     </th>
-                                    <th @click="toggleSort('address')">
-                                        <span class="th-sortable">
+                                    <th :aria-sort="ariaSort('address')">
+                                        <NcButton variant="tertiary" class="th-sortable" @click="toggleSort('address')">
                                             <!-- TRANSLATORS Column header -->
                                             {{ t('roomvox', 'Address') }}
                                             <ChevronUp v-if="sortBy === 'address' && sortDir === 'asc'" :size="14" />
                                             <ChevronDown v-else-if="sortBy === 'address' && sortDir === 'desc'" :size="14" />
-                                        </span>
+                                        </NcButton>
                                     </th>
-                                    <th @click="toggleSort('capacity')">
-                                        <span class="th-sortable">
+                                    <th :aria-sort="ariaSort('capacity')">
+                                        <NcButton variant="tertiary" class="th-sortable" @click="toggleSort('capacity')">
                                             {{ t('roomvox', 'Capacity') }}
                                             <ChevronUp v-if="sortBy === 'capacity' && sortDir === 'asc'" :size="14" />
                                             <ChevronDown v-else-if="sortBy === 'capacity' && sortDir === 'desc'" :size="14" />
-                                        </span>
+                                        </NcButton>
                                     </th>
                                     <!-- TRANSLATORS Column header: bookings are accepted without approval -->
                                     <th>{{ t('roomvox', 'Auto-accept') }}</th>
@@ -212,14 +217,19 @@
 
             <!-- Ungrouped rooms -->
             <div v-if="filteredUngroupedRooms.length > 0" class="room-group room-group--ungrouped">
-                <div class="room-group__header" @click="toggleGroup('__ungrouped')">
-                    <ChevronRight v-if="!expandedGroups.has('__ungrouped')" :size="20" class="chevron" />
-                    <ChevronDown v-else :size="20" class="chevron" />
-                    <FolderMultiple :size="18" />
-                    <!-- TRANSLATORS Heading above rooms that belong to no room group -->
-                    <span class="room-group__name">{{ t('roomvox', 'Ungrouped rooms') }}</span>
-                    <NcCounterBubble class="room-group__count" :count="filteredUngroupedRooms.length" />
-                    <span class="room-group__spacer" />
+                <div class="room-group__header">
+                    <button type="button"
+                        class="room-group__toggle"
+                        :aria-expanded="expandedGroups.has('__ungrouped') ? 'true' : 'false'"
+                        @click="toggleGroup('__ungrouped')">
+                        <ChevronRight v-if="!expandedGroups.has('__ungrouped')" :size="20" class="chevron" />
+                        <ChevronDown v-else :size="20" class="chevron" />
+                        <FolderMultiple :size="18" />
+                        <!-- TRANSLATORS Heading above rooms that belong to no room group -->
+                        <span class="room-group__name">{{ t('roomvox', 'Ungrouped rooms') }}</span>
+                        <NcCounterBubble class="room-group__count" :count="filteredUngroupedRooms.length" />
+                        <span class="room-group__spacer" />
+                    </button>
                 </div>
 
                 <div v-if="expandedGroups.has('__ungrouped')" class="room-group__body">
@@ -237,41 +247,41 @@
                             </colgroup>
                             <thead>
                                 <tr>
-                                    <th @click="toggleSort('name')">
-                                        <span class="th-sortable">
+                                    <th :aria-sort="ariaSort('name')">
+                                        <NcButton variant="tertiary" class="th-sortable" @click="toggleSort('name')">
                                             {{ t('roomvox', 'Name') }}
                                             <ChevronUp v-if="sortBy === 'name' && sortDir === 'asc'" :size="14" />
                                             <ChevronDown v-else-if="sortBy === 'name' && sortDir === 'desc'" :size="14" />
-                                        </span>
+                                        </NcButton>
                                     </th>
-                                    <th @click="toggleSort('roomNumber')">
-                                        <span class="th-sortable">
+                                    <th :aria-sort="ariaSort('roomNumber')">
+                                        <NcButton variant="tertiary" class="th-sortable" @click="toggleSort('roomNumber')">
                                             <!-- TRANSLATORS Column heading in the room list: the room number, abbreviated -->
                                             {{ t('roomvox', 'Room nr.') }}
                                             <ChevronUp v-if="sortBy === 'roomNumber' && sortDir === 'asc'" :size="14" />
                                             <ChevronDown v-else-if="sortBy === 'roomNumber' && sortDir === 'desc'" :size="14" />
-                                        </span>
+                                        </NcButton>
                                     </th>
-                                    <th @click="toggleSort('roomType')">
-                                        <span class="th-sortable">
+                                    <th :aria-sort="ariaSort('roomType')">
+                                        <NcButton variant="tertiary" class="th-sortable" @click="toggleSort('roomType')">
                                             {{ t('roomvox', 'Type') }}
                                             <ChevronUp v-if="sortBy === 'roomType' && sortDir === 'asc'" :size="14" />
                                             <ChevronDown v-else-if="sortBy === 'roomType' && sortDir === 'desc'" :size="14" />
-                                        </span>
+                                        </NcButton>
                                     </th>
-                                    <th @click="toggleSort('address')">
-                                        <span class="th-sortable">
+                                    <th :aria-sort="ariaSort('address')">
+                                        <NcButton variant="tertiary" class="th-sortable" @click="toggleSort('address')">
                                             {{ t('roomvox', 'Address') }}
                                             <ChevronUp v-if="sortBy === 'address' && sortDir === 'asc'" :size="14" />
                                             <ChevronDown v-else-if="sortBy === 'address' && sortDir === 'desc'" :size="14" />
-                                        </span>
+                                        </NcButton>
                                     </th>
-                                    <th @click="toggleSort('capacity')">
-                                        <span class="th-sortable">
+                                    <th :aria-sort="ariaSort('capacity')">
+                                        <NcButton variant="tertiary" class="th-sortable" @click="toggleSort('capacity')">
                                             {{ t('roomvox', 'Capacity') }}
                                             <ChevronUp v-if="sortBy === 'capacity' && sortDir === 'asc'" :size="14" />
                                             <ChevronDown v-else-if="sortBy === 'capacity' && sortDir === 'desc'" :size="14" />
-                                        </span>
+                                        </NcButton>
                                     </th>
                                     <th>{{ t('roomvox', 'Auto-accept') }}</th>
                                     <th>{{ t('roomvox', 'Status') }}</th>
@@ -409,6 +419,11 @@ const toggleGroup = (groupId) => {
         expandedGroups.value.add(groupId)
     }
 }
+
+// aria-sort on the sorted column; the chevron beside its name is only visual.
+const ariaSort = (column) => sortBy.value === column
+    ? (sortDir.value === 'asc' ? 'ascending' : 'descending')
+    : 'none'
 
 const toggleSort = (column) => {
     if (sortBy.value === column) {
@@ -656,20 +671,26 @@ const handleMoveToGroup = (room, groupId) => {
     hyphens: manual;
 }
 
-.room-list__table th:has(.th-sortable) {
-    cursor: pointer;
-    user-select: none;
+.th-sortable {
+    min-width: 0;
 }
 
-.th-sortable {
+/* The group toggle is a real button; core styles every <button>, so start
+   from nothing and keep a visible focus ring. */
+.room-group__toggle {
+    all: unset;
     display: flex;
+    flex: 1 1 auto;
     min-width: 0;
     align-items: center;
-    gap: 4px;
+    gap: var(--default-grid-baseline);
+    cursor: pointer;
 }
 
-.room-list__table th:has(.th-sortable):hover {
-    color: var(--color-main-text);
+.room-group__toggle:focus-visible {
+    outline: 2px solid var(--color-main-text);
+    outline-offset: 2px;
+    border-radius: var(--border-radius);
 }
 
 .th-actions {
