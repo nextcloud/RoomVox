@@ -17,8 +17,9 @@ use OCP\Migration\IRepairStep;
  *    by default; from this version on nothing is sent until an administrator
  *    agrees. An explicit 'true' stays.
  * 2. While the question is open, it is queued in the notification bell of
- *    every administrator -- once per app version, the way Nextcloud's own
- *    survey_client asks. Never after "Never ask again".
+ *    every administrator -- at most once per minor version and no sooner than
+ *    six months after it was last asked (TelemetryConsentService). Never after
+ *    "Never ask again", and never on a server without internet access.
  *
  * Safe to run more than once.
  */

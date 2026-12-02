@@ -11,10 +11,10 @@ After RoomVox is installed or upgraded, every Nextcloud administrator gets a not
 | Answer | Effect |
 |---|---|
 | **Share usage statistics** | Usage statistics are switched on |
-| **Not now** | They stay off; you are asked again with the next RoomVox version |
+| **Not now** | They stay off; you are asked again with a later minor version of RoomVox (such as 1.7.0, not 1.6.3), no sooner than six months on |
 | **Never ask again** | They stay off; you are not asked again |
 
-Regular users are never asked. Installations upgraded from a version before 1.6.0 that never made a choice are switched off by the upgrade; an explicit "on" is kept.
+Regular users are never asked, and a server without internet access (`has_internet_connection` set to `false`) is not asked at all. Installations upgraded from a version before 1.6.0 that never made a choice are switched off by the upgrade; an explicit "on" is kept.
 
 ## What is sent
 

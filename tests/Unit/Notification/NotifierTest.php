@@ -19,6 +19,8 @@ use OCP\Notification\INotification;
 use OCP\Notification\UnknownNotificationException;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
+use OCP\AppFramework\Utility\ITimeFactory;
+use OCP\IConfig;
 
 /**
  * The usage-statistics question in the notification bell (TELEMETRY.md §2).
@@ -63,6 +65,8 @@ class NotifierTest extends TestCase {
             $notifications,
             $this->createMock(IGroupManager::class),
             $this->createMock(LoggerInterface::class),
+            $this->createMock(IConfig::class),
+            $this->createMock(ITimeFactory::class),
         );
 
         return new Notifier($factory, $url, $telemetry, $consent);

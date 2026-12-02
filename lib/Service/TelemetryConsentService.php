@@ -5,7 +5,9 @@ declare(strict_types=1);
 namespace OCA\RoomVox\Service;
 
 use OCA\RoomVox\AppInfo\Application;
+use OCP\AppFramework\Utility\ITimeFactory;
 use OCP\IAppConfig;
+use OCP\IConfig;
 use OCP\IGroupManager;
 use OCP\Notification\IManager as INotificationManager;
 use OCP\Notification\INotification;
@@ -17,16 +19,22 @@ use Psr\Log\LoggerInterface;
  *
  * Follows the VoxCloud telemetry rules (design TELEMETRY.md 1.1.0, §2):
  * nothing is sent until an administrator says yes, a missing choice reads as
- * "no", and the question goes to administrators through the notification bell
- * at most once per app version.
+ * "no", and the question goes to administrators through the notification bell.
+ * When it is asked again follows the current rules (TELEMETRY.md, "Asking
+ * again"): at most once per minor version, no sooner than six months after it
+ * was last asked, and never on a server without internet access.
  *
- * All state lives in four appconfig keys and nothing is stored per user.
+ * All state lives in appconfig keys and nothing is stored per user.
  */
 class TelemetryConsentService {
     public const KEY_ENABLED = 'telemetry_enabled';
     public const KEY_CONSENT_SCHEMA = 'telemetry_consent_schema';
     public const KEY_ASKED_VERSION = 'telemetry_asked_version';
+    public const KEY_ASKED_AT = 'telemetry_asked_at';
     public const KEY_NEVER_ASK = 'telemetry_never_ask';
+
+    /** The question waits at least this long after it was last asked. */
+    public const ASK_AGAIN_AFTER = '+6 months';
 
     public const NOTIFICATION_SUBJECT = 'telemetry_consent';
     public const NOTIFICATION_OBJECT_TYPE = 'telemetry';
@@ -37,6 +45,8 @@ class TelemetryConsentService {
         private INotificationManager $notificationManager,
         private IGroupManager $groupManager,
         private LoggerInterface $logger,
+        private IConfig $config,
+        private ITimeFactory $timeFactory,
     ) {
     }
 
@@ -92,7 +102,8 @@ class TelemetryConsentService {
     }
 
     /**
-     * "Not now": nothing changes; the question returns with the next version.
+     * "Not now": nothing changes; the question returns with a later minor
+     * version, no sooner than six months on.
      */
     public function postpone(): void {
         $this->dismissNotifications();
@@ -147,7 +158,16 @@ class TelemetryConsentService {
     }
 
     /**
-     * Queue the question for every administrator, once per app version.
+     * Queue the question for every administrator, if it is due.
+     *
+     * It is due while the question is open (needsAsking()), the server has
+     * internet access, this is a minor version that was not asked in yet, and
+     * at least six months have passed since the question was last queued.
+     *
+     * Up to 1.6.1 the question was queued once per app version and its time
+     * was not recorded. An installation asked under that rule gets the current
+     * time recorded instead of the question, so a patch release such as 1.6.2
+     * does not ask again and the next question waits six months.
      *
      * @return int the number of administrators notified
      */
@@ -155,8 +175,26 @@ class TelemetryConsentService {
         if (!$this->needsAsking()) {
             return 0;
         }
-        if ($this->appConfig->getValueString(Application::APP_ID, self::KEY_ASKED_VERSION, '') === $appVersion) {
+        if (!$this->config->getSystemValueBool('has_internet_connection', true)) {
             return 0;
+        }
+
+        $now = $this->timeFactory->getTime();
+        $askedVersion = $this->appConfig->getValueString(Application::APP_ID, self::KEY_ASKED_VERSION, '');
+        $hasAskedAt = $this->appConfig->hasKey(Application::APP_ID, self::KEY_ASKED_AT, null);
+        if ($askedVersion !== '' && !$hasAskedAt) {
+            $this->appConfig->setValueString(Application::APP_ID, self::KEY_ASKED_AT, (string)$now);
+            return 0;
+        }
+        if ($askedVersion !== '' && self::minorVersion($askedVersion) === self::minorVersion($appVersion)) {
+            return 0;
+        }
+        if ($hasAskedAt) {
+            $askedAt = (int)$this->appConfig->getValueString(Application::APP_ID, self::KEY_ASKED_AT, '0');
+            $due = (new \DateTimeImmutable('@' . $askedAt))->modify(self::ASK_AGAIN_AFTER)->getTimestamp();
+            if ($now < $due) {
+                return 0;
+            }
         }
 
         // The question from an earlier version may still be unanswered; the
@@ -177,7 +215,15 @@ class TelemetryConsentService {
         }
 
         $this->appConfig->setValueString(Application::APP_ID, self::KEY_ASKED_VERSION, $appVersion);
+        $this->appConfig->setValueString(Application::APP_ID, self::KEY_ASKED_AT, (string)$now);
         return $notified;
+    }
+
+    /**
+     * "1.6.2" → "1.6". A version without a minor part stands for itself.
+     */
+    private static function minorVersion(string $version): string {
+        return implode('.', array_slice(explode('.', $version), 0, 2));
     }
 
     /**

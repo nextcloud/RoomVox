@@ -8,6 +8,8 @@ use OCA\RoomVox\Migration\QueueTelemetryConsent;
 use OCA\RoomVox\Service\TelemetryConsentService;
 use OCA\RoomVox\Tests\Unit\Support\InMemoryAppConfig;
 use OCP\App\IAppManager;
+use OCP\AppFramework\Utility\ITimeFactory;
+use OCP\IConfig;
 use OCP\IGroup;
 use OCP\IGroupManager;
 use OCP\IUser;
@@ -29,11 +31,17 @@ class TelemetryConsentServiceTest extends TestCase {
     /** @var string[] users notified, in order */
     private array $notified = [];
     private int $processed = 0;
+    /** The clock the service reads. */
+    private int $now = 0;
+    /** The server's has_internet_connection setting. */
+    private bool $online = true;
 
     protected function setUp(): void {
         $this->appValues = [];
         $this->notified = [];
         $this->processed = 0;
+        $this->now = (new \DateTimeImmutable('2026-12-02 10:00:00 UTC'))->getTimestamp();
+        $this->online = true;
 
         $this->notifications = $this->createMock(INotificationManager::class);
         $this->notifications->method('createNotification')->willReturnCallback(function () {
@@ -72,12 +80,25 @@ class TelemetryConsentServiceTest extends TestCase {
     }
 
     private function consent(): TelemetryConsentService {
+        $config = $this->createMock(IConfig::class);
+        $config->method('getSystemValueBool')->willReturnCallback(
+            fn (string $key, bool $default = false) => $key === 'has_internet_connection' ? $this->online : $default
+        );
+        $time = $this->createMock(ITimeFactory::class);
+        $time->method('getTime')->willReturnCallback(fn () => $this->now);
+
         return new TelemetryConsentService(
             $this->createInMemoryAppConfig(),
             $this->notifications,
             $this->groupManager,
             $this->createMock(LoggerInterface::class),
+            $config,
+            $time,
         );
+    }
+
+    private function advance(string $modifier): void {
+        $this->now = (new \DateTimeImmutable('@' . $this->now))->modify($modifier)->getTimestamp();
     }
 
     private function runRepairStep(string $version = '1.6.0'): void {
@@ -139,22 +160,67 @@ class TelemetryConsentServiceTest extends TestCase {
         $this->assertFalse($this->consent()->switchOffUndecided(), 'nothing to write');
     }
 
-    public function testRepairAsksEveryEnabledAdministratorOncePerVersion(): void {
-        $this->runRepairStep('1.6.0');
+    public function testAFreshInstallationAsksEveryEnabledAdministratorAndRecordsWhen(): void {
+        $this->runRepairStep('1.6.2');
         $this->assertSame(['alice', 'bob'], $this->notified);
-        $this->assertSame('1.6.0', $this->appValues['telemetry_asked_version']);
+        $this->assertSame('1.6.2', $this->appValues['telemetry_asked_version']);
+        $this->assertSame((string)$this->now, $this->appValues['telemetry_asked_at']);
 
-        $this->runRepairStep('1.6.0');
+        $this->runRepairStep('1.6.2');
         $this->assertSame(['alice', 'bob'], $this->notified, 'asked twice for one version');
+    }
 
+    /**
+     * Up to 1.6.1 the question came once per app version and its time was not
+     * recorded. Upgrading such an installation records the time instead of
+     * asking, so 1.6.2 does not ask again and the next question waits.
+     */
+    public function testAnInstallationAskedUnderTheOldRuleIsNotAskedAgainAtUpgrade(): void {
+        $this->appValues['telemetry_enabled'] = 'false';
+        $this->appValues['telemetry_asked_version'] = '1.6.1';
+
+        $this->runRepairStep('1.6.2');
+
+        $this->assertSame([], $this->notified);
+        $this->assertSame((string)$this->now, $this->appValues['telemetry_asked_at']);
+        $this->assertSame('1.6.1', $this->appValues['telemetry_asked_version']);
+    }
+
+    public function testAPatchReleaseNeverAsksAgain(): void {
+        $this->runRepairStep('1.6.0');
+        $this->advance('+1 year');
+        $this->runRepairStep('1.6.3');
+
+        $this->assertSame(['alice', 'bob'], $this->notified, 'asked again within one minor version');
+    }
+
+    public function testANewMinorVersionWaitsSixMonths(): void {
+        $this->runRepairStep('1.6.0');
+
+        $this->advance('+5 months');
         $this->runRepairStep('1.7.0');
+        $this->assertSame(['alice', 'bob'], $this->notified, 'asked again within six months');
+
+        $this->advance('+1 month');
+        $this->runRepairStep('1.7.1');
         $this->assertSame(['alice', 'bob', 'alice', 'bob'], $this->notified);
-        $this->assertSame('1.7.0', $this->appValues['telemetry_asked_version']);
+        $this->assertSame('1.7.1', $this->appValues['telemetry_asked_version']);
+        $this->assertSame((string)$this->now, $this->appValues['telemetry_asked_at']);
+    }
+
+    public function testNoQuestionWithoutInternetAccess(): void {
+        $this->online = false;
+        $this->runRepairStep('1.6.2');
+
+        $this->assertSame([], $this->notified);
+        $this->assertArrayNotHasKey('telemetry_asked_version', $this->appValues);
+        $this->assertArrayNotHasKey('telemetry_asked_at', $this->appValues);
     }
 
     public function testRepairNeverAsksAfterNeverAskAgain(): void {
         $this->appValues['telemetry_never_ask'] = 'true';
         $this->runRepairStep('1.6.0');
+        $this->advance('+1 year');
         $this->runRepairStep('1.7.0');
 
         $this->assertSame([], $this->notified);
