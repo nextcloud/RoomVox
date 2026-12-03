@@ -6,7 +6,7 @@
                 <div class="stat-value">{{ stats.today }}</div>
                 <div class="stat-label">{{ t('roomvox', 'Today') }}</div>
             </div>
-            <div class="stat-card stat-card--warning" @click="statusFilter = 'pending'">
+            <div class="stat-card stat-card--warning">
                 <div class="stat-value">{{ stats.pending }}</div>
                 <div class="stat-label">{{ t('roomvox', 'Pending') }}</div>
             </div>
@@ -23,57 +23,62 @@
                     v-model="selectedRoom"
                     :options="roomOptions"
                     :placeholder="t('roomvox', 'All rooms')"
+                    :aria-label-combobox="// TRANSLATORS Accessible name of the room filter above the bookings list; read by screen readers
+                        t('roomvox', 'Room')"
                     label="label"
                     track-by="id"
                     :clearable="true"
                     class="room-filter" />
 
-                <div class="status-tabs">
-                    <button
-                        v-for="tab in statusTabs"
+                <!-- A radio group: the row has a name and the chosen filter is its
+                     checked state. The number pending is on the stat card above. -->
+                <NcRadioGroup v-model="statusFilter"
+                    class="filter-group"
+                    :label="t('roomvox', 'Status')"
+                    hide-label>
+                    <NcRadioGroupButton v-for="tab in statusTabs"
                         :key="tab.value"
-                        :class="['status-tab', { active: statusFilter === tab.value }]"
-                        @click="statusFilter = tab.value">
-                        {{ tab.label }}
-                        <span v-if="tab.value === 'pending' && stats.pending > 0" class="tab-badge">
-                            {{ stats.pending }}
-                        </span>
-                    </button>
-                </div>
+                        :value="tab.value"
+                        :label="tab.label" />
+                </NcRadioGroup>
             </div>
         </div>
 
         <!-- Date range + View toggle row -->
         <div class="filters-row">
             <div class="filters-left">
-                <div class="status-tabs">
-                    <button
-                        v-for="tab in dateRangeTabs"
+                <NcRadioGroup v-model="dateRange"
+                    class="filter-group"
+                    :label="// TRANSLATORS Accessible name of the row of date filters above the bookings list (Upcoming, This week, This month, All, Past); read by screen readers
+                        t('roomvox', 'Period')"
+                    hide-label>
+                    <NcRadioGroupButton v-for="tab in dateRangeTabs"
                         :key="tab.value"
-                        :class="['status-tab', { active: dateRange === tab.value }]"
-                        @click="dateRange = tab.value">
-                        {{ tab.label }}
-                    </button>
-                </div>
+                        :value="tab.value"
+                        :label="tab.label" />
+                </NcRadioGroup>
             </div>
 
             <div class="filters-right">
-                <div class="view-toggle">
-                    <button
-                        :class="['view-btn', { active: viewMode === 'list' }]"
-                        @click="viewMode = 'list'"
-                        :title="// TRANSLATORS Tooltip of an icon button; also read by screen readers
+                <NcRadioGroup v-model="viewMode"
+                    :label="// TRANSLATORS Accessible name of the switch between the list and the calendar of bookings (noun); read by screen readers
+                        t('roomvox', 'View')"
+                    hide-label>
+                    <NcRadioGroupButton value="list"
+                        :aria-label="// TRANSLATORS Accessible name of an icon-only option; read by screen readers
                             t('roomvox', 'List view')">
-                        <FormatListBulleted :size="20" />
-                    </button>
-                    <button
-                        :class="['view-btn', { active: viewMode === 'calendar' }]"
-                        @click="viewMode = 'calendar'"
-                        :title="// TRANSLATORS Tooltip of an icon button; also read by screen readers
+                        <template #icon>
+                            <FormatListBulleted :size="20" />
+                        </template>
+                    </NcRadioGroupButton>
+                    <NcRadioGroupButton value="calendar"
+                        :aria-label="// TRANSLATORS Accessible name of an icon-only option; read by screen readers
                             t('roomvox', 'Calendar view')">
-                        <CalendarMonth :size="20" />
-                    </button>
-                </div>
+                        <template #icon>
+                            <CalendarMonth :size="20" />
+                        </template>
+                    </NcRadioGroupButton>
+                </NcRadioGroup>
             </div>
         </div>
 
@@ -106,34 +111,46 @@
                 </colgroup>
                 <thead>
                     <tr>
-                        <th class="th-sortable" @click="toggleSort('summary')">
-                            <!-- TRANSLATORS Column header: the booking title -->
-                            {{ t('roomvox', 'Event') }}
-                            <span v-if="sortField === 'summary'" class="sort-icon">{{ sortDirection === 'asc' ? '▲' : '▼' }}</span>
+                        <th class="th-sortable" :aria-sort="ariaSort('summary')">
+                            <NcButton variant="tertiary" class="sort-button" @click="toggleSort('summary')">
+                                <!-- TRANSLATORS Column header: the booking title -->
+                                {{ t('roomvox', 'Event') }}
+                                <span v-if="sortField === 'summary'" class="sort-icon" aria-hidden="true">{{ sortDirection === 'asc' ? '▲' : '▼' }}</span>
+                            </NcButton>
                         </th>
-                        <th class="th-sortable" @click="toggleSort('roomName')">
-                            {{ t('roomvox', 'Room') }}
-                            <span v-if="sortField === 'roomName'" class="sort-icon">{{ sortDirection === 'asc' ? '▲' : '▼' }}</span>
+                        <th class="th-sortable" :aria-sort="ariaSort('roomName')">
+                            <NcButton variant="tertiary" class="sort-button" @click="toggleSort('roomName')">
+                                {{ t('roomvox', 'Room') }}
+                                <span v-if="sortField === 'roomName'" class="sort-icon" aria-hidden="true">{{ sortDirection === 'asc' ? '▲' : '▼' }}</span>
+                            </NcButton>
                         </th>
-                        <th class="th-sortable" @click="toggleSort('roomLocation')">
-                            <!-- TRANSLATORS Column header and heading -->
-                            {{ t('roomvox', 'Location') }}
-                            <span v-if="sortField === 'roomLocation'" class="sort-icon">{{ sortDirection === 'asc' ? '▲' : '▼' }}</span>
+                        <th class="th-sortable" :aria-sort="ariaSort('roomLocation')">
+                            <NcButton variant="tertiary" class="sort-button" @click="toggleSort('roomLocation')">
+                                <!-- TRANSLATORS Column header and heading -->
+                                {{ t('roomvox', 'Location') }}
+                                <span v-if="sortField === 'roomLocation'" class="sort-icon" aria-hidden="true">{{ sortDirection === 'asc' ? '▲' : '▼' }}</span>
+                            </NcButton>
                         </th>
-                        <th class="th-sortable" @click="toggleSort('dtstart')">
-                            <!-- TRANSLATORS Column header: date and time of the booking -->
-                            {{ t('roomvox', 'When') }}
-                            <span v-if="sortField === 'dtstart'" class="sort-icon">{{ sortDirection === 'asc' ? '▲' : '▼' }}</span>
+                        <th class="th-sortable" :aria-sort="ariaSort('dtstart')">
+                            <NcButton variant="tertiary" class="sort-button" @click="toggleSort('dtstart')">
+                                <!-- TRANSLATORS Column header: date and time of the booking -->
+                                {{ t('roomvox', 'When') }}
+                                <span v-if="sortField === 'dtstart'" class="sort-icon" aria-hidden="true">{{ sortDirection === 'asc' ? '▲' : '▼' }}</span>
+                            </NcButton>
                         </th>
-                        <th class="th-sortable" @click="toggleSort('organizerName')">
-                            <!-- TRANSLATORS Column header: the person who booked -->
-                            {{ t('roomvox', 'Organizer') }}
-                            <span v-if="sortField === 'organizerName'" class="sort-icon">{{ sortDirection === 'asc' ? '▲' : '▼' }}</span>
+                        <th class="th-sortable" :aria-sort="ariaSort('organizerName')">
+                            <NcButton variant="tertiary" class="sort-button" @click="toggleSort('organizerName')">
+                                <!-- TRANSLATORS Column header: the person who booked -->
+                                {{ t('roomvox', 'Organizer') }}
+                                <span v-if="sortField === 'organizerName'" class="sort-icon" aria-hidden="true">{{ sortDirection === 'asc' ? '▲' : '▼' }}</span>
+                            </NcButton>
                         </th>
-                        <th class="th-sortable" @click="toggleSort('partstat')">
-                            <!-- TRANSLATORS Column header -->
-                            {{ t('roomvox', 'Status') }}
-                            <span v-if="sortField === 'partstat'" class="sort-icon">{{ sortDirection === 'asc' ? '▲' : '▼' }}</span>
+                        <th class="th-sortable" :aria-sort="ariaSort('partstat')">
+                            <NcButton variant="tertiary" class="sort-button" @click="toggleSort('partstat')">
+                                <!-- TRANSLATORS Column header -->
+                                {{ t('roomvox', 'Status') }}
+                                <span v-if="sortField === 'partstat'" class="sort-icon" aria-hidden="true">{{ sortDirection === 'asc' ? '▲' : '▼' }}</span>
+                            </NcButton>
                         </th>
                         <!-- TRANSLATORS Column header above the action buttons -->
                         <th class="th-actions">{{ t('roomvox', 'Actions') }}</th>
@@ -155,14 +172,16 @@
                         <td>
                             <NcChip
                                 :text="getStatusLabel(booking.partstat)"
-                                :type="getStatusType(booking.partstat)"
+                                :variant="getStatusType(booking.partstat)"
                                 no-close />
                         </td>
                         <td>
                             <div class="booking-actions">
                                 <template v-if="booking.partstat === 'TENTATIVE'">
                                     <NcButton
-                                        type="success"
+                                        variant="success"
+                                        :aria-label="// TRANSLATORS Button: accept a booking request (verb)
+                                            t('roomvox', 'Accept')"
                                         :disabled="responding === booking.uid"
                                         @click="respond(booking.roomId, booking.uid, 'accept')">
                                         <template #icon>
@@ -170,7 +189,9 @@
                                         </template>
                                     </NcButton>
                                     <NcButton
-                                        type="error"
+                                        variant="error"
+                                        :aria-label="// TRANSLATORS Button: decline a booking request (verb)
+                                            t('roomvox', 'Decline')"
                                         :disabled="responding === booking.uid"
                                         @click="respond(booking.roomId, booking.uid, 'decline')">
                                         <template #icon>
@@ -179,16 +200,16 @@
                                     </NcButton>
                                 </template>
                                 <NcButton
-                                    type="tertiary"
+                                    variant="tertiary"
                                     :href="getCalendarLink(booking)"
-                                    :title="t('roomvox', 'Open in Calendar')">
+                                    :aria-label="t('roomvox', 'Open in Calendar')">
                                     <template #icon>
                                         <OpenInNew :size="20" />
                                     </template>
                                 </NcButton>
                                 <NcButton
-                                    type="tertiary"
-                                    :title="t('roomvox', 'Cancel booking')"
+                                    variant="tertiary"
+                                    :aria-label="t('roomvox', 'Cancel booking')"
                                     @click="confirmDelete(booking)">
                                     <template #icon>
                                         <Delete :size="20" />
@@ -226,16 +247,16 @@
                 <p>{{ formatRelativeDate(deleteTarget?.dtstart) }} {{ formatTime(deleteTarget?.dtstart) }} – {{ formatTime(deleteTarget?.dtend) }}</p>
             </template>
             <template #actions>
-                <NcButton type="tertiary" @click="deleteTarget = null">{{ t('roomvox', 'Keep') }}</NcButton>
+                <NcButton variant="tertiary" @click="deleteTarget = null">{{ t('roomvox', 'Keep') }}</NcButton>
                 <template v-if="deleteTarget?.recurrenceId">
-                    <NcButton type="warning" :disabled="deleting" @click="executeDelete('occurrence')">
+                    <NcButton variant="warning" :disabled="deleting" @click="executeDelete('occurrence')">
                         {{ t('roomvox', 'This occurrence') }}
                     </NcButton>
-                    <NcButton type="error" :disabled="deleting" @click="executeDelete('series')">
+                    <NcButton variant="error" :disabled="deleting" @click="executeDelete('series')">
                         {{ t('roomvox', 'Entire series') }}
                     </NcButton>
                 </template>
-                <NcButton v-else type="error" :disabled="deleting" @click="executeDelete('series')">
+                <NcButton v-else variant="error" :disabled="deleting" @click="executeDelete('series')">
                     {{ t('roomvox', 'Cancel booking') }}
                 </NcButton>
             </template>
@@ -251,6 +272,8 @@ import { showError, showSuccess } from '@nextcloud/dialogs'
 
 import NcButton from '@nextcloud/vue/components/NcButton'
 import NcSelect from '@nextcloud/vue/components/NcSelect'
+import NcRadioGroup from '@nextcloud/vue/components/NcRadioGroup'
+import NcRadioGroupButton from '@nextcloud/vue/components/NcRadioGroupButton'
 import NcEmptyContent from '@nextcloud/vue/components/NcEmptyContent'
 import NcLoadingIcon from '@nextcloud/vue/components/NcLoadingIcon'
 import NcChip from '@nextcloud/vue/components/NcChip'
@@ -291,6 +314,10 @@ const viewMode = ref('list')
 const dateRange = ref('upcoming')
 const sortField = ref('dtstart')
 const sortDirection = ref('asc')
+// aria-sort on the sorted column; the arrow beside its name is only visual.
+const ariaSort = (field) => sortField.value === field
+    ? (sortDirection.value === 'asc' ? 'ascending' : 'descending')
+    : 'none'
 
 const stats = ref({
     today: 0,
@@ -562,12 +589,6 @@ onMounted(() => {
     border-radius: var(--border-radius-large);
     padding: 20px;
     text-align: center;
-    cursor: pointer;
-    transition: border-color 0.2s;
-}
-
-.stat-card:hover {
-    border-color: var(--color-primary-element);
 }
 
 .stat-card--warning {
@@ -608,75 +629,14 @@ onMounted(() => {
     min-width: 120px;
 }
 
-.status-tabs {
-    display: flex;
-    background: var(--color-background-dark);
-    border-radius: var(--border-radius-large);
-    padding: 4px;
+/* The filter rows do not wrap by default; a label stays on one line and the
+   row wraps instead of pushing a label out of its pill (as PaneSwitcher). */
+.filter-group :deep([class*='radioGroupButton__label']) {
+    white-space: nowrap;
 }
 
-.status-tab {
-    padding: 8px 16px;
-    border: none;
-    background: transparent;
-    color: var(--color-text-maxcontrast);
-    cursor: pointer;
-    border-radius: var(--border-radius);
-    font-size: 14px;
-    font-weight: 500;
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    transition: all 0.2s;
-}
-
-.status-tab:hover {
-    color: var(--color-main-text);
-}
-
-.status-tab.active {
-    background: var(--color-main-background);
-    color: var(--color-main-text);
-    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-}
-
-.tab-badge {
-    background: var(--color-warning);
-    color: white;
-    font-size: 11px;
-    padding: 2px 6px;
-    border-radius: 10px;
-    font-weight: 600;
-}
-
-.view-toggle {
-    display: flex;
-    background: var(--color-background-dark);
-    border-radius: var(--border-radius-large);
-    padding: 4px;
-}
-
-.view-btn {
-    padding: 8px;
-    border: none;
-    background: transparent;
-    color: var(--color-text-maxcontrast);
-    cursor: pointer;
-    border-radius: var(--border-radius);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: all 0.2s;
-}
-
-.view-btn:hover {
-    color: var(--color-main-text);
-}
-
-.view-btn.active {
-    background: var(--color-main-background);
-    color: var(--color-primary-element);
-    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+.filter-group :deep([class*='ncFormBox']) {
+    flex-wrap: wrap;
 }
 
 .booking-overview__loading {

@@ -1,6 +1,6 @@
 {
     "name": "roomvox",
-    "version": "1.6.1",
+    "version": "1.6.2",
     "description": "Nextcloud Room Booking App",
     "scripts": {
         "prebuild": "node scripts/check-l10n-sync.js",
@@ -9,10 +9,10 @@
         "watch": "webpack --mode development --watch",
         "l10n:extract": "node scripts/extract-en-json.js",
         "l10n:lint": "node scripts/lint-l10n-strings.js",
-        "l10n:check": "node scripts/check-l10n-sync.js",
-        "l10n:js": "node scripts/generate-l10n-js.js",
-        "pot": "npm run l10n:extract && node scripts/generate-pot.js",
-        "l10n:push": "npm run l10n:extract && node scripts/lint-l10n-strings.js && node scripts/generate-pot.js",
+        "l10n:build": "node scripts/l10n-sync.mjs build",
+        "l10n:check": "node scripts/l10n-sync.mjs check",
+        "lint:l10n": "node scripts/check-l10n-sync.js",
+        "pot": "npm run l10n:extract && node scripts/l10n-sync.mjs pot",
         "test:js": "node --test tests-js/"
     },
     "dependencies": {

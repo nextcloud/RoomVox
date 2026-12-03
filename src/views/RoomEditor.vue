@@ -1,7 +1,7 @@
 <template>
     <div class="room-editor">
         <div class="room-editor__header">
-            <NcButton type="tertiary" @click="$emit('cancel')">
+            <NcButton variant="tertiary" @click="$emit('cancel')">
                 <template #icon>
                     <ArrowLeft :size="20" />
                 </template>
@@ -23,8 +23,10 @@
                 <div class="form-grid">
                     <div class="form-field">
                         <!-- TRANSLATORS Field label -->
-                        <label>{{ t('roomvox', 'Room name') }}</label>
+                        <label for="room-name">{{ t('roomvox', 'Room name') }}</label>
                         <NcTextField
+                            id="room-name"
+                            label-outside
                             v-model="form.name"
                             :placeholder="t('roomvox', 'e.g. Meeting Room 1')"
                             :error="!!errors.name"
@@ -34,15 +36,19 @@
                     </div>
                     <div class="form-field">
                         <!-- TRANSLATORS Field label -->
-                        <label>{{ t('roomvox', 'Room number') }}</label>
+                        <label for="room-number">{{ t('roomvox', 'Room number') }}</label>
                         <NcTextField
+                            id="room-number"
+                            label-outside
                             v-model="form.roomNumber"
                             :placeholder="// TRANSLATORS Placeholder: example room number; keep the format, translate floor and room
                                 t('roomvox', 'e.g. 2.17 (floor.room)')" />
                     </div>
                     <div class="form-field">
-                        <label>{{ t('roomvox', 'Capacity') }}</label>
+                        <label for="room-capacity">{{ t('roomvox', 'Capacity') }}</label>
                         <NcTextField
+                            id="room-capacity"
+                            label-outside
                             v-model="form.capacity"
                             :error="!!errors.capacity"
                             :helper-text="errors.capacity"
@@ -53,15 +59,19 @@
                     </div>
                     <div class="form-field">
                         <!-- TRANSLATORS Field label: the floor of the building -->
-                        <label>{{ t('roomvox', 'Floor') }}</label>
+                        <label for="room-floor">{{ t('roomvox', 'Floor') }}</label>
                         <NcTextField
+                            id="room-floor"
+                            label-outside
                             v-model="form.floor"
                             :placeholder="t('roomvox', 'e.g. {example}', { example: '2' }, asText)" />
                     </div>
                     <div class="form-field">
                         <!-- TRANSLATORS Field label -->
-                        <label>{{ t('roomvox', 'Room type') }}</label>
+                        <label for="room-type">{{ t('roomvox', 'Room type') }}</label>
                         <NcSelect
+                            input-id="room-type"
+                            label-outside
                             :model-value="roomTypeOptions.find(o => o.id === form.roomType) || roomTypeOptions[0]"
                             :options="roomTypeOptions"
                             label="label"
@@ -73,32 +83,40 @@
                 <h4>{{ t('roomvox', 'Location') }}</h4>
                 <div class="form-grid">
                     <div class="form-field">
-                        <label>{{ t('roomvox', 'Building') }}</label>
+                        <label for="room-building">{{ t('roomvox', 'Building') }}</label>
                         <NcTextField
+                            id="room-building"
+                            label-outside
                             v-model="form.building"
                             :placeholder="// TRANSLATORS Placeholder: example building name; may be replaced by a local example
                                 t('roomvox', 'e.g. Building A')" />
                     </div>
                     <div class="form-field">
                         <!-- TRANSLATORS Field label -->
-                        <label>{{ t('roomvox', 'Street and number') }}</label>
+                        <label for="room-street">{{ t('roomvox', 'Street and number') }}</label>
                         <NcTextField
+                            id="room-street"
+                            label-outside
                             v-model="form.street"
                             :placeholder="// TRANSLATORS Placeholder: example street address; may be replaced by a local example
                                 t('roomvox', 'e.g. Heidelberglaan 8')" />
                     </div>
                     <div class="form-field">
                         <!-- TRANSLATORS Field label -->
-                        <label>{{ t('roomvox', 'Postal code') }}</label>
+                        <label for="room-postal-code">{{ t('roomvox', 'Postal code') }}</label>
                         <NcTextField
+                            id="room-postal-code"
+                            label-outside
                             v-model="form.postalCode"
                             :placeholder="// TRANSLATORS Placeholder: example postal code; may be replaced by a local example
                                 t('roomvox', 'e.g. 3584 CS')" />
                     </div>
                     <div class="form-field">
                         <!-- TRANSLATORS Field label -->
-                        <label>{{ t('roomvox', 'City') }}</label>
+                        <label for="room-city">{{ t('roomvox', 'City') }}</label>
                         <NcTextField
+                            id="room-city"
+                            label-outside
                             v-model="form.city"
                             :placeholder="// TRANSLATORS Placeholder: example city; may be replaced by a local example
                                 t('roomvox', 'e.g. Utrecht')" />
@@ -106,8 +124,10 @@
                 </div>
 
                 <div class="form-field">
-                    <label>{{ t('roomvox', 'Description') }}</label>
+                    <label for="room-description">{{ t('roomvox', 'Description') }}</label>
                     <NcTextArea
+                        id="room-description"
+                        label-outside
                         v-model="form.description"
                         :placeholder="// TRANSLATORS Placeholder
                             t('roomvox', 'Optional room description')"
@@ -115,8 +135,10 @@
                 </div>
 
                 <div class="form-field">
-                    <label>{{ t('roomvox', 'Responsible contact (visible to viewers)') }}</label>
+                    <label for="room-contact">{{ t('roomvox', 'Responsible contact (visible to viewers)') }}</label>
                     <NcTextField
+                        id="room-contact"
+                        label-outside
                         v-model="form.responsibleContact"
                         :placeholder="// TRANSLATORS Placeholder of the responsible contact field; {email} is an example email address
                             t('roomvox', 'e.g. {email} or \'Ask building manager\'', { email: 'anne@voxcloud.nl' }, asText)"
@@ -152,7 +174,7 @@
                 </div>
 
                 <div class="form-field">
-                    <NcButton type="tertiary" @click="showEmailField = !showEmailField">
+                    <NcButton variant="tertiary" @click="showEmailField = !showEmailField">
                         {{ showEmailField
                             // TRANSLATORS Toggle button
                             ? t('roomvox', 'Hide email settings')
@@ -165,8 +187,10 @@
                             {{ t('roomvox', 'A unique email is auto-generated for CalDAV scheduling. Only change this if you need a specific address.') }}
                         </p>
                         <!-- TRANSLATORS Field label -->
-                        <label>{{ t('roomvox', 'Email address') }}</label>
+                        <label for="room-email">{{ t('roomvox', 'Email address') }}</label>
                         <NcTextField
+                            id="room-email"
+                            label-outside
                             v-model="form.email"
                             :placeholder="t('roomvox', 'Leave empty for auto-generated address')"
                             :error="!!errors.email"
@@ -178,8 +202,10 @@
 
                 <div v-if="roomGroups.length > 0" class="form-field">
                     <!-- TRANSLATORS Field label -->
-                    <label>{{ t('roomvox', 'Room group') }}</label>
+                    <label for="room-group">{{ t('roomvox', 'Room group') }}</label>
                     <NcSelect
+                        input-id="room-group"
+                        label-outside
                         :model-value="groupOptions.find(o => o.id === form.groupId) || groupOptions[0]"
                         :options="groupOptions"
                         label="label"
@@ -212,7 +238,8 @@
                             <!-- TRANSLATORS Heading of an availability rule; {number} is its position, 1, 2, 3 -->
                             <span class="rule-label">{{ t('roomvox', 'Rule {number}', { number: ruleIndex + 1 }, asText) }}</span>
                             <NcButton v-if="availability.rules.length > 1"
-                                      type="tertiary"
+                                      variant="tertiary"
+                                      :aria-label="t('roomvox', 'Delete')"
                                       @click="removeRule(ruleIndex)">
                                 <template #icon>
                                     <Close :size="20" />
@@ -220,9 +247,9 @@
                             </NcButton>
                         </div>
 
-                        <div class="form-field">
+                        <fieldset class="form-field facilities-fieldset">
                             <!-- TRANSLATORS Field label: weekdays a rule applies to -->
-                            <label>{{ t('roomvox', 'Days') }}</label>
+                            <legend>{{ t('roomvox', 'Days') }}</legend>
                             <div class="days-grid">
                                 <NcCheckboxRadioSwitch
                                     v-for="day in weekDays"
@@ -232,24 +259,30 @@
                                     {{ day.label }}
                                 </NcCheckboxRadioSwitch>
                             </div>
-                        </div>
+                        </fieldset>
 
                         <div class="time-grid">
                             <div class="form-field">
-                                <!-- TRANSLATORS Field label: start time of an availability rule -->
-                                <label>{{ t('roomvox', 'From') }}</label>
-                                <input type="time" v-model="rule.startTime" class="time-input" />
+                                <NcDateTimePickerNative
+                                    :model-value="timeToDate(rule.startTime)"
+                                    type="time"
+                                    :label="// TRANSLATORS Field label: start time of an availability rule
+                                        t('roomvox', 'From')"
+                                    @update:model-value="rule.startTime = dateToTime($event)" />
                             </div>
                             <div class="form-field">
-                                <!-- TRANSLATORS Field label: end time of an availability rule -->
-                                <label>{{ t('roomvox', 'To') }}</label>
-                                <input type="time" v-model="rule.endTime" class="time-input" />
+                                <NcDateTimePickerNative
+                                    :model-value="timeToDate(rule.endTime)"
+                                    type="time"
+                                    :label="// TRANSLATORS Field label: end time of an availability rule
+                                        t('roomvox', 'To')"
+                                    @update:model-value="rule.endTime = dateToTime($event)" />
                             </div>
                         </div>
                     </div>
 
                     <div class="availability-actions">
-                        <NcButton type="secondary" @click="addRule">
+                        <NcButton variant="secondary" @click="addRule">
                             <!-- TRANSLATORS Button that adds an availability rule -->
                             {{ t('roomvox', '+ Add rule') }}
                         </NcButton>
@@ -258,11 +291,11 @@
                     <div class="availability-presets">
                         <!-- TRANSLATORS Label before buttons with ready-made availability rules -->
                         <span class="presets-label">{{ t('roomvox', 'Presets:') }}</span>
-                        <NcButton type="tertiary" @click="applyPreset([1,2,3,4,5], '08:00', '18:00')">
+                        <NcButton variant="tertiary" @click="applyPreset([1,2,3,4,5], '08:00', '18:00')">
                             <!-- TRANSLATORS Preset button: Monday to Friday, 08:00 to 18:00 -->
                             {{ t('roomvox', 'Weekdays 08-18') }}
                         </NcButton>
-                        <NcButton type="tertiary" @click="applyPreset([1,2,3,4,5], '09:00', '17:00')">
+                        <NcButton variant="tertiary" @click="applyPreset([1,2,3,4,5], '09:00', '17:00')">
                             <!-- TRANSLATORS Preset button: Monday to Friday, 09:00 to 17:00 -->
                             {{ t('roomvox', 'Weekdays 09-17') }}
                         </NcButton>
@@ -271,12 +304,14 @@
 
                 <div class="form-field horizon-field">
                     <!-- TRANSLATORS Field label: how many days ahead the room can be booked -->
-                    <label>{{ t('roomvox', 'Maximum booking horizon') }}</label>
+                    <label for="room-horizon">{{ t('roomvox', 'Maximum booking horizon') }}</label>
                     <p class="section-description">
                         {{ t('roomvox', 'Limit how far in advance bookings can be made. Recurring events that extend beyond this limit will be declined. Set to 0 for no limit.') }}
                     </p>
                     <div class="horizon-input">
                         <NcTextField
+                            id="room-horizon"
+                            label-outside
                             v-model="form.maxBookingHorizon"
                             type="number"
                             :placeholder="t('roomvox', 'e.g. {example}', { example: '90' }, asText)"
@@ -297,15 +332,19 @@
                 <div class="form-grid">
                     <div class="form-field">
                         <!-- TRANSLATORS Field label: the name of the mail server -->
-                        <label>{{ t('roomvox', 'SMTP host') }}</label>
+                        <label for="room-smtp-host">{{ t('roomvox', 'SMTP host') }}</label>
                         <NcTextField
+                            id="room-smtp-host"
+                            label-outside
                             v-model="smtp.host"
                             :placeholder="t('roomvox', 'e.g. {example}', { example: 'smtp.company.com' }, asText)" />
                     </div>
                     <div class="form-field">
                         <!-- TRANSLATORS Field label: the port number of the mail server -->
-                        <label>{{ t('roomvox', 'SMTP port') }}</label>
+                        <label for="room-smtp-port">{{ t('roomvox', 'SMTP port') }}</label>
                         <NcTextField
+                            id="room-smtp-port"
+                            label-outside
                             v-model="smtp.port"
                             :error="!!errors.smtpPort"
                             :helper-text="errors.smtpPort"
@@ -315,23 +354,27 @@
                     </div>
                     <div class="form-field">
                         <!-- TRANSLATORS Field label: login name for the mail server -->
-                        <label>{{ t('roomvox', 'Username') }}</label>
+                        <label for="room-smtp-username">{{ t('roomvox', 'Username') }}</label>
                         <NcTextField
+                            id="room-smtp-username"
+                            label-outside
                             v-model="smtp.username"
                             :placeholder="// TRANSLATORS Placeholder of the mail server login name field
                                 t('roomvox', 'SMTP username')" />
                     </div>
                     <div class="form-field">
                         <!-- TRANSLATORS Field label -->
-                        <label>{{ t('roomvox', 'Password') }}</label>
+                        <label for="room-smtp-password">{{ t('roomvox', 'Password') }}</label>
                         <NcPasswordField
+                            id="room-smtp-password"
+                            label-outside
                             v-model="smtp.password"
                             :placeholder="creating ? '' : t('roomvox', 'Leave empty to keep current')" />
                     </div>
                 </div>
-                <div class="form-field">
+                <fieldset class="form-field facilities-fieldset">
                     <!-- TRANSLATORS Field label: connection encryption, followed by the options None, TLS and SSL -->
-                    <label>{{ t('roomvox', 'Encryption') }}</label>
+                    <legend>{{ t('roomvox', 'Encryption') }}</legend>
                     <div class="encryption-options">
                         <NcCheckboxRadioSwitch
                             :model-value="smtp.encryption === 'tls'"
@@ -356,7 +399,7 @@
                             {{ t('roomvox', 'None') }}
                         </NcCheckboxRadioSwitch>
                     </div>
-                </div>
+                </fieldset>
             </div>
 
             <div v-if="!creating" class="form-section">
@@ -383,14 +426,14 @@
 
                 <div v-if="feed.enabled && feed.url" class="form-field">
                     <!-- TRANSLATORS Field label: the link to the calendar feed -->
-                    <label>{{ t('roomvox', 'Feed URL') }}</label>
+                    <label for="room-feed-url">{{ t('roomvox', 'Feed URL') }}</label>
                     <div class="feed-url-row">
                         <NcTextField
+                            id="room-feed-url"
+                            label-outside
                             :model-value="feed.url"
-                            :readonly="true"
-                            :label="t('roomvox', 'Feed URL')"
-                            :label-visible="false" />
-                        <NcButton type="secondary" :disabled="feed.busy" @click="copyFeedUrl">
+                            :readonly="true" />
+                        <NcButton variant="secondary" :disabled="feed.busy" @click="copyFeedUrl">
                             {{ feed.copied
                                 // TRANSLATORS Button text after copying to the clipboard
                                 ? t('roomvox', 'Copied')
@@ -398,7 +441,7 @@
                                 : t('roomvox', 'Copy') }}
                         </NcButton>
                     </div>
-                    <NcButton type="tertiary" :disabled="feed.busy" @click="regenerateFeed">
+                    <NcButton variant="tertiary" :disabled="feed.busy" @click="regenerateFeed">
                         <template #icon>
                             <NcLoadingIcon v-if="feed.busy" :size="20" />
                         </template>
@@ -426,16 +469,18 @@
                 <div class="form-grid">
                     <div class="form-field">
                         <!-- TRANSLATORS Field label: email address of the room mailbox in Microsoft Exchange -->
-                        <label>{{ t('roomvox', 'Exchange resource email') }}</label>
+                        <label for="room-exchange-email">{{ t('roomvox', 'Exchange resource email') }}</label>
                         <NcTextField
+                            id="room-exchange-email"
+                            label-outside
                             v-model="exchange.resourceEmail"
                             :placeholder="t('roomvox', 'e.g. {example}', { example: 'conference-room@company.com' }, asText)"
                             type="email" />
                     </div>
                     <div class="form-field exchange-validate-field">
-                        <label>&nbsp;</label>
+                        <span class="field-spacer" aria-hidden="true">&nbsp;</span>
                         <NcButton
-                            type="secondary"
+                            variant="secondary"
                             :disabled="exchangeValidating || !exchange.resourceEmail"
                             @click="validateResource">
                             <template v-if="exchangeValidating" #icon>
@@ -476,7 +521,7 @@
                     <div v-if="exchange.initialSyncStatus === 'failed'" class="exchange-initial-sync exchange-sync-failed">
                         <!-- TRANSLATORS Label followed by an error message -->
                         <span>{{ t('roomvox', 'Initial sync failed:') }} {{ exchange.initialSyncError }}</span>
-                        <NcButton type="secondary" @click="retryInitialSync">
+                        <NcButton variant="secondary" @click="retryInitialSync">
                             <!-- TRANSLATORS Button -->
                             {{ t('roomvox', 'Retry') }}
                         </NcButton>
@@ -501,26 +546,26 @@
             </div>
 
             <div class="form-actions">
-                <NcButton type="primary" @click="save">
+                <NcButton variant="primary" @click="save">
                     {{ creating
                         // TRANSLATORS Button
                         ? t('roomvox', 'Create room')
                         // TRANSLATORS Button
                         : t('roomvox', 'Save changes') }}
                 </NcButton>
-                <NcButton type="secondary" @click="$emit('cancel')">
+                <NcButton variant="secondary" @click="$emit('cancel')">
                     {{ t('roomvox', 'Cancel') }}
                 </NcButton>
                 <NcButton
                     v-if="!creating"
-                    type="secondary"
+                    variant="secondary"
                     @click="$emit('manage-permissions', room)">
                     <!-- TRANSLATORS Button -->
                     {{ t('roomvox', 'Manage permissions') }}
                 </NcButton>
                 <NcButton
                     v-if="!creating"
-                    type="error"
+                    variant="error"
                     @click="showDeleteDialog = true">
                     <!-- TRANSLATORS Button and dialog title -->
                     {{ t('roomvox', 'Delete room') }}
@@ -534,10 +579,10 @@
             @closing="showDeleteDialog = false">
             <p>{{ t('roomvox', 'Are you sure you want to delete this room? This action cannot be undone.') }}</p>
             <template #actions>
-                <NcButton type="secondary" @click="showDeleteDialog = false">
+                <NcButton variant="secondary" @click="showDeleteDialog = false">
                     {{ t('roomvox', 'Cancel') }}
                 </NcButton>
-                <NcButton type="error" @click="showDeleteDialog = false; $emit('delete', room.id)">
+                <NcButton variant="error" @click="showDeleteDialog = false; $emit('delete', room.id)">
                     <!-- TRANSLATORS Accessible name of a delete button (icon only); read by screen readers -->
                     {{ t('roomvox', 'Delete') }}
                 </NcButton>
@@ -555,6 +600,7 @@ import NcPasswordField from '@nextcloud/vue/components/NcPasswordField'
 import NcCheckboxRadioSwitch from '@nextcloud/vue/components/NcCheckboxRadioSwitch'
 import NcDialog from '@nextcloud/vue/components/NcDialog'
 import NcSelect from '@nextcloud/vue/components/NcSelect'
+import NcDateTimePickerNative from '@nextcloud/vue/components/NcDateTimePickerNative'
 import ArrowLeft from 'vue-material-design-icons/ArrowLeft.vue'
 import Close from 'vue-material-design-icons/Close.vue'
 import NcNoteCard from '@nextcloud/vue/components/NcNoteCard'
@@ -564,6 +610,23 @@ import { t, asText } from '../l10n.js'
 import { validateExchangeResource, retryInitialExchangeSync, getSettings, getRoom, manageRoomFeed } from '../services/api.js'
 
 const ncLocale = getLanguage().replace('_', '-')
+
+// Availability rules store times as "HH:MM"; NcDateTimePickerNative works with a Date.
+const timeToDate = (hhmm) => {
+    if (!hhmm) {
+        return null
+    }
+    const [hours, minutes] = hhmm.split(':').map(Number)
+    const date = new Date()
+    date.setHours(hours, minutes, 0, 0)
+    return date
+}
+const dateToTime = (date) => {
+    if (!(date instanceof Date) || Number.isNaN(date.getTime())) {
+        return ''
+    }
+    return String(date.getHours()).padStart(2, '0') + ':' + String(date.getMinutes()).padStart(2, '0')
+}
 
 const props = defineProps({
     room: { type: Object, default: null },
@@ -1045,7 +1108,8 @@ const save = () => {
     margin-bottom: 0;
 }
 
-.form-field label {
+.form-field label,
+.form-field .field-spacer {
     display: block;
     font-weight: 500;
     margin-bottom: 4px;
@@ -1126,21 +1190,6 @@ const save = () => {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 16px;
-}
-
-.time-input {
-    width: 100%;
-    padding: 8px 12px;
-    border: 2px solid var(--color-border-maxcontrast);
-    border-radius: var(--border-radius-large);
-    background: var(--color-main-background);
-    color: var(--color-main-text);
-    font-size: 14px;
-}
-
-.time-input:focus {
-    border-color: var(--color-primary-element);
-    outline: none;
 }
 
 .availability-actions {

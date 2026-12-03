@@ -11,10 +11,10 @@ Na installatie of upgrade van RoomVox krijgt elke Nextcloud-beheerder een meldin
 | Antwoord | Effect |
 |---|---|
 | **Gebruiksstatistieken delen** | Gebruiksstatistieken gaan aan |
-| **Niet nu** | Ze blijven uit; je wordt bij de volgende RoomVox-versie opnieuw gevraagd |
+| **Niet nu** | Ze blijven uit; je wordt opnieuw gevraagd bij een latere minorversie van RoomVox (zoals 1.7.0, niet 1.6.3), op zijn vroegst zes maanden later |
 | **Nooit meer vragen** | Ze blijven uit; je wordt niet meer gevraagd |
 
-Gewone gebruikers krijgen de vraag nooit. Installaties die van een versie vóór 1.6.0 komen en nooit een keuze maakten, worden door de upgrade uitgezet; een expliciet "aan" blijft staan.
+Gewone gebruikers krijgen de vraag nooit, en een server zonder internettoegang (`has_internet_connection` op `false`) krijgt hem helemaal niet. Installaties die van een versie vóór 1.6.0 komen en nooit een keuze maakten, worden door de upgrade uitgezet; een expliciet "aan" blijft staan.
 
 ## Wat er verstuurd wordt
 

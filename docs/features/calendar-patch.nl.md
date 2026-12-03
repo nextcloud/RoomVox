@@ -99,7 +99,7 @@ nc-calendar-patch/src/views/
 
 Strings die specifiek zijn voor de RoomVox-patch — `In-person`, `Online (Talk)`, `Reserved`, `Suggested conference rooms`, ruimte-types als `Meeting room`, faciliteit-labels als `Projector`, enzovoort — zitten niet in de upstream-vertaalbundels van Nextcloud Calendar. De patch haalt ze op via de `roomvox`-vertaal-namespace met `$t('roomvox', '…')` (of `t('roomvox', '…')` uit `@nextcloud/l10n` in JS-bestanden), zodat ze de vertalingen uit RoomVox' eigen `l10n/{lang}.{json,js}`-bundels oppikken.
 
-Momenteel meegeleverde talen: Engels (bron), Duits, Nederlands, Frans. Een nieuwe taal toevoegen betekent een `l10n/<lang>.{json,js}` toevoegen aan de RoomVox-app — er zijn geen wijzigingen in de calendar-app nodig.
+RoomVox wordt vertaald in de Weblate van VoxCloud, en een taal die daar bijkomt, gaat mee met de RoomVox-app — zonder wijzigingen in de agenda-app. De eigen teksten van de patch staan nog niet in de POT van RoomVox: `.l10nignore` slaat `nc-calendar-patch/` over, dus voorlopig staan ze in elke taal in het Engels.
 
 Strings die al upstream bestaan (`Accepted`, `Declined`, `Cancel`, `Optional`, `Required`, `Available`, enzovoort) blijven de `calendar`-namespace gebruiken, zodat ze synchroon blijven met de reguliere vertalingen van Nextcloud.
 

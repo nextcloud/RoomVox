@@ -795,6 +795,12 @@ class CalDAVService {
 
             $objectUri = $uid . '.ics';
 
+            // The organizer's "Show time as Free" is about their own calendar,
+            // not the room's (issue #53).
+            if ($this->markAsBusy($vObject)) {
+                $calendarData = $vObject->serialize();
+            }
+
             // Check if this event already exists (update vs create)
             // First try by expected URI, then search by UID in case it was
             // stored with a different filename (e.g. from approval flow).
@@ -833,6 +839,110 @@ class CalDAVService {
             $this->logger->error("RoomVox: Failed to deliver to room calendar: " . $e->getMessage());
             return false;
         }
+    }
+
+    /**
+     * Make a booking take the room, whatever the organizer's calendar shows.
+     *
+     * An organizer who books a room with "Show time as Free" sends the
+     * invitation with TRANSP:TRANSPARENT, meant for their own calendar.
+     * Stored as it came, the booking was skipped by the free/busy that
+     * Nextcloud Calendar and CalDAV clients read, so a taken room looked
+     * free; RoomVox's own conflict check does not read TRANSP, so the next
+     * booking was refused all the same (issue #53).
+     *
+     * Every VEVENT, recurrence overrides included, that says anything other
+     * than OPAQUE is set to OPAQUE. A VEVENT without TRANSP is left alone:
+     * iCalendar's default is OPAQUE, and free/busy counts it as busy.
+     *
+     * @return bool whether anything was changed
+     */
+    private function markAsBusy(\Sabre\VObject\Document $vObject): bool {
+        $changed = false;
+        foreach ($vObject->select('VEVENT') as $vEvent) {
+            if (isset($vEvent->TRANSP) && strtoupper(trim((string)$vEvent->TRANSP)) !== 'OPAQUE') {
+                $vEvent->TRANSP = 'OPAQUE';
+                $changed = true;
+            }
+        }
+        return $changed;
+    }
+
+    /**
+     * Make the bookings stored before issue #53 was fixed take their room.
+     *
+     * Only bookings that have not ended are looked at: a past booking blocks
+     * nothing, and rewriting it would only make every client sync it again.
+     * The database selects them, as hasConflict() does. A booking whose text
+     * does not contain TRANSPARENT is not parsed at all, so a run that finds
+     * nothing to do costs little; that matters because the repair step runs
+     * on every upgrade. Only TRANSP is changed: organizer, attendees, PARTSTAT
+     * and the Exchange sync properties stay as they are. Writing to the
+     * calendar backend sends no invitations or emails.
+     *
+     * A booking that cannot be read or written is logged, counted and left
+     * as it is, and the others are still done. Safe to run more than once:
+     * a second run finds nothing to change.
+     *
+     * @return array{fixed: int, failed: int}
+     */
+    public function markBookingsBusy(string $roomUserId): array {
+        $result = ['fixed' => 0, 'failed' => 0];
+
+        $calendarId = $this->getRoomCalendarId($roomUserId);
+        if ($calendarId === null) {
+            return $result;
+        }
+
+        // A time range with a start and no end is answered by the database
+        // alone (lastoccurence > start), without parsing every booking.
+        $filters = [
+            'name' => 'VCALENDAR',
+            'prop-filters' => [],
+            'comp-filters' => [
+                [
+                    'name' => 'VEVENT',
+                    'is-not-defined' => false,
+                    'comp-filters' => [],
+                    'prop-filters' => [],
+                    'time-range' => [
+                        'start' => new \DateTimeImmutable('now'),
+                        'end' => null,
+                    ],
+                ],
+            ],
+        ];
+
+        foreach ($this->calDavBackend->calendarQuery($calendarId, $filters) as $uri) {
+            try {
+                $object = $this->calDavBackend->getCalendarObject($calendarId, $uri);
+                $calendarData = $object['calendardata'] ?? '';
+
+                // Unfold first: iCalendar breaks long lines, which could split
+                // the word over two lines.
+                $unfolded = preg_replace("/\r?\n[ \t]/", '', $calendarData) ?? $calendarData;
+                if (stripos($unfolded, 'TRANSPARENT') === false) {
+                    continue;
+                }
+
+                $vObject = Reader::read($calendarData);
+                if (!$this->markAsBusy($vObject)) {
+                    continue; // the word was in a title or description
+                }
+
+                $this->calDavBackend->updateCalendarObject($calendarId, $uri, $vObject->serialize());
+                $result['fixed']++;
+            } catch (\Throwable $e) {
+                $this->logger->warning("RoomVox: could not mark booking {$uri} of {$roomUserId} as busy; it still shows the room as free: " . $e->getMessage());
+                $result['failed']++;
+            }
+        }
+
+        if ($result['fixed'] > 0 || $result['failed'] > 0) {
+            $this->logger->info("RoomVox: {$roomUserId}: marked {$result['fixed']} bookings as busy, {$result['failed']} failed");
+        }
+
+        return $result;
     }
 
     /**

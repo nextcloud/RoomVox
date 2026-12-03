@@ -1,7 +1,7 @@
 <template>
     <div class="permission-editor">
         <div class="permission-editor__header">
-            <NcButton type="tertiary" @click="$emit('back')">
+            <NcButton variant="tertiary" @click="$emit('back')">
                 <template #icon>
                     <ArrowLeft :size="20" />
                 </template>
@@ -48,7 +48,11 @@
                          class="permission-entry">
                         <AccountGroup :size="16" />
                         <span class="entry-name">{{ entry.id }}</span>
-                        <NcButton v-if="!readOnly" type="tertiary" @click="removeEntry(role.key, index)">
+                        <NcButton v-if="!readOnly"
+                                  variant="tertiary"
+                                  :aria-label="// TRANSLATORS Accessible name of the button that takes a user or group off this role (icon only); {name} is the user or group; read by screen readers
+                                      t('roomvox', 'Remove {name}', { name: entry.id }, asText)"
+                                  @click="removeEntry(role.key, index)">
                             <template #icon>
                                 <Close :size="20" />
                             </template>
@@ -79,7 +83,7 @@
             </div>
 
             <div v-if="!readOnly" class="form-actions">
-                <NcButton type="primary" @click="save" :disabled="saving">
+                <NcButton variant="primary" @click="save" :disabled="saving">
                     {{ saving
                         // TRANSLATORS Button text while saving
                         ? t('roomvox', 'Saving …')

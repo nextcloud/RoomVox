@@ -158,22 +158,16 @@ curl -s -w "\nHTTP %{http_code}\n" -X POST \
 - Sync all git remotes
 - Make a release announcement if it's a major version
 
-## Translations Workflow
+## Translations
 
-RoomVox is translated into English (source), Dutch, German, and French. Translation files live in `l10n/<lang>.{json,js}`.
+RoomVox is translated in VoxCloud's Weblate (component `voxcloud/roomvox`). `translationfiles/<lang>/roomvox.po` is the source and Weblate its only writer, through pull requests from the branch `l10n/weblate`; CI builds `l10n/<lang>.js|json` from those files. The full steps are in [RELEASE_CHECKLIST.md § 2](../../RELEASE_CHECKLIST.md).
 
-Before release:
+At a release:
 
-```bash
-# Verify all source strings are in the en bundle
-grep -rE "t\('roomvox'" src/ lib/ | sort -u
-
-# Build l10n/{lang}.js from l10n/{lang}.json
-python3 regenerate_js_translations.py  # if applicable, or via webpack
-
-# Re-run npm build
-npm run build
-```
+- New strings get a first translation by AI, which a person approves on a review page before it goes into Weblate; people review it there afterwards.
+- Merge Weblate's pull request once `l10n sync` and `l10n gate` are green, and build the tarball after that.
+- The source-string guard (`scripts/check-l10n-sync.js`) still runs before every `npm run build` and in CI. When it fails on a new or changed string, run `npm run pot` and commit `translationfiles/templates/roomvox.pot` with the manifests `l10n/.source-strings.json` and `l10n/.source-count.json`.
+- A wrong translation is fixed in Weblate, never in the repository.
 
 ## Raising the Nextcloud ceiling
 

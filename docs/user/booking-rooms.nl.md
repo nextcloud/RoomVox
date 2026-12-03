@@ -85,7 +85,7 @@ Outlook heeft geen ingebouwde CalDAV-ondersteuning. Koppel het aan Nextcloud met
 3. Verstuur de vergader-uitnodiging
 4. Zodra de vergadering bij de volgende synchronisatie in Nextcloud staat, accepteert of weigert RoomVox hem en mailt je de uitkomst
 
-> **Geen beschikbaarheid van ruimtes in de planningsassistent.** Outlook toont vrij/bezet alleen uit Exchange of uit een Internet Free/Busy-dienst (IFB). RoomVox levert die niet. Invoegtoepassingen die dat wel doen, zoals NC Connector, zoeken adressen op in het systeemadresboek van Nextcloud, en daar staan gebruikers in maar geen ruimtes. Collega's tonen daar dus wel hun beschikbaarheid, ruimtes niet. Kijk vóór je de uitnodiging verstuurt in Nextcloud Calendar of de ruimte vrij is; is hij al bezet, dan weigert RoomVox de boeking en vertelt je waarom.
+> **Geen beschikbaarheid van ruimtes in de planningsassistent.** Outlook toont vrij/bezet alleen uit Exchange of uit een Internet Free/Busy-dienst (IFB). RoomVox levert die niet. Kijk vóór je de uitnodiging verstuurt in Nextcloud Calendar of de ruimte vrij is; is hij al bezet, dan weigert RoomVox de boeking en vertelt je waarom.
 
 ## Boeken vanuit Thunderbird
 

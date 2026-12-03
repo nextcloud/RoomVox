@@ -23,7 +23,7 @@ If you only need rooms to show up in the calendar and the free/busy answer is go
 | Nextcloud | 32–35 | 31–35 (0.12) · 34–35 (1.0) |
 | PHP | 8.2+ | 8.1–8.5 (0.12) · 8.3–8.5 (1.0) |
 | Admin interface | Web UI (admin) + personal page for managers | Web UI in admin settings (1.0, list/create/delete) + `occ` |
-| Interface languages | English, Dutch, German, French | English only |
+| Interface languages | English, Danish, Dutch, French, German (informal and formal), Italian, Polish, Brazilian Portuguese, Russian, Spanish | English only |
 | Who decides on a booking | RoomVox's own scheduling rules | Nextcloud server's free/busy check |
 
 ## Feature comparison

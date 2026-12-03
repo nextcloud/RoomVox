@@ -78,20 +78,20 @@ eM Client zet soms alleen het `LOCATION`-veld zonder de ruimte als deelnemer toe
 
 ### De planningsassistent van Outlook toont geen beschikbaarheid voor een ruimte
 
-Outlook toont vrij/bezet alleen uit Exchange of uit een Internet Free/Busy-dienst (IFB), en RoomVox levert die niet. IFB-invoegtoepassingen voor Nextcloud, zoals NC Connector, zoeken adressen op in het systeemadresboek van Nextcloud. Daar staan gebruikers in maar geen ruimtes, dus collega's tonen hun beschikbaarheid en ruimtes niet. Boeken werkt gewoon: voeg de ruimte toe als deelnemer en verstuur de uitnodiging, dan accepteert of weigert RoomVox hem. Wil je vooraf zien of een ruimte vrij is, gebruik dan Nextcloud Calendar.
+Outlook toont vrij/bezet alleen uit Exchange of uit een Internet Free/Busy-dienst (IFB), en RoomVox levert die niet. Daarom toont de planningsassistent geen beschikbaarheid voor ruimtes. Boeken werkt gewoon: voeg de ruimte toe als deelnemer en verstuur de uitnodiging, dan accepteert of weigert RoomVox hem. Wil je vooraf zien of een ruimte vrij is, gebruik dan Nextcloud Calendar.
 
 ## Taal-problemen
 
 ### Tour of notificaties verschijnen in de verkeerde taal
 
-RoomVox is beschikbaar in het Engels, Nederlands, Duits en Frans. De taal wordt bepaald door je Nextcloud-taalinstelling.
+RoomVox is beschikbaar in het Engels, Deens, Nederlands, Frans, Duits (je- en u-vorm), Italiaans, Pools, Braziliaans-Portugees, Russisch en Spaans. De taal wordt bepaald door je Nextcloud-taalinstelling.
 
 **Probeer:**
 
 1. Check je Nextcloud-taal in **Persoonlijke instellingen → Taal**
 2. Ververs hard: `Ctrl+Shift+R` / `Cmd+Shift+R`
 
-Wil je RoomVox in een andere taal, neem dan contact op met je beheerder — vertalingen kunnen via Transifex bijgedragen worden.
+Wil je RoomVox in een andere taal, neem dan contact op met je beheerder. RoomVox wordt vertaald in de Weblate van VoxCloud; nieuwe teksten kunnen tot de volgende release in het Engels verschijnen. Zie je een fout in een vertaling? Meld die dan als issue op [GitHub](https://github.com/nextcloud/RoomVox/issues).
 
 ## Zie ook
 

@@ -1,7 +1,7 @@
 <template>
     <div class="room-group-editor">
         <div class="room-group-editor__header">
-            <NcButton type="tertiary" @click="$emit('cancel')">
+            <NcButton variant="tertiary" @click="$emit('cancel')">
                 <template #icon>
                     <ArrowLeft :size="20" />
                 </template>
@@ -39,25 +39,25 @@
             </div>
 
             <div class="form-actions">
-                <NcButton type="primary" @click="save">
+                <NcButton variant="primary" @click="save">
                     {{ creating
                         // TRANSLATORS Button: create a room group
                         ? t('roomvox', 'Create group')
                         // TRANSLATORS Button
                         : t('roomvox', 'Save changes') }}
                 </NcButton>
-                <NcButton type="secondary" @click="$emit('cancel')">
+                <NcButton variant="secondary" @click="$emit('cancel')">
                     {{ t('roomvox', 'Cancel') }}
                 </NcButton>
                 <NcButton
                     v-if="!creating"
-                    type="secondary"
+                    variant="secondary"
                     @click="$emit('manage-permissions', group)">
                     {{ t('roomvox', 'Manage permissions') }}
                 </NcButton>
                 <NcButton
                     v-if="!creating"
-                    type="error"
+                    variant="error"
                     @click="showDeleteDialog = true">
                     <!-- TRANSLATORS Button: delete a room group -->
                     {{ t('roomvox', 'Delete group') }}
@@ -72,10 +72,10 @@
             @closing="showDeleteDialog = false">
             <p>{{ t('roomvox', 'Are you sure you want to delete this room group? Rooms in this group will become ungrouped. This only works if no rooms are assigned.') }}</p>
             <template #actions>
-                <NcButton type="secondary" @click="showDeleteDialog = false">
+                <NcButton variant="secondary" @click="showDeleteDialog = false">
                     {{ t('roomvox', 'Cancel') }}
                 </NcButton>
-                <NcButton type="error" @click="showDeleteDialog = false; $emit('delete', group.id)">
+                <NcButton variant="error" @click="showDeleteDialog = false; $emit('delete', group.id)">
                     {{ t('roomvox', 'Delete') }}
                 </NcButton>
             </template>
