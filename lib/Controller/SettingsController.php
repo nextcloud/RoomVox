@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace OCA\RoomVox\Controller;
 
 use OCA\RoomVox\AppInfo\Application;
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCA\RoomVox\Service\RoomCatalogService;
 use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http\JSONResponse;
@@ -25,6 +26,7 @@ class SettingsController extends Controller {
         private IGroupManager $groupManager,
         private RoomCatalogService $catalog,
         private IL10N $l10n,
+        private AuditLogger $auditLogger,
     ) {
         parent::__construct($appName, $request);
     }
@@ -91,24 +93,35 @@ class SettingsController extends Controller {
             );
         }
 
+        $changedKeys = [];
 
         // Exchange settings
         $exchangeEnabled = $this->request->getParam('exchangeEnabled');
         if ($exchangeEnabled !== null) {
+            $value = $exchangeEnabled ? 'true' : 'false';
+            if ($value !== $this->appConfig->getValueString(Application::APP_ID, 'exchange_enabled', 'false')) {
+                $changedKeys[] = 'exchange_enabled';
+            }
             $this->appConfig->setValueString(
                 Application::APP_ID,
                 'exchange_enabled',
-                $exchangeEnabled ? 'true' : 'false'
+                $value
             );
         }
 
         $exchangeTenantId = $this->request->getParam('exchangeTenantId');
         if ($exchangeTenantId !== null) {
+            if ((string)$exchangeTenantId !== $this->appConfig->getValueString(Application::APP_ID, 'exchange_tenant_id', '')) {
+                $changedKeys[] = 'exchange_tenant_id';
+            }
             $this->appConfig->setValueString(Application::APP_ID, 'exchange_tenant_id', (string)$exchangeTenantId);
         }
 
         $exchangeClientId = $this->request->getParam('exchangeClientId');
         if ($exchangeClientId !== null) {
+            if ((string)$exchangeClientId !== $this->appConfig->getValueString(Application::APP_ID, 'exchange_client_id', '')) {
+                $changedKeys[] = 'exchange_client_id';
+            }
             $this->appConfig->setValueString(Application::APP_ID, 'exchange_client_id', (string)$exchangeClientId);
         }
 
@@ -131,6 +144,7 @@ class SettingsController extends Controller {
                 'exchange_client_secret',
                 $this->crypto->encrypt($exchangeClientSecret)
             );
+            $changedKeys[] = 'exchange_client_secret';
         }
 
         $roomTypes = $this->request->getParam('roomTypes');
@@ -167,6 +181,10 @@ class SettingsController extends Controller {
                 'facilities',
                 json_encode($cleaned)
             );
+        }
+
+        if ($changedKeys !== []) {
+            $this->auditLogger->log('roomvox.settings.updated', 'Settings %s were updated', ['changedKeys' => implode(',', $changedKeys)]);
         }
 
         return new JSONResponse(['status' => 'ok']);

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace OCA\RoomVox\Tests\Unit\Controller;
 
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCA\RoomVox\Controller\RoomApiController;
 use OCA\RoomVox\Service\CalDAVService;
 use OCA\RoomVox\Service\ImportExportService;
@@ -71,6 +72,7 @@ class RoomApiResponsibleContactTest extends TestCase {
             $urlGenerator,
             $logger,
             new EnglishL10N(),
+            $this->createMock(AuditLogger::class),
         );
     }
 

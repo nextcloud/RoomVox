@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace OCA\RoomVox\Tests\Unit\Service;
 
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCA\RoomVox\Service\RoomService;
 use OCP\IAppConfig;
 use OCP\Security\ICrypto;
@@ -17,18 +18,21 @@ class RoomServiceTest extends TestCase {
     private ICrypto $crypto;
     private ISecureRandom $secureRandom;
     private LoggerInterface $logger;
+    private AuditLogger $auditLogger;
 
     protected function setUp(): void {
         $this->appConfig = $this->createMock(IAppConfig::class);
         $this->crypto = $this->createMock(ICrypto::class);
         $this->secureRandom = $this->createMock(ISecureRandom::class);
         $this->logger = $this->createMock(LoggerInterface::class);
+        $this->auditLogger = $this->createMock(AuditLogger::class);
 
         $this->service = new RoomService(
             $this->appConfig,
             $this->crypto,
             $this->secureRandom,
-            $this->logger
+            $this->logger,
+            $this->auditLogger,
         );
     }
 
@@ -362,6 +366,34 @@ class RoomServiceTest extends TestCase {
         $this->assertTrue($captured['feedEnabled']);
     }
 
+    public function testRotateFeedSecretLogsEnabled(): void {
+        $this->mockSingleRoom(['id' => 'room1', 'name' => 'Room 1', 'feedEnabled' => false, 'feedSecret' => null]);
+        $this->secureRandom->method('generate')->willReturn('AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA');
+
+        $this->auditLogger->expects($this->once())
+            ->method('log')
+            ->with('roomvox.room_feed.enabled', 'External feed of room %s was enabled', ['roomId' => 'room1', 'rotated' => false]);
+
+        $this->service->rotateFeedSecret('room1');
+    }
+
+    public function testRotateFeedSecretLogsRotation(): void {
+        $this->mockSingleRoom(['id' => 'room1', 'name' => 'Room 1', 'feedEnabled' => true, 'feedSecret' => 'rvxf_old']);
+        $this->secureRandom->method('generate')->willReturn('AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA');
+
+        $this->auditLogger->expects($this->once())
+            ->method('log')
+            ->with('roomvox.room_feed.enabled', 'Secret of the external feed of room %s was rotated', ['roomId' => 'room1', 'rotated' => true]);
+
+        $this->service->rotateFeedSecret('room1');
+    }
+
+    public function testRotateFeedSecretForMissingRoomDoesNotLog(): void {
+        $this->appConfig->method('getValueString')->willReturn('');
+        $this->auditLogger->expects($this->never())->method('log');
+        $this->service->rotateFeedSecret('nope');
+    }
+
     public function testRotateFeedSecretReturnsNullForMissingRoom(): void {
         $this->appConfig->method('getValueString')->willReturn('');
         $this->assertNull($this->service->rotateFeedSecret('nope'));
@@ -382,6 +414,22 @@ class RoomServiceTest extends TestCase {
         $this->assertTrue($this->service->disableFeed('room1'));
         $this->assertFalse($captured['feedEnabled']);
         $this->assertNull($captured['feedSecret']);
+    }
+
+    public function testDisableFeedLogsDisabled(): void {
+        $this->mockSingleRoom(['id' => 'room1', 'name' => 'Room 1', 'feedEnabled' => true, 'feedSecret' => 'rvxf_x']);
+
+        $this->auditLogger->expects($this->once())
+            ->method('log')
+            ->with('roomvox.room_feed.disabled', 'External feed of room %s was disabled', ['roomId' => 'room1']);
+
+        $this->service->disableFeed('room1');
+    }
+
+    public function testDisableFeedForMissingRoomDoesNotLog(): void {
+        $this->appConfig->method('getValueString')->willReturn('');
+        $this->auditLogger->expects($this->never())->method('log');
+        $this->assertFalse($this->service->disableFeed('nope'));
     }
 
     public function testFindRoomByFeedSecretMatchesEnabledRoom(): void {

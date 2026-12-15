@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace OCA\RoomVox\Tests\Unit\Controller;
 
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCA\RoomVox\Controller\RoomApiController;
 use OCA\RoomVox\Service\CalDAVService;
 use OCA\RoomVox\Service\ImportExportService;
@@ -59,6 +60,7 @@ class RoomApiCreateGroupIdTest extends TestCase {
             $this->createMock(IURLGenerator::class),
             $this->createMock(LoggerInterface::class),
             new EnglishL10N(),
+            $this->createMock(AuditLogger::class),
         );
     }
 

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace OCA\RoomVox\Service;
 
 use OCA\RoomVox\AppInfo\Application;
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCP\IAppConfig;
 use OCP\Security\ISecureRandom;
 use Psr\Log\LoggerInterface;
@@ -17,6 +18,7 @@ class ApiTokenService {
         private IAppConfig $appConfig,
         private ISecureRandom $secureRandom,
         private LoggerInterface $logger,
+        private AuditLogger $auditLogger,
     ) {
     }
 
@@ -65,6 +67,11 @@ class ApiTokenService {
         );
 
         $this->addToIndex($id);
+        $this->auditLogger->log('roomvox.api_token.created', 'API token %s (%s) was created with scope %s', [
+            'tokenId' => $id,
+            'tokenName' => $name,
+            'scope' => $scope,
+        ]);
 
         // Return with the raw token (only time it's available)
         $result = $tokenData;
@@ -85,6 +92,7 @@ class ApiTokenService {
 
         $this->appConfig->deleteKey(Application::APP_ID, self::TOKEN_PREFIX . $id);
         $this->removeFromIndex($id);
+        $this->auditLogger->log('roomvox.api_token.deleted', 'API token %s was deleted', ['tokenId' => $id]);
 
         return true;
     }

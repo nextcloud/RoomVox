@@ -132,6 +132,23 @@ Full documentation is available in the [docs/](docs/index.md) directory:
 - [Architecture](docs/architecture/overview.md) — Technical overview
 - [API Reference](docs/architecture/api-reference.md) — REST API endpoints
 
+## Audit log
+
+RoomVox writes the following administrative actions to the admin audit log (app `admin_audit`); on Nextcloud 36 and later each entry also carries its operation id.
+
+| Operation | When it is written |
+|---|---|
+| `roomvox.room.deleted` | A room is deleted |
+| `roomvox.room_permissions.updated` | The permissions of a room are saved |
+| `roomvox.room_group_permissions.updated` | The permissions of a room group are saved |
+| `roomvox.room_feed.enabled` | The external calendar feed of a room is enabled or its secret is rotated |
+| `roomvox.room_feed.disabled` | The external calendar feed of a room is disabled |
+| `roomvox.api_token.created` | An API token is created |
+| `roomvox.api_token.deleted` | An API token is deleted |
+| `roomvox.settings.updated` | An Exchange setting (enabled, tenant id, client id, client secret) is changed |
+| `roomvox.telemetry.enabled` | An administrator switches usage statistics on |
+| `roomvox.telemetry.disabled` | An administrator switches usage statistics off |
+
 ## Translations
 
 RoomVox is translated in VoxCloud's Weblate. New strings are first translated by AI (Claude) and then reviewed by people in Weblate. Translations reach this repository as pull requests and ship with the next release. Translation maintainer: Rik Dekker.

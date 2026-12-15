@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace OCA\RoomVox\Tests\Unit\Dav;
 
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCA\RoomVox\Dav\SchedulingPlugin;
 use OCA\RoomVox\Service\CalDAVService;
 use OCA\RoomVox\Service\Exchange\ExchangeSyncService;
@@ -43,6 +44,7 @@ class SchedulingPluginLocationTest extends TestCase {
                 $this->createMock(ICrypto::class),
                 $this->createMock(ISecureRandom::class),
                 $this->createMock(LoggerInterface::class),
+                $this->createMock(AuditLogger::class),
             ])
             ->onlyMethods(['getAllRooms'])
             ->getMock();

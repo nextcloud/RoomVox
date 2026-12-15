@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace OCA\RoomVox\Tests\Unit\Notification;
 
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCA\RoomVox\Notification\Notifier;
 use OCA\RoomVox\Service\TelemetryConsentService;
 use OCA\RoomVox\Service\TelemetryService;
@@ -67,6 +68,7 @@ class NotifierTest extends TestCase {
             $this->createMock(LoggerInterface::class),
             $this->createMock(IConfig::class),
             $this->createMock(ITimeFactory::class),
+            $this->createMock(AuditLogger::class),
         );
 
         return new Notifier($factory, $url, $telemetry, $consent);
