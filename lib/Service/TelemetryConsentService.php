@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace OCA\RoomVox\Service;
 
 use OCA\RoomVox\AppInfo\Application;
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCP\AppFramework\Utility\ITimeFactory;
 use OCP\IAppConfig;
 use OCP\IConfig;
@@ -47,6 +48,7 @@ class TelemetryConsentService {
         private LoggerInterface $logger,
         private IConfig $config,
         private ITimeFactory $timeFactory,
+        private AuditLogger $auditLogger,
     ) {
     }
 
@@ -91,6 +93,7 @@ class TelemetryConsentService {
         $this->appConfig->setValueString(Application::APP_ID, self::KEY_CONSENT_SCHEMA, (string)TelemetryService::SCHEMA);
         $this->dismissNotifications();
         $this->logger->info('TelemetryConsentService: usage statistics switched on', ['schema' => TelemetryService::SCHEMA]);
+        $this->auditLogger->log('roomvox.telemetry.enabled', 'Usage statistics were switched on for schema %s', ['schema' => TelemetryService::SCHEMA]);
     }
 
     /**
@@ -99,6 +102,7 @@ class TelemetryConsentService {
     public function withdraw(): void {
         $this->appConfig->setValueString(Application::APP_ID, self::KEY_ENABLED, 'false');
         $this->logger->info('TelemetryConsentService: usage statistics switched off');
+        $this->auditLogger->log('roomvox.telemetry.disabled', 'Usage statistics were switched off');
     }
 
     /**

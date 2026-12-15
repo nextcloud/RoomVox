@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace OCA\RoomVox\Tests\Unit\Service;
 
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCA\RoomVox\Migration\QueueTelemetryConsent;
 use OCA\RoomVox\Service\TelemetryConsentService;
 use OCA\RoomVox\Tests\Unit\Support\InMemoryAppConfig;
@@ -28,6 +29,7 @@ class TelemetryConsentServiceTest extends TestCase {
 
     private INotificationManager $notifications;
     private IGroupManager $groupManager;
+    private AuditLogger $auditLogger;
     /** @var string[] users notified, in order */
     private array $notified = [];
     private int $processed = 0;
@@ -42,6 +44,7 @@ class TelemetryConsentServiceTest extends TestCase {
         $this->processed = 0;
         $this->now = (new \DateTimeImmutable('2026-12-02 10:00:00 UTC'))->getTimestamp();
         $this->online = true;
+        $this->auditLogger = $this->createMock(AuditLogger::class);
 
         $this->notifications = $this->createMock(INotificationManager::class);
         $this->notifications->method('createNotification')->willReturnCallback(function () {
@@ -94,6 +97,7 @@ class TelemetryConsentServiceTest extends TestCase {
             $this->createMock(LoggerInterface::class),
             $config,
             $time,
+            $this->auditLogger,
         );
     }
 
@@ -262,5 +266,24 @@ class TelemetryConsentServiceTest extends TestCase {
         $this->appValues['telemetry_enabled'] = 'true';
         $this->consent()->withdraw();
         $this->assertSame('false', $this->appValues['telemetry_enabled']);
+    }
+
+    public function testShareLogsEnabled(): void {
+        $this->auditLogger->expects($this->once())
+            ->method('log')
+            ->with('roomvox.telemetry.enabled', 'Usage statistics were switched on for schema %s', ['schema' => 1]);
+        $this->consent()->give();
+    }
+
+    public function testWithdrawLogsDisabled(): void {
+        $this->auditLogger->expects($this->once())
+            ->method('log')
+            ->with('roomvox.telemetry.disabled', 'Usage statistics were switched off');
+        $this->consent()->withdraw();
+    }
+
+    public function testRepairDoesNotLog(): void {
+        $this->auditLogger->expects($this->never())->method('log');
+        $this->consent()->switchOffUndecided();
     }
 }

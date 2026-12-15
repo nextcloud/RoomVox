@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace OCA\RoomVox\Controller;
 
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCA\RoomVox\Service\PermissionService;
 use OCA\RoomVox\Service\RoomGroupService;
 use OCA\RoomVox\Service\RoomService;
@@ -28,6 +29,7 @@ class RoomGroupApiController extends Controller {
         private IGroupManager $groupManager,
         private LoggerInterface $logger,
         private IL10N $l10n,
+        private AuditLogger $auditLogger,
     ) {
         parent::__construct($appName, $request);
     }
@@ -190,6 +192,7 @@ class RoomGroupApiController extends Controller {
         ];
 
         $this->permissionService->setGroupPermissions($id, $permissions);
+        $this->auditLogger->log('roomvox.room_group_permissions.updated', 'Permissions of room group %s were updated', ['groupId' => $id]);
         $this->syncRoomCache();
 
         return new JSONResponse(['status' => 'ok']);

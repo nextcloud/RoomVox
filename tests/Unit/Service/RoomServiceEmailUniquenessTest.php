@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace OCA\RoomVox\Tests\Unit\Service;
 
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCA\RoomVox\Exception\EmailAlreadyUsedException;
 use OCA\RoomVox\Service\RoomService;
 use OCP\IAppConfig;
@@ -29,7 +30,8 @@ class RoomServiceEmailUniquenessTest extends TestCase {
             $this->appConfig,
             $this->createMock(ICrypto::class),
             $this->createMock(ISecureRandom::class),
-            $this->createMock(LoggerInterface::class)
+            $this->createMock(LoggerInterface::class),
+            $this->createMock(AuditLogger::class),
         );
     }
 

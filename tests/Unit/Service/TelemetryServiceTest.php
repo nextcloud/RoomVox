@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace OCA\RoomVox\Tests\Unit\Service;
 
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCA\RoomVox\Service\LicenseService;
 use OCA\RoomVox\Service\RoomGroupService;
 use OCA\RoomVox\Service\RoomService;
@@ -89,6 +90,7 @@ class TelemetryServiceTest extends TestCase {
             $this->createMock(LoggerInterface::class),
             $this->createMock(IConfig::class),
             $this->createMock(ITimeFactory::class),
+            $this->createMock(AuditLogger::class),
         );
     }
 

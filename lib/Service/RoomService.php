@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace OCA\RoomVox\Service;
 
 use OCA\RoomVox\AppInfo\Application;
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCA\RoomVox\Exception\EmailAlreadyUsedException;
 use OCP\IAppConfig;
 use OCP\Security\ICrypto;
@@ -26,6 +27,7 @@ class RoomService {
         private ICrypto $crypto,
         private ISecureRandom $secureRandom,
         private LoggerInterface $logger,
+        private AuditLogger $auditLogger,
     ) {
     }
 
@@ -327,9 +329,14 @@ class RoomService {
             ISecureRandom::CHAR_ALPHANUMERIC
         );
 
+        $rotated = !empty($room['feedEnabled']);
         $room['feedSecret'] = $secret;
         $room['feedEnabled'] = true;
         $this->saveRoom($room);
+        $this->auditLogger->log('roomvox.room_feed.enabled', $rotated ? 'Secret of the external feed of room %s was rotated' : 'External feed of room %s was enabled', [
+            'roomId' => $roomId,
+            'rotated' => $rotated,
+        ]);
 
         // Never log the secret itself.
         $this->logger->info("Feed secret rotated for room: {$roomId}");
@@ -350,6 +357,7 @@ class RoomService {
         $room['feedEnabled'] = false;
         $room['feedSecret'] = null;
         $this->saveRoom($room);
+        $this->auditLogger->log('roomvox.room_feed.disabled', 'External feed of room %s was disabled', ['roomId' => $roomId]);
 
         $this->logger->info("Feed disabled for room: {$roomId}");
 

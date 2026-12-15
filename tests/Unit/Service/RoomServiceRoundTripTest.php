@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace OCA\RoomVox\Tests\Unit\Service;
 
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCA\RoomVox\Service\CalDAVService;
 use OCA\RoomVox\Service\RoomService;
 use OCP\IAppConfig;
@@ -56,7 +57,8 @@ class RoomServiceRoundTripTest extends TestCase {
             $this->appConfig,
             $this->createMock(ICrypto::class),
             $this->createMock(ISecureRandom::class),
-            $this->createMock(LoggerInterface::class)
+            $this->createMock(LoggerInterface::class),
+            $this->createMock(AuditLogger::class),
         );
     }
 

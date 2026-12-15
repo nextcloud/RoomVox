@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace OCA\RoomVox\Tests\Unit\Controller;
 
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCA\RoomVox\Controller\LicenseController;
 use OCA\RoomVox\Controller\SettingsController;
 use OCA\RoomVox\Controller\TelemetryConsentController;
@@ -60,6 +61,7 @@ class TelemetryControllersTest extends TestCase {
             $this->createMock(LoggerInterface::class),
             $this->createMock(IConfig::class),
             $this->createMock(ITimeFactory::class),
+            $this->createMock(AuditLogger::class),
         );
     }
 
@@ -196,6 +198,7 @@ class TelemetryControllersTest extends TestCase {
             $groups,
             new RoomCatalogService($appConfig),
             new EnglishL10N(),
+            $this->createMock(AuditLogger::class),
         );
 
         $controller->save();

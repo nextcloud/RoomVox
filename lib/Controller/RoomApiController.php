@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace OCA\RoomVox\Controller;
 
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCA\RoomVox\BackgroundJob\InitialExchangeSyncJob;
 use OCA\RoomVox\Exception\EmailAlreadyUsedException;
 use OCA\RoomVox\Service\CalDAVService;
@@ -43,6 +44,7 @@ class RoomApiController extends Controller {
         private IURLGenerator $urlGenerator,
         private LoggerInterface $logger,
         private IL10N $l10n,
+        private AuditLogger $auditLogger,
     ) {
         parent::__construct($appName, $request);
     }
@@ -441,6 +443,7 @@ class RoomApiController extends Controller {
 
         // Delete room config
         $this->roomService->deleteRoom($id);
+        $this->auditLogger->log('roomvox.room.deleted', 'Room %s was deleted', ['roomId' => $id]);
 
         // Sync room cache
         $this->syncRoomCache();
@@ -485,6 +488,7 @@ class RoomApiController extends Controller {
         ];
 
         $this->permissionService->setPermissions($id, $permissions);
+        $this->auditLogger->log('roomvox.room_permissions.updated', 'Permissions of room %s were updated', ['roomId' => $id]);
         $this->syncRoomCache();
 
         return new JSONResponse(['status' => 'ok']);

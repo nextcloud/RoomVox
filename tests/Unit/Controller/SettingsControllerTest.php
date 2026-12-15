@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace OCA\RoomVox\Tests\Unit\Controller;
 
 use OCA\RoomVox\AppInfo\Application;
+use OCA\RoomVox\AuditLog\AuditLogger;
 use OCA\RoomVox\Controller\SettingsController;
 use OCA\RoomVox\Service\RoomCatalogService;
 use OCA\RoomVox\Tests\Unit\Support\EnglishL10N;
@@ -21,6 +22,7 @@ class SettingsControllerTest extends TestCase {
     private IGroupManager $groupManager;
     private IUserSession $userSession;
     private ICrypto $crypto;
+    private AuditLogger $auditLogger;
 
     protected function setUp(): void {
         $this->request = $this->createMock(IRequest::class);
@@ -28,6 +30,7 @@ class SettingsControllerTest extends TestCase {
         $this->crypto = $this->createMock(ICrypto::class);
         $this->userSession = $this->createMock(IUserSession::class);
         $this->groupManager = $this->createMock(IGroupManager::class);
+        $this->auditLogger = $this->createMock(AuditLogger::class);
 
         // Default: admin user
         $user = $this->createMock(\OCP\IUser::class);
@@ -46,6 +49,7 @@ class SettingsControllerTest extends TestCase {
             $this->groupManager,
             new RoomCatalogService($this->appConfig),
             new EnglishL10N(),
+            $this->auditLogger,
         );
     }
 
@@ -217,5 +221,53 @@ class SettingsControllerTest extends TestCase {
 
         $data = $response->getData();
         $this->assertSame('', $data['exchangeClientSecret']);
+    }
+
+    // ── Audit log ──────────────────────────────────────────────────
+
+    public function testSaveLogsChangedExchangeKeys(): void {
+        $this->request->method('getParam')
+            ->willReturnCallback(fn (string $key, $default = null) => match ($key) {
+                'exchangeEnabled' => true,
+                'exchangeTenantId' => 'tenant-a',
+                'exchangeClientId' => 'client-new',
+                'exchangeClientSecret' => 'new-secret',
+                default => null,
+            });
+        $this->appConfig->method('getValueString')
+            ->willReturnCallback(fn (string $app, string $key, string $default) => match ($key) {
+                'exchange_enabled' => 'false',
+                'exchange_tenant_id' => 'tenant-a',
+                'exchange_client_id' => 'client-old',
+                default => $default,
+            });
+        $this->crypto->method('encrypt')->willReturn('encrypted');
+
+        $this->auditLogger->expects($this->once())
+            ->method('log')
+            ->with('roomvox.settings.updated', 'Settings %s were updated', ['changedKeys' => 'exchange_enabled,exchange_client_id,exchange_client_secret']);
+
+        $this->buildController()->save();
+    }
+
+    public function testSaveDoesNotLogWhenExchangeKeysUnchanged(): void {
+        $this->request->method('getParam')
+            ->willReturnCallback(fn (string $key, $default = null) => match ($key) {
+                'exchangeEnabled' => true,
+                'exchangeTenantId' => 'tenant-a',
+                'exchangeClientSecret' => '***',
+                'exchangeWebhookRateLimit' => 10,
+                default => null,
+            });
+        $this->appConfig->method('getValueString')
+            ->willReturnCallback(fn (string $app, string $key, string $default) => match ($key) {
+                'exchange_enabled' => 'true',
+                'exchange_tenant_id' => 'tenant-a',
+                default => $default,
+            });
+
+        $this->auditLogger->expects($this->never())->method('log');
+
+        $this->buildController()->save();
     }
 }
