@@ -275,6 +275,7 @@ if (!class_exists(\Sabre\VObject\ITip\Message::class)) {
         public string $component = 'VEVENT';
         public ?string $uid = null;
         public ?string $sequence = null;
+        public bool $significantChange = true;
     }
 }
 

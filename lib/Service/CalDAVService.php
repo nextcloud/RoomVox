@@ -1769,6 +1769,7 @@ class CalDAVService {
                 'organizerName' => $organizerName,
                 'roomEmail' => $roomEmail,
                 'status' => (string)($vEvent->STATUS ?? ''),
+                'partstat' => $this->extractRoomPartstat($vEvent, $this->getRoomEmail($roomUserId), $organizerEmail),
             ];
         } catch (\Throwable $e) {
             $this->logger->warning("RoomVox: Failed to get booking {$uid}: " . $e->getMessage());

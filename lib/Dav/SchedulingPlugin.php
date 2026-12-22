@@ -227,6 +227,28 @@ class SchedulingPlugin extends ServerPlugin {
             return;
         }
 
+        // A REQUEST that Sabre marks as not significant (same time, recurrence
+        // and status, e.g. re-sent after another attendee replied) does not
+        // change an existing booking. Keep the room's PARTSTAT and send no
+        // mail; otherwise every attendee reply confirms the booking again
+        // and resets an approved booking to TENTATIVE (issue #70).
+        if (!$message->significantChange && $uid !== '') {
+            $existingPartstat = $this->calDAVService->getBookingByUid($room['userId'], $uid)['partstat'] ?? null;
+            if ($existingPartstat === 'ACCEPTED' || $existingPartstat === 'TENTATIVE') {
+                $this->logger->info("RoomVox: Non-significant update of booking {$uid} for room {$roomId}; keeping {$existingPartstat}");
+                $this->enrichRoomAttendee($message, $room);
+                $this->setPartstat($message, $existingPartstat);
+                $calendarData = $message->message ? $message->message->serialize() : null;
+                if ($calendarData !== null && !$this->calDAVService->deliverToRoomCalendar($room['userId'], $calendarData)) {
+                    $this->logger->error("RoomVox: Failed to deliver to room calendar for {$roomId}");
+                    $message->scheduleStatus = '5.0'; // Delivery error
+                    return;
+                }
+                $message->scheduleStatus = '1.2'; // Delivered successfully
+                return;
+            }
+        }
+
         // Every occurrence of a recurring booking has to pass the checks below,
         // not just the first one: later dates could otherwise be double-booked
         // or fall outside the booking hours unnoticed (issue #46).
